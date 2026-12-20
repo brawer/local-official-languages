@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+"""Validate data/official_languages.yaml against schema and CLDR rules."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+import langcodes
+import yaml
+
+QID_RE = re.compile(r"^Q[1-9][0-9]*$")
+COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
+SUBDIVISION_RE = re.compile(r"^[A-Z]{2}-[A-Z0-9]+$")
+
+
+class ValidationError(Exception):
+    """Raised when one or more dataset validation rules fail."""
+
+
+def _minimize_tag(raw_tag: str) -> str:
+    tag = langcodes.standardize_tag(raw_tag)
+    lang = langcodes.get(tag)
+    maximized = lang.maximize()
+
+    # Drop region if it matches the default maximized region for this tag.
+    if lang.region and maximized.region == lang.region:
+        without_region = langcodes.Language.make(
+            language=lang.language,
+            script=lang.script,
+            variants=lang.variants,
+        )
+        if without_region.maximize() == maximized:
+            lang = without_region
+
+    # Drop script if it matches the default maximized script for this tag.
+    if lang.script and maximized.script == lang.script:
+        without_script = langcodes.Language.make(
+            language=lang.language,
+            territory=lang.territory,
+            variants=lang.variants,
+        )
+        if without_script.maximize() == maximized:
+            lang = without_script
+
+    return lang.to_tag()
+
+
+def _validate_qid(
+    value: Any, path: str, seen_qids: dict[str, str], errors: list[str]
+) -> None:
+    if not isinstance(value, str) or not QID_RE.match(value):
+        errors.append(f"{path}: invalid wikidata_id {value!r} (expected Q[1-9][0-9]*)")
+        return
+    if value in seen_qids:
+        errors.append(
+            f"{path}: duplicate wikidata_id {value} "
+            f"(already used at {seen_qids[value]})"
+        )
+    else:
+        seen_qids[value] = path
+
+
+def _validate_lang_list(
+    value: Any,
+    path: str,
+    errors: list[str],
+    *,
+    allow_empty: bool = False,
+) -> None:
+    if not isinstance(value, list):
+        errors.append(f"{path}: expected list of BCP 47 language tags")
+        return
+    if not allow_empty and not value:
+        errors.append(f"{path}: language list must not be empty")
+        return
+
+    seen: set[str] = set()
+    for idx, raw_tag in enumerate(value):
+        item_path = f"{path}[{idx}]"
+        if not isinstance(raw_tag, str) or not raw_tag:
+            errors.append(f"{item_path}: language tag must be a non-empty string")
+            continue
+        if not langcodes.tag_is_valid(raw_tag):
+            errors.append(f"{item_path}: invalid BCP 47 tag {raw_tag!r}")
+            continue
+        minimized = _minimize_tag(raw_tag)
+        if raw_tag != minimized:
+            errors.append(
+                f"{item_path}: non-minimal BCP 47 tag {raw_tag!r} "
+                f"(expected {minimized!r})"
+            )
+        if raw_tag in seen:
+            errors.append(f"{item_path}: duplicate language tag {raw_tag!r}")
+        seen.add(raw_tag)
+
+
+def _validate_non_empty_str(value: Any, path: str, errors: list[str]) -> None:
+    if not isinstance(value, str) or not value.strip():
+        errors.append(f"{path}: must be a non-empty string")
+
+
+def _validate_disputed(entry: dict[str, Any], path: str, errors: list[str]) -> bool:
+    if "disputed" not in entry:
+        return False
+    disputed = entry["disputed"]
+    if not isinstance(disputed, bool):
+        errors.append(f"{path}.disputed: must be a boolean")
+        return False
+    return disputed
+
+
+def _check_extra_keys(
+    entry: dict[str, Any], allowed: set[str], path: str, errors: list[str]
+) -> None:
+    extra = sorted(set(entry.keys()) - allowed)
+    if extra:
+        errors.append(f"{path}: unexpected keys {extra}")
+
+
+def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(data, dict):
+        return ["root: YAML document must be a mapping"]
+
+    cldr_subdivisions: dict[str, list[str]] = cldr_ref.get("subdivisions", {})
+    if not isinstance(cldr_subdivisions, dict):
+        return ["cldr-reference: missing 'subdivisions' mapping"]
+
+    allowed_top = {"countries", "subdivisions", "municipalities"}
+    _check_extra_keys(data, allowed_top, "root", errors)
+
+    seen_qids: dict[str, str] = {}
+    defined_countries: set[str] = set()
+    defined_subdivisions: dict[str, str] = {}
+
+    # 1. Countries
+    countries = data.get("countries", [])
+    if not isinstance(countries, list):
+        errors.append("countries: must be a list")
+        countries = []
+
+    for idx, entry in enumerate(countries):
+        path = f"countries[{idx}]"
+        if not isinstance(entry, dict):
+            errors.append(f"{path}: must be a mapping")
+            continue
+
+        _check_extra_keys(
+            entry,
+            {
+                "code",
+                "wikidata_id",
+                "name",
+                "languages",
+                "child_default",
+                "disputed",
+            },
+            path,
+            errors,
+        )
+        disputed = _validate_disputed(entry, path, errors)
+        _validate_qid(
+            entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
+        )
+        _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
+        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+        if "child_default" in entry:
+            _validate_lang_list(
+                entry["child_default"],
+                f"{path}.child_default",
+                errors,
+                allow_empty=True,
+            )
+
+        code = entry.get("code")
+        if code is None and disputed:
+            continue
+        if not isinstance(code, str) or not COUNTRY_RE.match(code):
+            errors.append(f"{path}.code: invalid country code {code!r}")
+            continue
+        if code in defined_countries:
+            errors.append(f"{path}.code: duplicate country code {code!r}")
+        defined_countries.add(code)
+        if not disputed and code not in cldr_subdivisions:
+            errors.append(f"{path}.code: {code!r} not in CLDR reference allow-list")
+
+    # 2. Subdivisions
+    subdivisions = data.get("subdivisions", [])
+    if not isinstance(subdivisions, list):
+        errors.append("subdivisions: must be a list")
+        subdivisions = []
+
+    for idx, entry in enumerate(subdivisions):
+        path = f"subdivisions[{idx}]"
+        if not isinstance(entry, dict):
+            errors.append(f"{path}: must be a mapping")
+            continue
+
+        _check_extra_keys(
+            entry,
+            {
+                "code",
+                "country",
+                "wikidata_id",
+                "name",
+                "languages",
+                "child_default",
+                "disputed",
+            },
+            path,
+            errors,
+        )
+        disputed = _validate_disputed(entry, path, errors)
+        _validate_qid(
+            entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
+        )
+        _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
+        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+        if "child_default" in entry:
+            _validate_lang_list(
+                entry["child_default"],
+                f"{path}.child_default",
+                errors,
+                allow_empty=True,
+            )
+
+        country = entry.get("country")
+        code = entry.get("code")
+        if country is None and code is None and disputed:
+            continue
+
+        if not isinstance(country, str) or country not in defined_countries:
+            errors.append(
+                f"{path}.country: {country!r} must reference a defined country"
+            )
+        if not isinstance(code, str) or not SUBDIVISION_RE.match(code):
+            errors.append(f"{path}.code: invalid subdivision code {code!r}")
+            continue
+        if isinstance(country, str) and not code.startswith(f"{country}-"):
+            errors.append(
+                f"{path}.code: {code!r} does not match country prefix {country!r}"
+            )
+        if code in defined_subdivisions:
+            errors.append(f"{path}.code: duplicate subdivision code {code!r}")
+        if isinstance(country, str):
+            defined_subdivisions[code] = country
+            if not disputed:
+                allowed_subs = cldr_subdivisions.get(country, [])
+                if code not in allowed_subs:
+                    errors.append(
+                        f"{path}.code: {code!r} not in CLDR reference for {country}"
+                    )
+
+    # 3. Municipalities
+    municipalities = data.get("municipalities", [])
+    if not isinstance(municipalities, list):
+        errors.append("municipalities: must be a list")
+        municipalities = []
+
+    for idx, entry in enumerate(municipalities):
+        path = f"municipalities[{idx}]"
+        if not isinstance(entry, dict):
+            errors.append(f"{path}: must be a mapping")
+            continue
+
+        _check_extra_keys(
+            entry,
+            {
+                "wikidata_id",
+                "name",
+                "country",
+                "subdivision",
+                "languages",
+                "disputed",
+            },
+            path,
+            errors,
+        )
+        disputed = _validate_disputed(entry, path, errors)
+        _validate_qid(
+            entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
+        )
+        _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
+        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+
+        country = entry.get("country")
+        subdivision = entry.get("subdivision")
+
+        if country is None:
+            if not disputed:
+                errors.append(f"{path}.country: required unless disputed: true is set")
+        elif not isinstance(country, str) or country not in defined_countries:
+            errors.append(
+                f"{path}.country: {country!r} must reference a defined country"
+            )
+
+        if subdivision is not None:
+            if (
+                not isinstance(subdivision, str)
+                or subdivision not in defined_subdivisions
+            ):
+                errors.append(
+                    f"{path}.subdivision: {subdivision!r} must reference a "
+                    "defined subdivision"
+                )
+            elif (
+                isinstance(country, str)
+                and defined_subdivisions[subdivision] != country
+            ):
+                errors.append(
+                    f"{path}.subdivision: {subdivision!r} belongs to "
+                    f"{defined_subdivisions[subdivision]!r}, not {country!r}"
+                )
+
+    return errors
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--data",
+        type=Path,
+        default=Path("data/official_languages.yaml"),
+        help="Path to official_languages.yaml.",
+    )
+    parser.add_argument(
+        "--cldr-ref",
+        type=Path,
+        default=Path("vendor/cldr-reference.json"),
+        help="Path to vendored CLDR reference JSON.",
+    )
+    args = parser.parse_args()
+
+    data = yaml.safe_load(args.data.read_text(encoding="utf-8"))
+    cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
+
+    errors = validate_dataset(data, cldr_ref)
+    if errors:
+        for err in errors:
+            print(f"ERROR: {err}", file=sys.stderr)
+        sys.exit(1)
+
+    print(
+        f"OK: validated {len(data.get('countries', []))} countries, "
+        f"{len(data.get('subdivisions', []))} subdivisions, "
+        f"{len(data.get('municipalities', []))} municipalities."
+    )
+
+
+if __name__ == "__main__":
+    main()

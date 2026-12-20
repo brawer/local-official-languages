@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+name: Validate Dataset
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Lint and check formatting
+        run: |
+          uv run --locked --group dev ruff check src/
+          uv run --locked --group dev ruff format --check src/
+
+      - name: Validate official_languages.yaml
+        run: |
+          uv run lol-validate \
+            --data data/official_languages.yaml \
+            --cldr-ref vendor/cldr-reference.json

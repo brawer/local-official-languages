@@ -1,0 +1,33 @@
+[project]
+name = "local-official-languages"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sascha Brawer", email = "sascha@brawer.ch" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langcodes>=3.5.1",
+    "pyyaml>=6.0.5",
+]
+
+[project.scripts]
+lol-vendor-cldr = "local_official_languages.vendor_cldr:main"
+lol-validate = "local_official_languages.validate:main"
+
+[dependency-groups]
+dev = [
+  "ruff",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

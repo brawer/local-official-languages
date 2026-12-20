@@ -18,8 +18,7 @@ from pathlib import Path
 REPO_SLUG = "unicode-org/cldr-json"
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
 ASSET_URL_TEMPLATE = (
-    "https://github.com/{repo}/releases/download/{version}/"
-    "cldr-{version}-json-full.zip"
+    "https://github.com/{repo}/releases/download/{version}/cldr-{version}-json-full.zip"
 )
 
 
