@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+countries:
+  - code: CA
+    wikidata_id: Q16
+    name: Canada
+    languages: [en, fr]
+    child_default: [en]
+
+  - code: CH
+    wikidata_id: Q39
+    name: Switzerland
+    languages: [de, fr, it, rm]
+    child_default: [de]
+
+  - code: IN
+    wikidata_id: Q668
+    name: India
+    languages: [hi, en]
+    child_default: []
+
+subdivisions:
+  - code: CH-BE
+    country: CH
+    wikidata_id: Q11911
+    name: Bern
+    languages: [de, fr]
+    child_default: [de]
+
+  - code: IN-GJ
+    country: IN
+    wikidata_id: Q1061
+    name: Gujarat
+    languages: [gu, hi]
+    child_default: [gu]
+
+municipalities:
+  - wikidata_id: Q103834
+    name: Biel/Bienne
+    country: CH
+    subdivision: CH-BE
+    languages: [de, fr]
+
+  - wikidata_id: Q1930
+    name: Ottawa
+    country: CA
+    languages: [en, fr]
