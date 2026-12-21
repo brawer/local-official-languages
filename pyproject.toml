@@ -13,8 +13,9 @@ dependencies = [
 ]
 
 [project.scripts]
-lol-vendor-cldr = "local_official_languages.vendor_cldr:main"
+lol-compile = "local_official_languages.compile:main"
 lol-validate = "local_official_languages.validate:main"
+lol-vendor-cldr = "local_official_languages.vendor_cldr:main"
 
 [dependency-groups]
 dev = [
