@@ -530,8 +530,80 @@ municipalities:
     subdivision: CH-BE
     languages: [fr]
 
+  - wikidata_id: Q388657
+    name: Agriswil
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q4736197
+    name: Altavilla FR
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66949
+    name: Alterswil
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66952
+    name: Brünisried
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1011671
+    name: Burg FR
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67379
+    name: Bösingen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69850
+    name: Büchslen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
   - wikidata_id: Q66167
     name: Clavaleyres
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1132118
+    name: Cordast
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67456
+    name: Courgevaux
+    country: CH
+    subdivision: CH-FR
+    languages: [fr, de]
+
+  - wikidata_id: Q67070
+    name: Courlevon
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q70042
+    name: Courtepin
+    country: CH
+    subdivision: CH-FR
+    languages: [fr, de]
+
+  - wikidata_id: Q994106
+    name: Coussiberlé
     country: CH
     subdivision: CH-FR
     languages: [de]
@@ -542,14 +614,242 @@ municipalities:
     subdivision: CH-FR
     languages: [de]
 
-  - wikidata_id: Q36378
-    name: Fribourg
+  - wikidata_id: Q68562
+    name: Fräschels
     country: CH
     subdivision: CH-FR
-    languages: [fr, de]
+    languages: [de]
+
+  - wikidata_id: Q67437
+    name: Galmiz
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69911
+    name: Gempenach
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66476
+    name: Giffers
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69885
+    name: Greng
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q15812890
+    name: Grossgurmels
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q15812891
+    name: Grossguschelmuth
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66941
+    name: Gurmels
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1555347
+    name: Guschelmuth
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68031
+    name: Heitenried
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
 
   - wikidata_id: Q66911
     name: Jaun
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68549
+    name: Jeuss
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69871
+    name: Kerzers
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69905
+    name: Kleinbösingen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1746820
+    name: Kleingurmels
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q15823831
+    name: Kleinguschelmuth
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1823977
+    name: Liebistorf
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69895
+    name: Lurtigen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68662
+    name: Merlach
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q1659777
+    name: Monterschu
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68665
+    name: Muntelier
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68283
+    name: Murten
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q15836629
+    name: Neuhaus FR
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66760
+    name: Oberschrot
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67798
+    name: Plaffeien
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67374
+    name: Plasselb
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66763
+    name: Rechthalten
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69938
+    name: Ried bei Kerzers
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q69902
+    name: Salvenach
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67705
+    name: Schmitten
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66071
+    name: St. Antoni
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q68042
+    name: St. Silvester FR
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66453
+    name: St. Ursen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q66865
+    name: Tafers
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67313
+    name: Tentlingen
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67689
+    name: Ueberstorf
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67430
+    name: Ulmiz
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q2542677
+    name: Wallenbuch
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q67718
+    name: Wünnewil-Flamatt
+    country: CH
+    subdivision: CH-FR
+    languages: [de]
+
+  - wikidata_id: Q65900
+    name: Zumholz
     country: CH
     subdivision: CH-FR
     languages: [de]
@@ -1750,6 +2050,12 @@ municipalities:
 
   - wikidata_id: Q662247
     name: Ulrichen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q140596843
+    name: Unnergoms
     country: CH
     subdivision: CH-VS
     languages: [de]
