@@ -1,5 +1,6 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: CC0-1.0
+---
 
 countries:
   - code: CA
@@ -18,15 +19,167 @@ countries:
     wikidata_id: Q668
     name: India
     languages: [hi, en]
-    child_default: []
 
 subdivisions:
+  - code: CH-AG
+    country: CH
+    wikidata_id: Q11972
+    name: Aargau
+    languages: [de]
+
+  - code: CH-AI
+    country: CH
+    wikidata_id: Q12094
+    name: Appenzell Innerrhoden
+    languages: [de]
+
+  - code: CH-AR
+    country: CH
+    wikidata_id: Q12079
+    name: Appenzell Ausserrhoden
+    languages: [de]
+
   - code: CH-BE
     country: CH
     wikidata_id: Q11911
     name: Bern
     languages: [de, fr]
     child_default: [de]
+
+  - code: CH-BL
+    country: CH
+    wikidata_id: Q12146
+    name: Basel-Landschaft
+    languages: [de]
+
+  - code: CH-BS
+    country: CH
+    wikidata_id: Q12172
+    name: Basel-Stadt
+    languages: [de]
+
+  - code: CH-FR
+    country: CH
+    wikidata_id: Q12640
+    name: Fribourg
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: CH-GE
+    country: CH
+    wikidata_id: Q11917
+    name: Geneva
+    languages: [fr]
+
+  - code: CH-GL
+    country: CH
+    wikidata_id: Q11922
+    name: Glarus
+    languages: [de]
+
+  - code: CH-GR
+    country: CH
+    wikidata_id: Q11925
+    name: Grisons
+    languages: [de, rm, it]
+    child_default: [de]
+
+  - code: CH-JU
+    country: CH
+    wikidata_id: Q12755
+    name: Jura
+    languages: [fr]
+
+  - code: CH-LU
+    country: CH
+    wikidata_id: Q12121
+    name: Lucerne
+    languages: [de]
+
+  - code: CH-NE
+    country: CH
+    wikidata_id: Q12738
+    name: Neuchâtel
+    languages: [fr]
+
+  - code: CH-NW
+    country: CH
+    wikidata_id: Q12592
+    name: Nidwalden
+    languages: [de]
+
+  - code: CH-OW
+    country: CH
+    wikidata_id: Q12573
+    name: Obwalden
+    languages: [de]
+
+  - code: CH-SG
+    country: CH
+    wikidata_id: Q12746
+    name: St. Gallen
+    languages: [de]
+
+  - code: CH-SH
+    country: CH
+    wikidata_id: Q12697
+    name: Schaffhausen
+    languages: [de]
+
+  - code: CH-SO
+    country: CH
+    wikidata_id: Q11929
+    name: Solothurn
+    languages: [de]
+
+  - code: CH-SZ
+    country: CH
+    wikidata_id: Q12433
+    name: Schwyz
+    languages: [de]
+
+  - code: CH-TG
+    country: CH
+    wikidata_id: Q12713
+    name: Thurgau
+    languages: [de]
+
+  - code: CH-TI
+    country: CH
+    wikidata_id: Q12724
+    name: Ticino
+    languages: [it]
+
+  - code: CH-UR
+    country: CH
+    wikidata_id: Q12404
+    name: Uri
+    languages: [de]
+
+  - code: CH-VD
+    country: CH
+    wikidata_id: Q12771
+    name: Vaud
+    languages: [fr]
+
+  - code: CH-VS
+    country: CH
+    wikidata_id: Q834
+    name: Valais
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: CH-ZG
+    country: CH
+    wikidata_id: Q11933
+    name: Zug
+    languages: [de]
+
+  - code: CH-ZH
+    country: CH
+    wikidata_id: Q11943
+    name: Zürich
+    languages: [de]
 
   - code: IN-GJ
     country: IN
