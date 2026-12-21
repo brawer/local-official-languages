@@ -285,7 +285,9 @@ def seed(
     exceptions: Counter[str] = Counter()
 
     def name_of(muni: Municipality, languages: list[str]) -> str:
-        for lang in (*languages, "mul", *config.label_languages, "en"):
+        # Wikidata has labels in rm, but not in variants such as rm-sursilv.
+        own = [x for tag in languages for x in (tag, tag.split("-")[0])]
+        for lang in (*own, "mul", *config.label_languages, "en"):
             if lang in muni.labels:
                 return muni.labels[lang]
         return muni.qid
