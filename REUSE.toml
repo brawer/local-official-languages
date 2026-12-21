@@ -1,0 +1,12 @@
+version = 1
+
+[[annotations]]
+path = [".python-version", "uv.lock"]
+SPDX-FileCopyrightText = "2026 Sascha Brawer <sascha@brawer.ch>"
+SPDX-License-Identifier = "MIT"
+
+# Extracted from Unicode CLDR by lol-vendor-cldr.
+[[annotations]]
+path = "vendor/cldr-reference.json"
+SPDX-FileCopyrightText = "2015-2024 Unicode, Inc."
+SPDX-License-Identifier = "Unicode-3.0"
