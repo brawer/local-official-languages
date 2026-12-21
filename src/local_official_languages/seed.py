@@ -10,6 +10,7 @@ are written. Existing municipalities of the seeded country get replaced.
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import sys
 import time
@@ -105,7 +106,7 @@ def build_queries(config: CountryConfig) -> dict[str, str]:
     }
 
 
-def fetch(query: str, user_agent: str) -> bytes:
+def fetch(query: str, user_agent: str) -> dict[str, Any]:
     request = urllib.request.Request(
         ENDPOINT,
         data=urllib.parse.urlencode({"query": query}).encode("utf-8"),
@@ -117,7 +118,14 @@ def fetch(query: str, user_agent: str) -> bytes:
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             with urllib.request.urlopen(request, timeout=90) as response:
-                return response.read()
+                return json.loads(response.read())
+        except (json.JSONDecodeError, http.client.IncompleteRead):
+            # When a query times out, the server cuts off its response.
+            if attempt == MAX_ATTEMPTS:
+                raise
+            delay = 5 * 2**attempt
+            print(f"Incomplete response, retrying in {delay} s", file=sys.stderr)
+            time.sleep(delay)
         except urllib.error.HTTPError as e:
             if attempt == MAX_ATTEMPTS or e.code not in (429, 502, 503, 504):
                 raise
@@ -139,8 +147,7 @@ def run_query(
             return cached["result"]["results"]["bindings"]
 
     print(f"Querying Wikidata: {name}", file=sys.stderr)
-    # Fails if the server cut off the response, so we never cache partial results.
-    result = json.loads(fetch(query, user_agent))
+    result = fetch(query, user_agent)
     cache_dir.mkdir(parents=True, exist_ok=True)
     temp_path = path.with_suffix(".tmp")
     temp_path.write_text(
