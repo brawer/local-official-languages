@@ -15,9 +15,10 @@ The project keeps three kinds of data apart:
 | Reference | `vendor/cldr-reference.json` | Validates the source; extracted from Unicode CLDR |
 | Output | `dist/` | Compiled dataset (JSON) and its bill of materials (CycloneDX 1.7); not checked in |
 
-Three tools work on this data:
+Four tools work on this data:
 
 - `lol-vendor-cldr` extracts the reference data from a CLDR release.
+- `lol-seed` fills in municipalities from Wikidata.
 - `lol-validate` checks the source data.
 - `lol-compile` builds the output.
 
@@ -39,29 +40,36 @@ CI runs these checks on every pull request. It also validates the generated bill
 materials against the CycloneDX schema, and checks code style and REUSE compliance.
 
 
-## Seeding from Wikidata (planned)
+## Seeding from Wikidata
 
-*Not implemented yet.*
+`lol-seed` fills the municipalities in `data/official_languages.yaml` from Wikidata.
+For now, it only supports Switzerland:
 
-A script will create a first version of `data/official_languages.yaml` by sending
-SPARQL queries to the Wikidata Query Service (WDQS):
+```sh
+uv run lol-seed --contact you@example.com
+```
 
-1. **Countries:** instances (`P31`) of country (`Q6256`) with an ISO 3166-1 alpha-2
-   code (`P297`) and official languages (`P37`). Only countries known to CLDR are
-   kept.
-2. **Subdivisions:** items with an ISO 3166-2 code (`P300`), country (`P17`), and
-   official languages (`P37`). Queries are split by country or subdivision to avoid
-   WDQS timeouts.
-3. **Municipalities:** instances of municipality (`Q15284`) or of its subclasses
-   (`P31/P279*`), with country (`P17`), subdivision (`P131`), and official languages
-   (`P37`). They are queried country by country and identified by Wikidata ID.
-4. **Languages:** mapped to BCP 47 through their IETF language tag (`P305`). A
-   language without a tag becomes a `wd:Q…` placeholder. `lol-validate` rejects
-   placeholders, so missing mappings get noticed instead of silently disappearing.
+The contact address is sent to Wikidata in the User-Agent header, as required by the
+Wikimedia bot policy. Without it, the tool refuses to run.
 
-Wikidata is only a starting point, because it mixes historical, de facto, and
-disputed claims. Seeded data has to pass `lol-validate` and manual review before it
-gets merged.
+1. **Query:** The tool asks the Wikidata Query Service for current and former
+   municipalities, their names, official languages (`P37`), and the areas they are
+   located in (`P131`). Raw results are kept in `cache/`, which is not checked in.
+   Pass `--refresh` to query Wikidata again.
+2. **Languages:** Languages are mapped to BCP 47 through their IETF language tag
+   (`P305`), and regional variants such as `de-CH` to `de`. A language without a tag
+   becomes a `wd:Q…` placeholder, which `lol-validate` rejects.
+3. **Exceptions:** Only municipalities whose languages differ from the default of
+   their subdivision are written. This replaces all municipalities of the seeded
+   country; the rest of the file stays as it is.
+4. **Report:** The tool lists the municipalities in multilingual subdivisions that
+   have no official language in Wikidata. Until this is fixed, looking them up
+   returns the default of their subdivision, which can be wrong.
+
+Countries, subdivisions, and `child_default` are curated by hand. Mistakes in
+municipalities should be fixed in Wikidata, because manual edits get lost when the
+tool runs again. Former municipalities are kept, so that lookups remain stable when
+municipalities merge.
 
 
 ## Design Decisions
