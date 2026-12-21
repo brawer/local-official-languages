@@ -36,7 +36,7 @@ subdivisions:
     child_default: [gu]
 
 municipalities:
-  - wikidata_id: Q103834
+  - wikidata_id: Q1034
     name: Biel/Bienne
     country: CH
     subdivision: CH-BE
