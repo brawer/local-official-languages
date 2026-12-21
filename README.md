@@ -26,7 +26,8 @@ uv run lol-compile
 This writes the data to `dist/local-official-languages.json`, and a bill of
 materials to `dist/local-official-languages.cdx.json`.
 
-To find the official languages of a municipality, look up its Wikidata ID:
+To find the official languages of a municipality, pass its Wikidata ID and the ISO
+code of its subdivision, or of its country if you don't know the subdivision:
 
 ```python
 import json
@@ -36,13 +37,23 @@ path = Path("dist/local-official-languages.json")
 dataset = json.loads(path.read_text(encoding="utf-8"))
 
 
-def official_languages(qid: str) -> list[str]:
-    municipality = dataset["municipalities"].get(qid)
-    return municipality["languages"] if municipality else []
+def official_languages(qid: str, code: str) -> list[str]:
+    if municipality := dataset["municipalities"].get(qid):
+        return municipality["languages"]
+    # Try the subdivision first, then the country: "CH-BE", "CH".
+    for area in (dataset["subdivisions"].get(code), dataset["countries"].get(code[:2])):
+        if area:
+            return area["child_default"] or area["languages"]
+    return []
 
 
-print(official_languages("Q1034"))  # Biel/Bienne: ['de', 'fr']
+print(official_languages("Q1034", "CH-BE"))  # Biel/Bienne: ['de', 'fr']
+print(official_languages("Q70", "CH-BE"))  # City of Bern: ['de']
 ```
+
+Municipalities are only listed if their languages differ from the default. The
+default for a subdivision or country is its `child_default` or, if that is empty,
+its own `languages`.
 
 Biel/Bienne shows why the dataset has several levels:
 
