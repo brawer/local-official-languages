@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
 """Compile official_languages.yaml into runtime JSON and a CycloneDX 1.7 BOM."""
 
 from __future__ import annotations
