@@ -19,7 +19,7 @@ CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 DATASET_LICENSE = "CC0-1.0"
 
 # The license of our input file, data/official_languages.yaml.
-SOURCE_LICENSE = "MIT"
+SOURCE_LICENSE = "CC0-1.0"
 
 # The license of the tool code of the local-official-languages ("lol") project,
 # ie. the scripts in this repo here, which we use to build our output.
