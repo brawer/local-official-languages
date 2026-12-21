@@ -306,13 +306,13 @@ def main() -> None:
     parser.add_argument(
         "--out-json",
         type=Path,
-        default=Path("dist/official-languages.json"),
+        default=Path("dist/local-official-languages.json"),
         help="Output path for normalized runtime JSON.",
     )
     parser.add_argument(
         "--out-bom",
         type=Path,
-        default=Path("dist/bom.cdx.json"),
+        default=Path("dist/local-official-languages.cdx.json"),
         help="Output path for CycloneDX 1.7 BOM.",
     )
     parser.add_argument(
