@@ -49,30 +49,6 @@ def _license_entry(spdx_id: str) -> list[dict[str, Any]]:
     return [{"license": {"id": spdx_id}}]
 
 
-def _resolve_municipality_languages(
-    muni: dict[str, Any],
-    countries_by_code: dict[str, dict[str, Any]],
-    subdivisions_by_code: dict[str, dict[str, Any]],
-) -> list[str]:
-    explicit = muni.get("languages")
-    if isinstance(explicit, list) and explicit:
-        return list(explicit)
-
-    sub_code = muni.get("subdivision")
-    if isinstance(sub_code, str) and sub_code in subdivisions_by_code:
-        sub_default = subdivisions_by_code[sub_code].get("child_default")
-        if isinstance(sub_default, list) and sub_default:
-            return list(sub_default)
-
-    country_code = muni.get("country")
-    if isinstance(country_code, str) and country_code in countries_by_code:
-        country_default = countries_by_code[country_code].get("child_default")
-        if isinstance(country_default, list) and country_default:
-            return list(country_default)
-
-    return []
-
-
 def compile_runtime_dataset(
     data: dict[str, Any],
     cldr_ref: dict[str, Any],
@@ -110,15 +86,11 @@ def compile_runtime_dataset(
         municipalities_list, key=lambda e: str(e.get("wikidata_id", ""))
     ):
         qid = entry["wikidata_id"]
-        entry_copy = dict(entry)
-        entry_copy.setdefault("languages", [])
         municipalities_by_qid[qid] = {
             "name": entry["name"],
             "country": entry.get("country"),
             "subdivision": entry.get("subdivision"),
-            "languages": _resolve_municipality_languages(
-                entry_copy, countries_by_code, subdivisions_by_code
-            ),
+            "languages": list(entry["languages"]),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
