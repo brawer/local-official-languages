@@ -71,6 +71,10 @@ If a municipality is not in the dataset, but you know its subdivision or country
 use the `child_default` of the subdivision. If that is missing or empty, use the
 `child_default` of the country.
 
+As always when working with language tags, don't compare them as strings. Use a
+matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),
+so that, for example, a filter for `pt` also finds `pt-BR`.
+
 
 ## Licensing
 
