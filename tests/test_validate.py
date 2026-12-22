@@ -99,3 +99,43 @@ def test_requires_locales_in_cldr_reference(data, cldr_ref):
     assert validate_dataset(data, cldr_ref) == [
         "cldr-reference: missing 'locales' list"
     ]
+
+
+def jersey(**extra):
+    return {
+        "countries": [
+            {
+                "code": "JE",
+                "wikidata_id": "Q785",
+                "name": "Jersey",
+                "languages": ["en", "fr", "nrf"],
+                **extra,
+            },
+        ],
+    }
+
+
+def test_cldr_disagreements_skip_locale_check(cldr_ref):
+    errors = validate_dataset(jersey(), cldr_ref)
+    assert [e.split(":")[0] for e in errors] == [
+        "countries[0].languages[1]",
+        "countries[0].languages[2]",
+    ]
+    assert "add it to cldr_disagreements" in errors[0]
+    data = jersey(cldr_disagreements=["fr", "nrf"])
+    assert validate_dataset(data, cldr_ref) == []
+
+
+def test_cldr_disagreement_must_be_a_language_of_the_entry(cldr_ref):
+    data = jersey(cldr_disagreements=["fr", "nrf", "de"])
+    assert validate_dataset(data, cldr_ref) == [
+        "countries[0].cldr_disagreements[2]: 'de' is not in languages"
+    ]
+
+
+def test_reports_cldr_disagreement_no_longer_needed(cldr_ref):
+    data = jersey(cldr_disagreements=["en", "fr", "nrf"])
+    assert validate_dataset(data, cldr_ref) == [
+        "countries[0].cldr_disagreements[0]: CLDR now knows 'en' in JE, "
+        "so this is no longer needed"
+    ]

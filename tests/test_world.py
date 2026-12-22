@@ -108,3 +108,19 @@ def test_queries_leave_out_sign_languages():
     sign = "?language wdt:P31/wdt:P279* wd:Q34228."
     assert sign in QUERY
     assert sign in build_queries(COUNTRIES["CH"])["languages"]
+
+
+def test_seed_world_keeps_cldr_disagreements():
+    data = {
+        "countries": [
+            {
+                "code": "WS",
+                "wikidata_id": "Q683",
+                "name": "Samoa",
+                "languages": ["en", "sm"],
+                "cldr_disagreements": ["sm"],
+            },
+        ]
+    }
+    (entry,) = [e for e in seed_world(data, ROWS, CLDR) if e["code"] == "WS"]
+    assert entry["cldr_disagreements"] == ["sm"]
