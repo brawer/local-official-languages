@@ -16,6 +16,8 @@ from typing import Any
 
 import yaml
 
+from local_official_languages.validate import localize_tag
+
 CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 
 # The license of our output data file.
@@ -49,6 +51,13 @@ def _license_entry(spdx_id: str) -> list[dict[str, Any]]:
     return [{"license": {"id": spdx_id}}]
 
 
+def _localize(tags: list[str], country: str | None) -> list[str]:
+    """Add the region of the place to each tag, such as "de" to "de-CH"."""
+    if not country:
+        return list(tags)
+    return [localize_tag(tag, country) for tag in tags]
+
+
 def compile_runtime_dataset(
     data: dict[str, Any],
     cldr_ref: dict[str, Any],
@@ -64,8 +73,8 @@ def compile_runtime_dataset(
         countries_by_code[code] = {
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": list(entry["languages"]),
-            "child_default": list(entry.get("child_default", [])),
+            "languages": _localize(entry["languages"], code),
+            "child_default": _localize(entry.get("child_default", []), code),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
@@ -76,8 +85,10 @@ def compile_runtime_dataset(
             "country": entry["country"],
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": list(entry["languages"]),
-            "child_default": list(entry.get("child_default", [])),
+            "languages": _localize(entry["languages"], entry["country"]),
+            "child_default": _localize(
+                entry.get("child_default", []), entry["country"]
+            ),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
@@ -90,7 +101,7 @@ def compile_runtime_dataset(
             "name": entry["name"],
             "country": entry.get("country"),
             "subdivision": entry.get("subdivision"),
-            "languages": list(entry["languages"]),
+            "languages": _localize(entry["languages"], entry.get("country")),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 

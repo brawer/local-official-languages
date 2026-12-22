@@ -31,6 +31,8 @@ Four tools work on this data:
   `disputed`.
 - Language tags are valid BCP 47 and as short as possible: `de` instead of
   `de-DE`, but `de-CH` stays as it is.
+- CLDR has a locale for each language in the country of the entry, such as `de-CH`
+  for German in Switzerland. This catches mistyped language codes.
 - Wikidata IDs are well-formed and unique. Whether an ID refers to the right place
   is not checked.
 - Subdivisions and municipalities refer to countries and subdivisions that are
@@ -83,10 +85,16 @@ In the output, countries and subdivisions are keyed by ISO code, and municipalit
 by Wikidata ID, so consumers can look up entries directly. `lol-compile` sorts all
 entries by key, so the same input always produces the same JSON file.
 
+The source uses short tags, such as `de`. In the output, `lol-compile` adds the
+region of the country, such as `de-CH`, unless the tag already has one. Clients
+need to know the country anyway, so a more specific tag costs them nothing, and it
+helps with choosing spelling and formats: Swiss German, for example, has no ß.
+
 ### CLDR for validation only
 
-CLDR provides the list of known country and subdivision codes. Language tags are
-checked with the [langcodes](https://pypi.org/project/langcodes/) Python library.
+CLDR provides the list of known country and subdivision codes, and of the
+locales it has data for. Language tags are checked with the
+[langcodes](https://pypi.org/project/langcodes/) Python library.
 
 No CLDR data is copied into the output. This keeps material under the Unicode-3.0
 license out of the dataset, which is released under CC0-1.0.

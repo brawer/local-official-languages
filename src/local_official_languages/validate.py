@@ -54,6 +54,55 @@ def _minimize_tag(raw_tag: str) -> str:
     return lang.to_tag()
 
 
+def localize_tag(tag: str, country: str) -> str:
+    """Add the region of a place to a language tag, unless it already has one.
+
+    For example, "de" in Switzerland becomes "de-CH", and "rm-sursilv"
+    becomes "rm-CH-sursilv".
+    """
+    lang = langcodes.get(tag)
+    if lang.territory:
+        return tag
+    return langcodes.Language.make(
+        language=lang.language,
+        script=lang.script,
+        territory=country,
+        variants=lang.variants,
+    ).to_tag()
+
+
+def _locale_key(tag: str) -> str:
+    """Return language, script and region of a tag, filling in likely subtags."""
+    lang = langcodes.get(tag).maximize()
+    return langcodes.Language.make(
+        language=lang.language, script=lang.script, territory=lang.territory
+    ).to_tag()
+
+
+def _validate_locales(
+    entry: dict[str, Any],
+    country: Any,
+    path: str,
+    known_locales: set[str],
+    errors: list[str],
+) -> None:
+    """Check that CLDR knows each language in the country of the entry."""
+    if not isinstance(country, str) or not COUNTRY_RE.match(country):
+        return
+    for key in ("languages", "child_default"):
+        tags = entry.get(key)
+        if not isinstance(tags, list):
+            continue
+        for idx, tag in enumerate(tags):
+            if not isinstance(tag, str) or not langcodes.tag_is_valid(tag):
+                continue
+            localized = localize_tag(tag, country)
+            if _locale_key(localized) not in known_locales:
+                errors.append(
+                    f"{path}.{key}[{idx}]: {localized!r} is not a locale known to CLDR"
+                )
+
+
 def _validate_qid(
     value: Any, path: str, seen_qids: dict[str, str], errors: list[str]
 ) -> None:
@@ -135,6 +184,11 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
     if not isinstance(cldr_subdivisions, dict):
         return ["cldr-reference: missing 'subdivisions' mapping"]
 
+    cldr_locales = cldr_ref.get("locales")
+    if not isinstance(cldr_locales, list):
+        return ["cldr-reference: missing 'locales' list"]
+    known_locales = {_locale_key(tag) for tag in cldr_locales}
+
     allowed_top = {"countries", "subdivisions", "municipalities"}
     _check_extra_keys(data, allowed_top, "root", errors)
 
@@ -182,6 +236,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             )
 
         code = entry.get("code")
+        _validate_locales(entry, code, path, known_locales, errors)
         if code is None and disputed:
             continue
         if not isinstance(code, str) or not COUNTRY_RE.match(code):
@@ -235,6 +290,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
 
         country = entry.get("country")
         code = entry.get("code")
+        _validate_locales(entry, country, path, known_locales, errors)
         if country is None and code is None and disputed:
             continue
 
@@ -294,6 +350,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
 
         country = entry.get("country")
         subdivision = entry.get("subdivision")
+        _validate_locales(entry, country, path, known_locales, errors)
 
         if country is None:
             if not disputed:
