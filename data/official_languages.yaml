@@ -884,6 +884,12 @@ municipalities:
     subdivision: CH-GR
     languages: [it]
 
+  - wikidata_id: Q3629532
+    name: Augio
+    country: CH
+    subdivision: CH-GR
+    languages: [it]
+
   - wikidata_id: Q22465879
     name: Bergün Filisur
     country: CH
@@ -967,6 +973,12 @@ municipalities:
     country: CH
     subdivision: CH-GR
     languages: [rm-sursilv]
+
+  - wikidata_id: Q1046681
+    name: Casaccia
+    country: CH
+    subdivision: CH-GR
+    languages: [it]
 
   - wikidata_id: Q659408
     name: Castaneda
@@ -1100,6 +1112,12 @@ municipalities:
     subdivision: CH-GR
     languages: [rm-sursilv]
 
+  - wikidata_id: Q689526
+    name: Landarenca
+    country: CH
+    subdivision: CH-GR
+    languages: [it]
+
   - wikidata_id: Q65104
     name: Lantsch/Lenz
     country: CH
@@ -1226,11 +1244,23 @@ municipalities:
     subdivision: CH-GR
     languages: [de, rm-sursilv]
 
+  - wikidata_id: Q15839579
+    name: Parsonz
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-surmiran]
+
   - wikidata_id: Q15839672
     name: Patzen-Fardün
     country: CH
     subdivision: CH-GR
     languages: [de, rm-sutsilv]
+
+  - wikidata_id: Q1617260
+    name: Peiden
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-sursilv]
 
   - wikidata_id: Q69795
     name: Pigniu
@@ -1268,8 +1298,20 @@ municipalities:
     subdivision: CH-GR
     languages: [rm-sursilv]
 
+  - wikidata_id: Q15842521
+    name: Riom
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-surmiran]
+
   - wikidata_id: Q65233
     name: Riom-Parsonz
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-surmiran]
+
+  - wikidata_id: Q15842993
+    name: Rona
     country: CH
     subdivision: CH-GR
     languages: [rm-surmiran]
@@ -1324,6 +1366,12 @@ municipalities:
 
   - wikidata_id: Q65687
     name: San Vittore
+    country: CH
+    subdivision: CH-GR
+    languages: [it]
+
+  - wikidata_id: Q3949000
+    name: Santa Domenica
     country: CH
     subdivision: CH-GR
     languages: [it]
@@ -1484,6 +1532,12 @@ municipalities:
     subdivision: CH-GR
     languages: [rm-sursilv]
 
+  - wikidata_id: Q15851001
+    name: Tinizong
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-surmiran]
+
   - wikidata_id: Q65640
     name: Tinizong-Rona
     country: CH
@@ -1516,6 +1570,12 @@ municipalities:
 
   - wikidata_id: Q64280
     name: Tujetsch
+    country: CH
+    subdivision: CH-GR
+    languages: [rm-sursilv]
+
+  - wikidata_id: Q2499571
+    name: Uors (Lumnezia)
     country: CH
     subdivision: CH-GR
     languages: [rm-sursilv]
@@ -1622,6 +1682,12 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q677394
+    name: Ausserbinn
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q70154
     name: Baltschieder
     country: CH
@@ -1642,6 +1708,12 @@ municipalities:
 
   - wikidata_id: Q15107547
     name: Bettmeralp
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q667757
+    name: Biel
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1688,8 +1760,20 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q15582
+    name: Brig
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q15583
     name: Brig-Glis
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q374887
+    name: Brigerbad
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1742,8 +1826,20 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q15110578
+    name: Eyholz
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q68033
     name: Ferden
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q2547840
+    name: Feschel
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1766,6 +1862,12 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q99408799
+    name: Finnen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q689575
     name: Gampel
     country: CH
@@ -1778,14 +1880,62 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q99408802
+    name: Ganter
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1495092
+    name: Gasenried
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q99454679
+    name: Geren
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1517798
+    name: Geschinen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1531492
+    name: Glis
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1532367
+    name: Gluringen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q26836831
     name: Goms
     country: CH
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q13646103
+    name: Goppisberg
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q68477
     name: Grafschaft
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1958369
+    name: Greich
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1798,6 +1948,18 @@ municipalities:
 
   - wikidata_id: Q70097
     name: Grächen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q15818527
+    name: Gründen VS
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q2610573
+    name: Guttet
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1874,6 +2036,18 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q1958399
+    name: Mühlebach
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q668125
+    name: Münster
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q69632
     name: Münster-Geschinen
     country: CH
@@ -1882,6 +2056,12 @@ municipalities:
 
   - wikidata_id: Q67040
     name: Naters
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q1987774
+    name: Niederernen
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1934,6 +2114,12 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q1647831
+    name: Reckingen
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q68035
     name: Reckingen-Gluringen
     country: CH
@@ -1946,8 +2132,20 @@ municipalities:
     subdivision: CH-VS
     languages: [de]
 
+  - wikidata_id: Q14276596
+    name: Ried-Mörel
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
   - wikidata_id: Q70321
     name: Riederalp
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q915427
+    name: Ritzingen
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -1978,6 +2176,12 @@ municipalities:
 
   - wikidata_id: Q70317
     name: Salgesch
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q2158929
+    name: Selkingen
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -2014,6 +2218,12 @@ municipalities:
 
   - wikidata_id: Q70624
     name: Steg-Hohtenn
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q2034908
+    name: Steinhaus
     country: CH
     subdivision: CH-VS
     languages: [de]
@@ -2068,6 +2278,12 @@ municipalities:
 
   - wikidata_id: Q67491
     name: Unterems
+    country: CH
+    subdivision: CH-VS
+    languages: [de]
+
+  - wikidata_id: Q2499229
+    name: Unterwassern VS
     country: CH
     subdivision: CH-VS
     languages: [de]
