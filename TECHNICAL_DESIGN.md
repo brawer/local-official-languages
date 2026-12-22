@@ -18,7 +18,7 @@ The project keeps three kinds of data apart:
 Four tools work on this data:
 
 - `lol-vendor-cldr` extracts the reference data from a CLDR release.
-- `lol-seed` fills in municipalities from Wikidata.
+- `lol-seed` fills in countries and municipalities from Wikidata.
 - `lol-validate` checks the source data.
 - `lol-compile` builds the output.
 
@@ -33,8 +33,9 @@ Four tools work on this data:
   `disputed`.
 - Language tags are valid BCP 47 and as short as possible: `de` instead of
   `de-DE`, but `de-CH` stays as it is.
-- CLDR has a locale for each language in the country of the entry, such as `de-CH`
-  for German in Switzerland. This catches mistyped language codes.
+- CLDR knows each language in the country of the entry: either it has a locale,
+  such as `de-CH` for German in Switzerland, or it lists the language as spoken
+  in that country, such as Samoan in Samoa. This catches mistyped language codes.
 - Wikidata IDs are well-formed and unique. Whether an ID refers to the right place
   is not checked.
 - Subdivisions and municipalities refer to countries and subdivisions that are
@@ -46,12 +47,15 @@ materials against the CycloneDX schema, and checks code style and REUSE complian
 
 ## Seeding from Wikidata
 
-`lol-seed` fills the municipalities in `data/CH.yaml` from Wikidata.
-For now, it only supports Switzerland:
+`lol-seed` fills one source file from Wikidata. Pass `--region 001` for the
+countries in `data/001.yaml`, or a country code for its municipalities. For now,
+only Switzerland is supported for municipalities:
 
 ```sh
-uv run lol-seed --contact you@example.com
+uv run lol-seed --contact you@example.com --region CH
 ```
+
+Seeding one region at a time keeps the load on the Wikidata Query Service low.
 
 The contact address is sent to Wikidata in the User-Agent header, as required by the
 Wikimedia bot policy. Without it, the tool refuses to run.
@@ -69,6 +73,19 @@ Wikimedia bot policy. Without it, the tool refuses to run.
 4. **Report:** The tool lists the municipalities in multilingual subdivisions that
    have no official language in Wikidata. Until this is fixed, looking them up
    returns the default of their subdivision, which can be wrong.
+
+For the countries, Wikidata is often less reliable than for municipalities, so
+`--region 001` works differently:
+
+1. **Query:** One query fetches every item with an ISO 3166-1 code (`P297`) and its
+   official languages, ignoring claims that have ended. Preferred claims win over
+   normal ones.
+2. **Agreement:** A country is written from Wikidata only if its languages match
+   those that CLDR lists as official for it. Otherwise the existing entry stays as
+   it is, so entries fixed by hand survive a refresh. Languages are sorted, and
+   `child_default` is kept.
+3. **Report:** The tool lists every country where Wikidata and CLDR differ, for
+   review.
 
 Countries, subdivisions, and `child_default` are curated by hand. Mistakes in
 municipalities should be fixed in Wikidata, because manual edits get lost when the

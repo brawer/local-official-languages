@@ -188,7 +188,13 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
     cldr_locales = cldr_ref.get("locales")
     if not isinstance(cldr_locales, list):
         return ["cldr-reference: missing 'locales' list"]
+    # A language is fine in a country if CLDR has a locale for it, or if CLDR
+    # lists the language as spoken there; CLDR has no locale for, say, Samoan.
     known_locales = {_locale_key(tag) for tag in cldr_locales}
+    for country, languages in cldr_ref.get("territory_languages", {}).items():
+        known_locales.update(
+            _locale_key(localize_tag(tag, country)) for tag in languages
+        )
 
     allowed_top = {"countries", "subdivisions", "municipalities"}
     _check_extra_keys(data, allowed_top, "root", errors)

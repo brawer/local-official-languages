@@ -1,0 +1,149 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+"""Seed the countries in data/001.yaml from Wikidata.
+
+A country is written from Wikidata only if its official languages there match
+the official languages that Unicode CLDR lists for it. Otherwise, the existing
+entry is kept as it is, so entries that were fixed by hand survive a refresh.
+Either way, the differences get reported for review.
+"""
+
+from __future__ import annotations
+
+import sys
+from typing import Any
+
+from local_official_languages.validate import _minimize_tag
+
+ENTITY_PREFIX = "http://www.wikidata.org/entity/"
+
+# CLDR's statuses for a language that is official in a whole territory.
+OFFICIAL_STATUSES = ("official", "de_facto_official")
+
+QUERY = """
+    SELECT ?code ?item ?itemLabel ?language ?rank ?tag ?iso1 ?dissolved WHERE {
+      ?item p:P297 ?codeClaim.
+      ?codeClaim ps:P297 ?code; wikibase:rank ?codeRank.
+      FILTER(?codeRank != wikibase:DeprecatedRank)
+      OPTIONAL {
+        ?item p:P37 ?claim.
+        ?claim ps:P37 ?language; wikibase:rank ?rank.
+        FILTER(?rank != wikibase:DeprecatedRank)
+        FILTER NOT EXISTS { ?claim pq:P582 ?end. }
+        OPTIONAL { ?language wdt:P305 ?tag. }
+        OPTIONAL { ?language wdt:P218 ?iso1. }
+      }
+      OPTIONAL { ?item wdt:P576 ?dissolved. }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+    }"""
+
+
+def _value(row: dict[str, Any], key: str) -> str:
+    return str(row.get(key, {}).get("value", ""))
+
+
+def load_countries(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Return the Wikidata item, name and language tags for each country code.
+
+    When several items have the same code, items that still exist come first,
+    then the oldest item. Preferred claims win over normal ones. Languages
+    without a tag are listed under "untagged".
+    """
+    items: dict[tuple[str, str], dict[str, Any]] = {}
+    for row in rows:
+        code = _value(row, "code")
+        qid = _value(row, "item").removeprefix(ENTITY_PREFIX)
+        item = items.setdefault(
+            (code, qid),
+            {"name": _value(row, "itemLabel"), "dissolved": False, "claims": {}},
+        )
+        item["dissolved"] |= "dissolved" in row
+        if language := _value(row, "language").removeprefix(ENTITY_PREFIX):
+            tag = _value(row, "tag") or _value(row, "iso1")
+            preferred = _value(row, "rank").endswith("PreferredRank")
+            item["claims"].setdefault(language, (preferred, tag))
+
+    countries: dict[str, dict[str, Any]] = {}
+    for (code, qid), item in sorted(
+        items.items(), key=lambda kv: (kv[1]["dissolved"], int(kv[0][1][1:]))
+    ):
+        if code in countries:
+            continue
+        claims = item["claims"]
+        if any(preferred for preferred, _ in claims.values()):
+            claims = {k: v for k, v in claims.items() if v[0]}
+        tags: list[str] = []
+        untagged: list[str] = []
+        for language, (_, tag) in sorted(claims.items()):
+            try:
+                tag = _minimize_tag(tag) if tag else ""
+            except ValueError:
+                tag = ""
+            if not tag:
+                untagged.append(language)
+            elif tag not in tags:
+                tags.append(tag)
+        countries[code] = {
+            "wikidata_id": qid,
+            "name": item["name"],
+            "languages": sorted(tags),
+            "untagged": untagged,
+        }
+    return countries
+
+
+def _base(tags: list[str]) -> set[str]:
+    return {tag.split("-")[0] for tag in tags}
+
+
+def seed_world(
+    data: dict[str, Any],
+    rows: list[dict[str, Any]],
+    cldr_ref: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Return the new list of countries, and print a report."""
+    existing = {c["code"]: c for c in data.get("countries") or []}
+    territory_languages = cldr_ref["territory_languages"]
+    found = load_countries(rows)
+    entries = []
+    written, kept, missing = [], [], []
+    for code in sorted(set(cldr_ref["subdivisions"]) | set(existing)):
+        old = existing.get(code)
+        wd = found.get(code)
+        official = sorted(
+            tag
+            for tag, status in territory_languages.get(code, {}).items()
+            if status in OFFICIAL_STATUSES
+        )
+        if wd and wd["languages"] and _base(wd["languages"]) == _base(official):
+            entry = {
+                "code": code,
+                "wikidata_id": wd["wikidata_id"],
+                "name": old["name"] if old else wd["name"],
+                "languages": wd["languages"],
+            }
+            for key in ("child_default", "disputed"):
+                if old and old.get(key):
+                    entry[key] = old[key]
+            entries.append(entry)
+            written.append(code)
+            continue
+        if old:
+            entries.append(old)
+        line = (
+            f"  {code} {wd['name'] if wd else '?'}: "
+            f"Wikidata {wd['languages'] if wd else '-'}, CLDR {official}"
+        )
+        if wd and wd["untagged"]:
+            line += f", untagged {wd['untagged']}"
+        (kept if old else missing).append(line)
+
+    print(f"Written from Wikidata: {len(written)} countries", file=sys.stderr)
+    if kept:
+        print("\nKept as they are, Wikidata and CLDR differ:", file=sys.stderr)
+        print("\n".join(kept), file=sys.stderr)
+    if missing:
+        print("\nNot written, Wikidata and CLDR differ:", file=sys.stderr)
+        print("\n".join(missing), file=sys.stderr)
+    return entries
