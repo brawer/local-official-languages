@@ -11,8 +11,8 @@ as [BCP 47 tags](https://en.wikipedia.org/wiki/IETF_language_tag). Countries and
 subdivisions can also define a default for the places within them, so you don't
 have to scrape Wikidata or maintain your own tables.
 
-**Status:** Work in progress. The dataset currently contains only a few sample
-entries.
+**Status:** Work in progress. Switzerland is covered down to the municipalities,
+with sources in Wikidata. Other countries only have a few sample entries.
 
 
 ## Usage
