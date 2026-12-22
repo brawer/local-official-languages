@@ -156,9 +156,11 @@ def main() -> None:
                 names, "cldr-core/supplemental/territoryInfo.json"
             )
             subdivisions_member = _find_subdivisions_member(names)
+            locales_member = _find_member(names, "cldr-core/availableLocales.json")
 
             t_payload = json.loads(zf.read(territory_member).decode("utf-8"))
             s_payload = json.loads(zf.read(subdivisions_member).decode("utf-8"))
+            l_payload = json.loads(zf.read(locales_member).decode("utf-8"))
     finally:
         temp_zip.unlink(missing_ok=True)
 
@@ -181,6 +183,7 @@ def main() -> None:
         "archive": asset_name,
         "archive_sha256": archive_sha256,
         "subdivisions": {code: sorted(by_country.get(code, ())) for code in countries},
+        "locales": sorted(l_payload["availableLocales"]["full"]),
     }
 
     args.out.write_text(json.dumps(artifact, indent=2) + "\n", encoding="utf-8")

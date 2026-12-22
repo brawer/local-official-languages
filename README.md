@@ -7,7 +7,8 @@ SPDX-License-Identifier: MIT
 
 A machine-readable dataset of the official languages of countries, their
 subdivisions (such as cantons or states), and municipalities. Languages are given
-as [BCP 47 tags](https://en.wikipedia.org/wiki/IETF_language_tag). Countries and
+as [BCP 47 tags](https://en.wikipedia.org/wiki/IETF_language_tag) that include the
+region, such as `de-CH` for German in Switzerland. Countries and
 subdivisions can also define a default for the places within them, so you don't
 have to scrape Wikidata or maintain your own tables.
 
@@ -47,8 +48,8 @@ def official_languages(qid: str, code: str) -> list[str]:
     return []
 
 
-print(official_languages("Q1034", "CH-BE"))  # Biel/Bienne: ['de', 'fr']
-print(official_languages("Q70", "CH-BE"))  # City of Bern: ['de']
+print(official_languages("Q1034", "CH-BE"))  # Biel/Bienne: ['de-CH', 'fr-CH']
+print(official_languages("Q70", "CH-BE"))  # City of Bern: ['de-CH']
 ```
 
 Municipalities are only listed if their languages differ from the default. The
