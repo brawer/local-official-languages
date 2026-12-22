@@ -87,9 +87,38 @@ def _validate_locales(
     known_locales: set[str],
     errors: list[str],
 ) -> None:
-    """Check that CLDR knows each language in the country of the entry."""
+    """Check that CLDR knows each language in the country of the entry.
+
+    Languages in cldr_disagreements are skipped: there, we know better than
+    CLDR. Such a disagreement must be about a language of the entry, and CLDR
+    must still disagree; otherwise it is no longer needed.
+    """
+    disagreements = entry.get("cldr_disagreements", [])
+    if not isinstance(disagreements, list) or not all(
+        isinstance(tag, str) for tag in disagreements
+    ):
+        errors.append(f"{path}.cldr_disagreements: must be a list of language tags")
+        disagreements = []
+    if len(set(disagreements)) != len(disagreements):
+        errors.append(f"{path}.cldr_disagreements: has duplicates")
+    used: set[str] = set()
+    for key in ("languages", "child_default"):
+        if isinstance(entry.get(key), list):
+            used.update(t for t in entry[key] if isinstance(t, str))
+    for idx, tag in enumerate(disagreements):
+        if tag not in used:
+            errors.append(
+                f"{path}.cldr_disagreements[{idx}]: {tag!r} is not in languages"
+            )
     if not isinstance(country, str) or not COUNTRY_RE.match(country):
         return
+    for idx, tag in enumerate(disagreements):
+        if tag in used and langcodes.tag_is_valid(tag):
+            if _locale_key(localize_tag(tag, country)) in known_locales:
+                errors.append(
+                    f"{path}.cldr_disagreements[{idx}]: CLDR now knows {tag!r} "
+                    f"in {country}, so this is no longer needed"
+                )
     for key in ("languages", "child_default"):
         tags = entry.get(key)
         if not isinstance(tags, list):
@@ -97,10 +126,13 @@ def _validate_locales(
         for idx, tag in enumerate(tags):
             if not isinstance(tag, str) or not langcodes.tag_is_valid(tag):
                 continue
+            if tag in disagreements:
+                continue
             localized = localize_tag(tag, country)
             if _locale_key(localized) not in known_locales:
                 errors.append(
-                    f"{path}.{key}[{idx}]: {localized!r} is not a locale known to CLDR"
+                    f"{path}.{key}[{idx}]: {localized!r} is not a locale known to "
+                    "CLDR; if CLDR is wrong, add it to cldr_disagreements"
                 )
 
 
@@ -223,6 +255,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "name",
                 "languages",
                 "child_default",
+                "cldr_disagreements",
                 "disputed",
             },
             path,
@@ -276,6 +309,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "name",
                 "languages",
                 "child_default",
+                "cldr_disagreements",
                 "disputed",
             },
             path,
@@ -343,6 +377,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "country",
                 "subdivision",
                 "languages",
+                "cldr_disagreements",
                 "disputed",
             },
             path,

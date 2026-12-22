@@ -125,7 +125,7 @@ def seed_world(
                 "name": old["name"] if old else wd["name"],
                 "languages": wd["languages"],
             }
-            for key in ("child_default", "disputed"):
+            for key in ("child_default", "cldr_disagreements", "disputed"):
                 if old and old.get(key):
                     entry[key] = old[key]
             entries.append(entry)

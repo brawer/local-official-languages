@@ -435,6 +435,12 @@ countries:
     name: Italy
     languages: [it]
 
+  - code: JE
+    wikidata_id: Q785
+    name: Jersey
+    languages: [en, fr, nrf]
+    cldr_disagreements: [fr, nrf]
+
   - code: JO
     wikidata_id: Q810
     name: Jordan

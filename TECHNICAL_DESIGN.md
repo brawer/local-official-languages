@@ -36,6 +36,9 @@ Four tools work on this data:
 - CLDR knows each language in the country of the entry: either it has a locale,
   such as `de-CH` for German in Switzerland, or it lists the language as spoken
   in that country, such as Samoan in Samoa. This catches mistyped language codes.
+  Where CLDR is wrong, an entry lists the languages in `cldr_disagreements`, such
+  as `[fr, nrf]` for Jersey. The check skips them, and reports a disagreement
+  that is no longer needed. The output leaves this field out.
 - Wikidata IDs are well-formed and unique. Whether an ID refers to the right place
   is not checked.
 - Subdivisions and municipalities refer to countries and subdivisions that are
