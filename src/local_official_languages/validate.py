@@ -16,7 +16,7 @@ from typing import Any
 
 import langcodes
 
-from local_official_languages.dataset import DATA_DIR, load_dataset
+from local_official_languages.dataset import DATA_DIR, load_dataset, locate
 
 QID_RE = re.compile(r"^Q[1-9][0-9]*$")
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
@@ -398,10 +398,10 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    data, errors = load_dataset(args.data)
+    data, errors, origins = load_dataset(args.data)
     cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
 
-    errors += validate_dataset(data, cldr_ref)
+    errors += [locate(err, origins) for err in validate_dataset(data, cldr_ref)]
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
