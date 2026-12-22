@@ -43,6 +43,11 @@ countries:
     name: American Samoa
     languages: [en, sm]
 
+  - code: AT
+    wikidata_id: Q40
+    name: Austria
+    languages: [de]
+
   - code: AU
     wikidata_id: Q408
     name: Australia
@@ -57,6 +62,11 @@ countries:
     wikidata_id: Q5689
     name: Åland
     languages: [sv]
+
+  - code: AZ
+    wikidata_id: Q227
+    name: Azerbaijan
+    languages: [az]
 
   - code: BA
     wikidata_id: Q225
@@ -179,6 +189,11 @@ countries:
     wikidata_id: Q739
     name: Colombia
     languages: [es]
+
+  - code: CQ
+    wikidata_id: Q3405693
+    name: Sark
+    languages: [en]
 
   - code: CR
     wikidata_id: Q800
@@ -455,6 +470,11 @@ countries:
     name: North Korea
     languages: [ko]
 
+  - code: KR
+    wikidata_id: Q884
+    name: South Korea
+    languages: [ko]
+
   - code: KW
     wikidata_id: Q817
     name: Kuwait
@@ -484,6 +504,11 @@ countries:
     wikidata_id: Q760
     name: Saint Lucia
     languages: [en]
+
+  - code: LI
+    wikidata_id: Q347
+    name: Liechtenstein
+    languages: [de]
 
   - code: LK
     wikidata_id: Q854
@@ -620,6 +645,11 @@ countries:
     name: Niue
     languages: [en, niu]
 
+  - code: NZ
+    wikidata_id: Q664
+    name: New Zealand
+    languages: [en, mi]
+
   - code: OM
     wikidata_id: Q842
     name: Oman
@@ -629,6 +659,11 @@ countries:
     wikidata_id: Q804
     name: Panama
     languages: [es]
+
+  - code: PG
+    wikidata_id: Q691
+    name: Papua New Guinea
+    languages: [en, ho, tpi]
 
   - code: PH
     wikidata_id: Q928
@@ -854,6 +889,11 @@ countries:
     wikidata_id: Q757
     name: Saint Vincent and the Grenadines
     languages: [en]
+
+  - code: VE
+    wikidata_id: Q717
+    name: Venezuela
+    languages: [es]
 
   - code: VG
     wikidata_id: Q25305

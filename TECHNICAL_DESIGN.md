@@ -74,6 +74,12 @@ Wikimedia bot policy. Without it, the tool refuses to run.
    have no official language in Wikidata. Until this is fixed, looking them up
    returns the default of their subdivision, which can be wrong.
 
+Sign languages are left out, for countries and municipalities alike. Some
+countries recognise a sign language in law, but software hardly ever needs it
+when it picks a language for text, and whether such recognition makes a language
+official is often debated. `lol-seed` drops any language that Wikidata classifies
+as a sign language (`Q34228`).
+
 For the countries, Wikidata is often less reliable than for municipalities, so
 `--region 001` works differently:
 
