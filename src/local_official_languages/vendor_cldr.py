@@ -183,6 +183,15 @@ def main() -> None:
         "archive": asset_name,
         "archive_sha256": archive_sha256,
         "subdivisions": {code: sorted(by_country.get(code, ())) for code in countries},
+        "territory_languages": {
+            code: {
+                lang.replace("_", "-"): info.get("_officialStatus", "")
+                for lang, info in sorted(
+                    t_info[code].get("languagePopulation", {}).items()
+                )
+            }
+            for code in countries
+        },
         "locales": sorted(l_payload["availableLocales"]["full"]),
     }
 

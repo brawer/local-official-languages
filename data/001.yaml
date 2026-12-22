@@ -3,11 +3,156 @@
 ---
 
 countries:
+  - code: AD
+    wikidata_id: Q228
+    name: Andorra
+    languages: [ca]
+
+  - code: AE
+    wikidata_id: Q878
+    name: United Arab Emirates
+    languages: [ar]
+
+  - code: AI
+    wikidata_id: Q25228
+    name: Anguilla
+    languages: [en]
+
+  - code: AL
+    wikidata_id: Q222
+    name: Albania
+    languages: [sq]
+
+  - code: AM
+    wikidata_id: Q399
+    name: Armenia
+    languages: [hy]
+
+  - code: AO
+    wikidata_id: Q916
+    name: Angola
+    languages: [pt]
+
+  - code: AR
+    wikidata_id: Q414
+    name: Argentina
+    languages: [es]
+
+  - code: AS
+    wikidata_id: Q16641
+    name: American Samoa
+    languages: [en, sm]
+
+  - code: AU
+    wikidata_id: Q408
+    name: Australia
+    languages: [en]
+
+  - code: AW
+    wikidata_id: Q21203
+    name: Aruba
+    languages: [nl, pap]
+
+  - code: AX
+    wikidata_id: Q5689
+    name: Åland
+    languages: [sv]
+
+  - code: BA
+    wikidata_id: Q225
+    name: Bosnia and Herzegovina
+    languages: [bs, hr, sr]
+
+  - code: BD
+    wikidata_id: Q902
+    name: Bangladesh
+    languages: [bn]
+
+  - code: BE
+    wikidata_id: Q31
+    name: Belgium
+    languages: [de, fr, nl]
+
+  - code: BG
+    wikidata_id: Q219
+    name: Bulgaria
+    languages: [bg]
+
+  - code: BH
+    wikidata_id: Q398
+    name: Bahrain
+    languages: [ar]
+
+  - code: BI
+    wikidata_id: Q967
+    name: Burundi
+    languages: [en, fr, rn]
+
+  - code: BJ
+    wikidata_id: Q962
+    name: Benin
+    languages: [fr]
+
+  - code: BL
+    wikidata_id: Q25362
+    name: Saint Barthélemy
+    languages: [fr]
+
+  - code: BM
+    wikidata_id: Q23635
+    name: Bermuda
+    languages: [en]
+
+  - code: BR
+    wikidata_id: Q155
+    name: Brazil
+    languages: [pt]
+
+  - code: BS
+    wikidata_id: Q778
+    name: The Bahamas
+    languages: [en]
+
+  - code: BT
+    wikidata_id: Q917
+    name: Bhutan
+    languages: [dz]
+
+  - code: BY
+    wikidata_id: Q184
+    name: Belarus
+    languages: [be, ru]
+
+  - code: BZ
+    wikidata_id: Q242
+    name: Belize
+    languages: [en]
+
   - code: CA
     wikidata_id: Q16
     name: Canada
     languages: [en, fr]
     child_default: [en]
+
+  - code: CC
+    wikidata_id: Q36004
+    name: Cocos (Keeling) Islands
+    languages: [en]
+
+  - code: CD
+    wikidata_id: Q974
+    name: Democratic Republic of the Congo
+    languages: [fr]
+
+  - code: CF
+    wikidata_id: Q929
+    name: Central African Republic
+    languages: [fr, sg]
+
+  - code: CG
+    wikidata_id: Q971
+    name: Republic of the Congo
+    languages: [fr]
 
   - code: CH
     wikidata_id: Q39
@@ -15,7 +160,737 @@ countries:
     languages: [de, fr, it, rm]
     child_default: [de]
 
+  - code: CI
+    wikidata_id: Q1008
+    name: Ivory Coast
+    languages: [fr]
+
+  - code: CL
+    wikidata_id: Q298
+    name: Chile
+    languages: [es]
+
+  - code: CM
+    wikidata_id: Q1009
+    name: Cameroon
+    languages: [en, fr]
+
+  - code: CO
+    wikidata_id: Q739
+    name: Colombia
+    languages: [es]
+
+  - code: CR
+    wikidata_id: Q800
+    name: Costa Rica
+    languages: [es]
+
+  - code: CU
+    wikidata_id: Q241
+    name: Cuba
+    languages: [es]
+
+  - code: CX
+    wikidata_id: Q31063
+    name: Christmas Island
+    languages: [en]
+
+  - code: CY
+    wikidata_id: Q229
+    name: Cyprus
+    languages: [el, tr]
+
+  - code: CZ
+    wikidata_id: Q213
+    name: Czech Republic
+    languages: [cs]
+
+  - code: DE
+    wikidata_id: Q183
+    name: Germany
+    languages: [de]
+
+  - code: DJ
+    wikidata_id: Q977
+    name: Djibouti
+    languages: [ar, fr]
+
+  - code: DK
+    wikidata_id: Q35
+    name: Denmark
+    languages: [da]
+
+  - code: DM
+    wikidata_id: Q784
+    name: Dominica
+    languages: [en]
+
+  - code: DO
+    wikidata_id: Q786
+    name: Dominican Republic
+    languages: [es]
+
+  - code: EE
+    wikidata_id: Q191
+    name: Estonia
+    languages: [et]
+
+  - code: EG
+    wikidata_id: Q79
+    name: Egypt
+    languages: [ar]
+
+  - code: EH
+    wikidata_id: Q6250
+    name: Western Sahara
+    languages: [ar]
+
+  - code: ER
+    wikidata_id: Q986
+    name: Eritrea
+    languages: [ar, en, ti]
+
+  - code: ES
+    wikidata_id: Q29
+    name: Spain
+    languages: [es]
+
+  - code: ET
+    wikidata_id: Q115
+    name: Ethiopia
+    languages: [am]
+
+  - code: FI
+    wikidata_id: Q33
+    name: Finland
+    languages: [fi, sv]
+
+  - code: FJ
+    wikidata_id: Q712
+    name: Fiji
+    languages: [en, fj, hif]
+
+  - code: FK
+    wikidata_id: Q9648
+    name: Falkland Islands
+    languages: [en-GB]
+
+  - code: FM
+    wikidata_id: Q702
+    name: Federated States of Micronesia
+    languages: [en]
+
+  - code: FR
+    wikidata_id: Q142
+    name: France
+    languages: [fr]
+
+  - code: GA
+    wikidata_id: Q1000
+    name: Gabon
+    languages: [fr]
+
+  - code: GB
+    wikidata_id: Q145
+    name: United Kingdom
+    languages: [en]
+
+  - code: GE
+    wikidata_id: Q230
+    name: Georgia
+    languages: [ka]
+
+  - code: GG
+    wikidata_id: Q25230
+    name: Guernsey
+    languages: [en]
+
+  - code: GH
+    wikidata_id: Q117
+    name: Ghana
+    languages: [en]
+
+  - code: GI
+    wikidata_id: Q1410
+    name: Gibraltar
+    languages: [en-GB]
+
+  - code: GL
+    wikidata_id: Q223
+    name: Greenland
+    languages: [kl]
+
+  - code: GM
+    wikidata_id: Q1005
+    name: The Gambia
+    languages: [en]
+
+  - code: GN
+    wikidata_id: Q1006
+    name: Guinea
+    languages: [fr]
+
+  - code: GQ
+    wikidata_id: Q983
+    name: Equatorial Guinea
+    languages: [es, fr, pt]
+
+  - code: GS
+    wikidata_id: Q35086
+    name: South Georgia and the South Sandwich Islands
+    languages: [en]
+
+  - code: GT
+    wikidata_id: Q774
+    name: Guatemala
+    languages: [es]
+
+  - code: GU
+    wikidata_id: Q16635
+    name: Guam
+    languages: [ch, en]
+
+  - code: GW
+    wikidata_id: Q1007
+    name: Guinea-Bissau
+    languages: [pt]
+
+  - code: GY
+    wikidata_id: Q734
+    name: Guyana
+    languages: [en]
+
+  - code: HN
+    wikidata_id: Q783
+    name: Honduras
+    languages: [es]
+
+  - code: HR
+    wikidata_id: Q224
+    name: Croatia
+    languages: [hr]
+
+  - code: HT
+    wikidata_id: Q790
+    name: Haiti
+    languages: [fr, ht]
+
+  - code: HU
+    wikidata_id: Q28
+    name: Hungary
+    languages: [hu]
+
+  - code: ID
+    wikidata_id: Q252
+    name: Indonesia
+    languages: [id]
+
+  - code: IE
+    wikidata_id: Q27
+    name: Republic of Ireland
+    languages: [en, ga]
+
+  - code: IM
+    wikidata_id: Q9676
+    name: Isle of Man
+    languages: [en, gv]
+
   - code: IN
     wikidata_id: Q668
     name: India
-    languages: [hi, en]
+    languages: [en, hi]
+
+  - code: IO
+    wikidata_id: Q43448
+    name: British Indian Ocean Territory
+    languages: [en]
+
+  - code: IR
+    wikidata_id: Q794
+    name: Iran
+    languages: [fa]
+
+  - code: IS
+    wikidata_id: Q189
+    name: Iceland
+    languages: [is]
+
+  - code: IT
+    wikidata_id: Q38
+    name: Italy
+    languages: [it]
+
+  - code: JO
+    wikidata_id: Q810
+    name: Jordan
+    languages: [ar]
+
+  - code: JP
+    wikidata_id: Q17
+    name: Japan
+    languages: [ja]
+
+  - code: KE
+    wikidata_id: Q114
+    name: Kenya
+    languages: [en, sw]
+
+  - code: KH
+    wikidata_id: Q424
+    name: Cambodia
+    languages: [km]
+
+  - code: KI
+    wikidata_id: Q710
+    name: Kiribati
+    languages: [en, gil]
+
+  - code: KN
+    wikidata_id: Q763
+    name: Saint Kitts and Nevis
+    languages: [en]
+
+  - code: KP
+    wikidata_id: Q423
+    name: North Korea
+    languages: [ko]
+
+  - code: KW
+    wikidata_id: Q817
+    name: Kuwait
+    languages: [ar]
+
+  - code: KY
+    wikidata_id: Q5785
+    name: Cayman Islands
+    languages: [en]
+
+  - code: KZ
+    wikidata_id: Q232
+    name: Kazakhstan
+    languages: [kk, ru]
+
+  - code: LA
+    wikidata_id: Q819
+    name: Laos
+    languages: [lo]
+
+  - code: LB
+    wikidata_id: Q822
+    name: Lebanon
+    languages: [ar]
+
+  - code: LC
+    wikidata_id: Q760
+    name: Saint Lucia
+    languages: [en]
+
+  - code: LK
+    wikidata_id: Q854
+    name: Sri Lanka
+    languages: [si, ta]
+
+  - code: LR
+    wikidata_id: Q1014
+    name: Liberia
+    languages: [en]
+
+  - code: LS
+    wikidata_id: Q1013
+    name: Lesotho
+    languages: [en, st]
+
+  - code: LT
+    wikidata_id: Q37
+    name: Lithuania
+    languages: [lt]
+
+  - code: LU
+    wikidata_id: Q32
+    name: Luxembourg
+    languages: [de, fr, lb]
+
+  - code: LV
+    wikidata_id: Q211
+    name: Latvia
+    languages: [lv]
+
+  - code: LY
+    wikidata_id: Q1016
+    name: Libya
+    languages: [ar]
+
+  - code: MC
+    wikidata_id: Q235
+    name: Monaco
+    languages: [fr]
+
+  - code: MD
+    wikidata_id: Q217
+    name: Moldova
+    languages: [ro]
+
+  - code: ME
+    wikidata_id: Q236
+    name: Montenegro
+    languages: [sr-ME]
+
+  - code: MF
+    wikidata_id: Q126125
+    name: Saint-Martin
+    languages: [fr]
+
+  - code: MH
+    wikidata_id: Q709
+    name: Marshall Islands
+    languages: [en, mh]
+
+  - code: MM
+    wikidata_id: Q836
+    name: Myanmar
+    languages: [my]
+
+  - code: MN
+    wikidata_id: Q711
+    name: Mongolia
+    languages: [mn]
+
+  - code: MS
+    wikidata_id: Q13353
+    name: Montserrat
+    languages: [en]
+
+  - code: MT
+    wikidata_id: Q233
+    name: Malta
+    languages: [en, mt]
+
+  - code: MU
+    wikidata_id: Q1027
+    name: Mauritius
+    languages: [en, fr]
+
+  - code: MV
+    wikidata_id: Q826
+    name: Maldives
+    languages: [dv]
+
+  - code: MY
+    wikidata_id: Q833
+    name: Malaysia
+    languages: [ms]
+
+  - code: MZ
+    wikidata_id: Q1029
+    name: Mozambique
+    languages: [pt]
+
+  - code: NA
+    wikidata_id: Q1030
+    name: Namibia
+    languages: [en]
+
+  - code: NC
+    wikidata_id: Q33788
+    name: New Caledonia
+    languages: [fr]
+
+  - code: NI
+    wikidata_id: Q811
+    name: Nicaragua
+    languages: [es]
+
+  - code: NL
+    wikidata_id: Q29999
+    name: Kingdom of the Netherlands
+    languages: [nl]
+
+  - code: NP
+    wikidata_id: Q837
+    name: Nepal
+    languages: [ne]
+
+  - code: NR
+    wikidata_id: Q697
+    name: Nauru
+    languages: [en, na]
+
+  - code: NU
+    wikidata_id: Q34020
+    name: Niue
+    languages: [en, niu]
+
+  - code: OM
+    wikidata_id: Q842
+    name: Oman
+    languages: [ar]
+
+  - code: PA
+    wikidata_id: Q804
+    name: Panama
+    languages: [es]
+
+  - code: PH
+    wikidata_id: Q928
+    name: Philippines
+    languages: [en, fil]
+
+  - code: PK
+    wikidata_id: Q843
+    name: Pakistan
+    languages: [en, ur]
+
+  - code: PL
+    wikidata_id: Q36
+    name: Poland
+    languages: [pl]
+
+  - code: PM
+    wikidata_id: Q34617
+    name: Saint Pierre and Miquelon
+    languages: [fr]
+
+  - code: PR
+    wikidata_id: Q1183
+    name: Puerto Rico
+    languages: [en, es]
+
+  - code: PS
+    wikidata_id: Q219060
+    name: Palestine
+    languages: [ar]
+
+  - code: PT
+    wikidata_id: Q45
+    name: Portugal
+    languages: [pt]
+
+  - code: PY
+    wikidata_id: Q733
+    name: Paraguay
+    languages: [es, gn]
+
+  - code: QA
+    wikidata_id: Q846
+    name: Qatar
+    languages: [ar]
+
+  - code: RE
+    wikidata_id: Q17070
+    name: Réunion
+    languages: [fr]
+
+  - code: RO
+    wikidata_id: Q218
+    name: Romania
+    languages: [ro]
+
+  - code: RS
+    wikidata_id: Q403
+    name: Serbia
+    languages: [sr]
+
+  - code: RU
+    wikidata_id: Q159
+    name: Russia
+    languages: [ru]
+
+  - code: SA
+    wikidata_id: Q851
+    name: Saudi Arabia
+    languages: [ar]
+
+  - code: SB
+    wikidata_id: Q685
+    name: Solomon Islands
+    languages: [en]
+
+  - code: SD
+    wikidata_id: Q1049
+    name: Sudan
+    languages: [ar, en]
+
+  - code: SE
+    wikidata_id: Q34
+    name: Sweden
+    languages: [sv]
+
+  - code: SH
+    wikidata_id: Q192184
+    name: 'Saint Helena, Ascension and Tristan da Cunha'
+    languages: [en]
+
+  - code: SI
+    wikidata_id: Q215
+    name: Slovenia
+    languages: [sl]
+
+  - code: SK
+    wikidata_id: Q214
+    name: Slovakia
+    languages: [sk]
+
+  - code: SM
+    wikidata_id: Q238
+    name: San Marino
+    languages: [it]
+
+  - code: SO
+    wikidata_id: Q1045
+    name: Somalia
+    languages: [ar, so]
+
+  - code: SR
+    wikidata_id: Q730
+    name: Suriname
+    languages: [nl]
+
+  - code: SS
+    wikidata_id: Q958
+    name: South Sudan
+    languages: [en]
+
+  - code: ST
+    wikidata_id: Q1039
+    name: São Tomé and Príncipe
+    languages: [pt]
+
+  - code: SV
+    wikidata_id: Q792
+    name: El Salvador
+    languages: [es]
+
+  - code: SX
+    wikidata_id: Q26273
+    name: Sint Maarten
+    languages: [en, nl]
+
+  - code: SY
+    wikidata_id: Q858
+    name: Syria
+    languages: [ar]
+
+  - code: SZ
+    wikidata_id: Q1050
+    name: Eswatini
+    languages: [en, ss]
+
+  - code: TC
+    wikidata_id: Q18221
+    name: Turks and Caicos Islands
+    languages: [en]
+
+  - code: TD
+    wikidata_id: Q657
+    name: Chad
+    languages: [ar, fr]
+
+  - code: TG
+    wikidata_id: Q945
+    name: Togo
+    languages: [fr]
+
+  - code: TH
+    wikidata_id: Q869
+    name: Thailand
+    languages: [th]
+
+  - code: TJ
+    wikidata_id: Q863
+    name: Tajikistan
+    languages: [tg]
+
+  - code: TK
+    wikidata_id: Q36823
+    name: Tokelau
+    languages: [en, tkl]
+
+  - code: TL
+    wikidata_id: Q574
+    name: Timor-Leste
+    languages: [pt, tet]
+
+  - code: TM
+    wikidata_id: Q874
+    name: Turkmenistan
+    languages: [tk]
+
+  - code: TO
+    wikidata_id: Q678
+    name: Tonga
+    languages: [en, to]
+
+  - code: TR
+    wikidata_id: Q43
+    name: Turkey
+    languages: [tr]
+
+  - code: TT
+    wikidata_id: Q754
+    name: Trinidad and Tobago
+    languages: [en]
+
+  - code: TV
+    wikidata_id: Q672
+    name: Tuvalu
+    languages: [en, tvl]
+
+  - code: TZ
+    wikidata_id: Q924
+    name: Tanzania
+    languages: [en, sw]
+
+  - code: UG
+    wikidata_id: Q1036
+    name: Uganda
+    languages: [en, sw]
+
+  - code: UM
+    wikidata_id: Q16645
+    name: United States Minor Outlying Islands
+    languages: [en]
+
+  - code: VC
+    wikidata_id: Q757
+    name: Saint Vincent and the Grenadines
+    languages: [en]
+
+  - code: VG
+    wikidata_id: Q25305
+    name: British Virgin Islands
+    languages: [en]
+
+  - code: VI
+    wikidata_id: Q11703
+    name: United States Virgin Islands
+    languages: [en]
+
+  - code: VN
+    wikidata_id: Q881
+    name: Vietnam
+    languages: [vi]
+
+  - code: VU
+    wikidata_id: Q686
+    name: Vanuatu
+    languages: [bi, en, fr]
+
+  - code: WS
+    wikidata_id: Q683
+    name: Samoa
+    languages: [en, sm]
+
+  - code: XK
+    wikidata_id: Q1246
+    name: Kosovo
+    languages: [sq, sr]
+
+  - code: YE
+    wikidata_id: Q805
+    name: Yemen
+    languages: [ar]
+
+  - code: ZM
+    wikidata_id: Q953
+    name: Zambia
+    languages: [en]

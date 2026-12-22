@@ -1,10 +1,11 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: MIT
 
-"""Seed the municipalities in data/XX.yaml from Wikidata.
+"""Seed data/XX.yaml from Wikidata: the countries for 001, or municipalities.
 
-Only municipalities whose languages differ from the default of their subdivision
-are written. Existing municipalities of the seeded country get replaced.
+For a country, only municipalities whose languages differ from the default of
+their subdivision are written. Existing municipalities of the country get
+replaced. For 001, see world.py.
 """
 
 from __future__ import annotations
@@ -25,6 +26,9 @@ from pathlib import Path
 from typing import Any
 
 import yaml
+
+from local_official_languages import world
+from local_official_languages.dataset import WORLD
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 REPO_URL = "https://github.com/brawer/local-official-languages"
@@ -243,8 +247,12 @@ def _scalar(value: str) -> str:
 
 
 def format_municipalities(entries: list[dict[str, Any]]) -> str:
+    return format_section("municipalities", entries)
+
+
+def format_section(section: str, entries: list[dict[str, Any]]) -> str:
     if not entries:
-        return "municipalities: []\n"
+        return f"{section}: []\n"
     blocks = []
     for entry in entries:
         lines = []
@@ -257,7 +265,7 @@ def format_municipalities(entries: list[dict[str, Any]]) -> str:
                 text = _scalar(value)
             lines.append(f"{key}: {text}")
         blocks.append("  - " + "\n    ".join(lines) + "\n")
-    return "municipalities:\n" + "\n".join(blocks)
+    return f"{section}:\n" + "\n".join(blocks)
 
 
 def replace_municipalities(source: str, entries: list[dict[str, Any]]) -> str:
@@ -370,16 +378,24 @@ def main() -> None:
         "as required by the Wikimedia bot policy. Required.",
     )
     parser.add_argument(
-        "--country",
-        choices=sorted(COUNTRIES),
-        default="CH",
-        help="ISO code of the country to seed.",
+        "--region",
+        choices=[WORLD, *sorted(COUNTRIES)],
+        required=True,
+        help=f"What to seed: {WORLD} for the countries, or a country code "
+        "for its municipalities.",
+    )
+    parser.add_argument(
+        "--cldr-ref",
+        type=Path,
+        default=Path("vendor/cldr-reference.json"),
+        help="Path to vendored CLDR reference JSON, used when seeding 001.",
     )
     parser.add_argument(
         "--data",
         type=Path,
         default=Path("data"),
-        help="Directory with the YAML source files; data/XX.yaml gets modified.",
+        help="Directory with the YAML source files; the file of the region "
+        "gets modified.",
     )
     parser.add_argument(
         "--cache-dir",
@@ -397,11 +413,28 @@ def main() -> None:
     if not contact or not contact.isprintable():
         parser.error("please pass your e-mail address with --contact")
 
-    config = COUNTRIES[args.country]
     user_agent = f"LocalOfficialLanguagesBot/0.1 ({REPO_URL}; {contact})"
+    cache_dir = args.cache_dir / args.region
+    path = args.data / f"{args.region}.yaml"
+    source = path.read_text(encoding="utf-8")
+    data = yaml.safe_load(source)
+
+    if args.region == WORLD:
+        cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
+        rows = run_query("countries", world.QUERY, cache_dir, user_agent, args.refresh)
+        countries = world.seed_world(data, rows, cldr_ref)
+        path.write_text(
+            source.split("\ncountries:", 1)[0]
+            + "\n"
+            + format_section("countries", countries),
+            encoding="utf-8",
+        )
+        print(f"\nWrote {len(countries)} countries to {path}.")
+        return
+
+    config = COUNTRIES[args.region]
 
     def run(name: str, query: str) -> list[dict[str, Any]]:
-        cache_dir = args.cache_dir / args.country
         return run_query(name, query, cache_dir, user_agent, args.refresh)
 
     # Wikidata allows five parallel queries per client.
@@ -411,9 +444,7 @@ def main() -> None:
             zip(queries, pool.map(run, queries, queries.values()), strict=True)
         )
 
-    path = args.data / f"{args.country}.yaml"
-    source = path.read_text(encoding="utf-8")
-    entries = seed(args.country, config, yaml.safe_load(source), results, run)
+    entries = seed(args.region, config, data, results, run)
     path.write_text(replace_municipalities(source, entries), encoding="utf-8")
     print(f"\nWrote {len(entries)} municipalities to {path}.")
 
