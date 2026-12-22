@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+from __future__ import annotations
+
+from sparql import row
+
+from local_official_languages.world import load_countries, seed_world
+
+CLDR = {
+    "subdivisions": {"AT": [], "CA": [], "GR": [], "WS": []},
+    "territory_languages": {
+        "AT": {"de": "official", "hr": "official_regional"},
+        "CA": {"en": "official", "fr": "official"},
+        "GR": {"el": "official"},
+        "WS": {"en": "official", "sm": "official"},
+    },
+}
+
+
+def lang(code, qid, name, language, tag, rank="NormalRank", **extra):
+    return row(
+        code=code,
+        item=qid,
+        itemLabel=(name, "en"),
+        language=language,
+        rank=rank,
+        tag=tag,
+        **extra,
+    )
+
+
+ROWS = [
+    lang("AT", "Q40", "Austria", "Q188", "de"),
+    lang("CA", "Q16", "Canada", "Q1860", "en"),
+    lang("CA", "Q16", "Canada", "Q150", "fr"),
+    lang("GR", "Q41", "Greece", "Q34934", "grk"),
+    lang("WS", "Q683", "Samoa", "Q34011", "sm"),
+    lang("WS", "Q683", "Samoa", "Q1860", "en-US"),
+]
+
+
+def test_load_countries_minimizes_and_sorts_tags():
+    countries = load_countries(ROWS)
+    assert countries["WS"] == {
+        "wikidata_id": "Q683",
+        "name": "Samoa",
+        "languages": ["en", "sm"],
+        "untagged": [],
+    }
+
+
+def test_load_countries_prefers_existing_items_and_preferred_claims():
+    rows = [
+        lang("CY", "Q229", "Cyprus", "Q9129", "el"),
+        lang("CY", "Q229", "Cyprus", "Q256", "tr", rank="PreferredRank"),
+        lang("CY", "Q2", "Old Cyprus", "Q9129", "el", dissolved="1960"),
+        row(
+            code="CY",
+            item="Q229",
+            itemLabel=("Cyprus", "en"),
+            language="Q5",
+            rank="PreferredRank",
+        ),
+    ]
+    assert load_countries(rows)["CY"] == {
+        "wikidata_id": "Q229",
+        "name": "Cyprus",
+        "languages": ["tr"],
+        "untagged": ["Q5"],
+    }
+
+
+def test_seed_world_writes_only_where_wikidata_and_cldr_agree(capsys):
+    data = {
+        "countries": [
+            {
+                "code": "CA",
+                "wikidata_id": "Q16",
+                "name": "Canada",
+                "languages": ["fr", "en"],
+                "child_default": ["en"],
+            },
+            {"code": "GR", "wikidata_id": "Q41", "name": "Greece", "languages": ["el"]},
+        ]
+    }
+    entries = {e["code"]: e for e in seed_world(data, ROWS, CLDR)}
+    # Agreement: written from Wikidata, sorted, child_default kept.
+    assert entries["CA"] == {
+        "code": "CA",
+        "wikidata_id": "Q16",
+        "name": "Canada",
+        "languages": ["en", "fr"],
+        "child_default": ["en"],
+    }
+    assert entries["AT"]["languages"] == ["de"]
+    assert entries["WS"]["languages"] == ["en", "sm"]
+    # Disagreement: the existing entry stays as it is.
+    assert entries["GR"] == data["countries"][1]
+    report = capsys.readouterr().err
+    assert "GR Greece: Wikidata ['grk'], CLDR ['el']" in report

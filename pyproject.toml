@@ -23,6 +23,7 @@ lol-vendor-cldr = "local_official_languages.vendor_cldr:main"
 
 [dependency-groups]
 dev = [
+  "pytest>=9.2.0",
   "ruff",
 ]
 
@@ -36,3 +37,8 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers"]
+filterwarnings = ["error"]

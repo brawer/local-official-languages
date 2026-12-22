@@ -23,8 +23,11 @@ jobs:
 
       - name: Lint and check formatting
         run: |
-          uv run --locked --group dev ruff check src/
-          uv run --locked --group dev ruff format --check src/
+          uv run --locked --group dev ruff check src/ tests/
+          uv run --locked --group dev ruff format --check src/ tests/
+
+      - name: Run unit tests
+        run: uv run --locked --group dev pytest
 
       - name: Check REUSE compliance
         run: uvx reuse@6.3.0 lint

@@ -33,7 +33,7 @@ def _minimize_tag(raw_tag: str) -> str:
     maximized = lang.maximize()
 
     # Drop region if it matches the default maximized region for this tag.
-    if lang.region and maximized.region == lang.region:
+    if lang.territory and maximized.territory == lang.territory:
         without_region = langcodes.Language.make(
             language=lang.language,
             script=lang.script,
