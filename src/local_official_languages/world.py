@@ -31,6 +31,8 @@ QUERY = """
         ?claim ps:P37 ?language; wikibase:rank ?rank.
         FILTER(?rank != wikibase:DeprecatedRank)
         FILTER NOT EXISTS { ?claim pq:P582 ?end. }
+        # Sign languages are left out; see TECHNICAL_DESIGN.md.
+        FILTER NOT EXISTS { ?language wdt:P31/wdt:P279* wd:Q34228. }
         OPTIONAL { ?language wdt:P305 ?tag. }
         OPTIONAL { ?language wdt:P218 ?iso1. }
       }

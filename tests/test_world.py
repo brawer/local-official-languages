@@ -99,3 +99,12 @@ def test_seed_world_writes_only_where_wikidata_and_cldr_agree(capsys):
     assert entries["GR"] == data["countries"][1]
     report = capsys.readouterr().err
     assert "GR Greece: Wikidata ['grk'], CLDR ['el']" in report
+
+
+def test_queries_leave_out_sign_languages():
+    from local_official_languages.seed import COUNTRIES, build_queries
+    from local_official_languages.world import QUERY
+
+    sign = "?language wdt:P31/wdt:P279* wd:Q34228."
+    assert sign in QUERY
+    assert sign in build_queries(COUNTRIES["CH"])["languages"]
