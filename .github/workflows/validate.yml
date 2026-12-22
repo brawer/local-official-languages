@@ -29,10 +29,10 @@ jobs:
       - name: Check REUSE compliance
         run: uvx reuse@6.3.0 lint
 
-      - name: Validate official_languages.yaml
+      - name: Validate the data
         run: |
           uv run lol-validate \
-            --data data/official_languages.yaml \
+            --data data \
             --cldr-ref vendor/cldr-reference.json
 
   validate-bom:

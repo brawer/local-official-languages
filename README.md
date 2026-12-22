@@ -79,7 +79,7 @@ so that, for example, a filter for `pt` also finds `pt-BR`.
 
 ## Licensing
 
-- The output data and its source, `data/official_languages.yaml`, are released
+- The output data and its source in `data/` are released
   under [CC0-1.0](LICENSES/CC0-1.0.txt).
 - The pipeline code (the scripts in this repository) is licensed under
   [MIT](LICENSES/MIT.txt).

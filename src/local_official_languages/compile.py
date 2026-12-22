@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: MIT
 
-"""Compile official_languages.yaml into runtime JSON and a CycloneDX 1.7 BOM."""
+"""Compile the YAML sources in data/ into runtime JSON and a CycloneDX 1.7 BOM."""
 
 from __future__ import annotations
 
@@ -9,13 +9,13 @@ import argparse
 import hashlib
 import json
 import os
+import sys
 import uuid
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-import yaml
-
+from local_official_languages.dataset import DATA_DIR, merge_sources, read_sources
 from local_official_languages.validate import localize_tag
 
 CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
@@ -23,7 +23,7 @@ CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 # The license of our output data file.
 DATASET_LICENSE = "CC0-1.0"
 
-# The license of our input file, data/official_languages.yaml.
+# The license of our input files, data/*.yaml.
 SOURCE_LICENSE = "CC0-1.0"
 
 # The license of the tool code of the local-official-languages ("lol") project,
@@ -116,14 +116,20 @@ def compile_runtime_dataset(
 
 
 def build_cyclonedx_bom(
-    source_bytes: bytes,
+    sources: dict[str, bytes],
     runtime_bytes: bytes,
     cldr_ref: dict[str, Any],
     dataset_version: str,
     *,
     source_date_epoch: int | None = None,
 ) -> dict[str, Any]:
-    source_sha256 = hashlib.sha256(source_bytes).hexdigest()
+    source_hashes = {
+        name: hashlib.sha256(content).hexdigest()
+        for name, content in sorted(sources.items())
+    }
+    source_sha256 = hashlib.sha256(
+        "".join(f"{h}  {n}\n" for n, h in source_hashes.items()).encode("utf-8")
+    ).hexdigest()
     runtime_sha256 = hashlib.sha256(runtime_bytes).hexdigest()
     runtime_purl = f"pkg:generic/brawer/local-official-languages@{dataset_version}"
     cldr_version = str(cldr_ref.get("version", ""))
@@ -149,16 +155,22 @@ def build_cyclonedx_bom(
         f"{source_sha256}:{runtime_sha256}:{cldr_sha256}",
     )
 
-    source_component: dict[str, Any] = {
-        "type": "data",
-        "bom-ref": "input-official-languages",
-        "supplier": lol_supplier,
-        "group": "brawer.ch",
-        "name": "official_languages.yaml",
-        "version": dataset_version,
-        "licenses": _license_entry(SOURCE_LICENSE),
-        "hashes": [{"alg": "SHA-256", "content": source_sha256}],
-    }
+    source_components: list[dict[str, Any]] = [
+        {
+            "type": "data",
+            "bom-ref": f"input-{name.removesuffix('.yaml')}",
+            "supplier": lol_supplier,
+            "group": "brawer.ch",
+            "name": f"data/{name}",
+            "version": dataset_version,
+            "licenses": _license_entry(SOURCE_LICENSE),
+            "hashes": [{"alg": "SHA-256", "content": sha256}],
+        }
+        for name, sha256 in source_hashes.items()
+    ]
+    source_inputs = [
+        {"resource": {"ref": component["bom-ref"]}} for component in source_components
+    ]
 
     cldr_component: dict[str, Any] = {
         "type": "data",
@@ -238,7 +250,7 @@ def build_cyclonedx_bom(
                         "version": dataset_version,
                         "licenses": _license_entry(LOL_TOOLS_LICENSE),
                     },
-                    source_component,
+                    *source_components,
                     cldr_component,
                 ],
                 "workflows": [
@@ -252,7 +264,7 @@ def build_cyclonedx_bom(
                                 "uid": "lol-validate",
                                 "taskTypes": ["lint", "test"],
                                 "inputs": [
-                                    {"resource": {"ref": "input-official-languages"}},
+                                    *source_inputs,
                                     {"resource": {"ref": "input-cldr-reference"}},
                                 ],
                             },
@@ -260,9 +272,7 @@ def build_cyclonedx_bom(
                                 "bom-ref": "task-compile",
                                 "uid": "lol-compile",
                                 "taskTypes": ["build"],
-                                "inputs": [
-                                    {"resource": {"ref": "input-official-languages"}},
-                                ],
+                                "inputs": source_inputs,
                                 "outputs": [
                                     {"resource": {"ref": "local-official-languages"}},
                                 ],
@@ -280,8 +290,8 @@ def main() -> None:
     parser.add_argument(
         "--data",
         type=Path,
-        default=Path("data/official_languages.yaml"),
-        help="Path to official_languages.yaml.",
+        default=DATA_DIR,
+        help="Directory with the YAML source files.",
     )
     parser.add_argument(
         "--cldr-ref",
@@ -314,8 +324,12 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    source_bytes = args.data.read_bytes()
-    data = yaml.safe_load(source_bytes)
+    sources = read_sources(args.data)
+    data, errors = merge_sources(sources)
+    if errors:
+        for err in errors:
+            print(f"ERROR: {err}", file=sys.stderr)
+        sys.exit(1)
     cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
 
     runtime_obj = compile_runtime_dataset(data, cldr_ref, args.dataset_version)
@@ -325,7 +339,7 @@ def main() -> None:
     args.out_json.write_bytes(runtime_bytes)
 
     bom_obj = build_cyclonedx_bom(
-        source_bytes,
+        sources,
         runtime_bytes,
         cldr_ref,
         args.dataset_version,

@@ -2,24 +2,6 @@
 # SPDX-License-Identifier: CC0-1.0
 ---
 
-countries:
-  - code: CA
-    wikidata_id: Q16
-    name: Canada
-    languages: [en, fr]
-    child_default: [en]
-
-  - code: CH
-    wikidata_id: Q39
-    name: Switzerland
-    languages: [de, fr, it, rm]
-    child_default: [de]
-
-  - code: IN
-    wikidata_id: Q668
-    name: India
-    languages: [hi, en]
-
 subdivisions:
   - code: CH-AG
     country: CH
@@ -181,19 +163,7 @@ subdivisions:
     name: Zürich
     languages: [de]
 
-  - code: IN-GJ
-    country: IN
-    wikidata_id: Q1061
-    name: Gujarat
-    languages: [gu, hi]
-    child_default: [gu]
-
 municipalities:
-  - wikidata_id: Q1930
-    name: Ottawa
-    country: CA
-    languages: [en, fr]
-
   - wikidata_id: Q67296
     name: Belprahon
     country: CH

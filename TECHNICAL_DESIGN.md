@@ -11,7 +11,7 @@ The project keeps three kinds of data apart:
 
 | Data | Location | Purpose |
 | --- | --- | --- |
-| Source | `data/official_languages.yaml` | Curated by humans |
+| Source | `data/*.yaml` | Curated by humans |
 | Reference | `vendor/cldr-reference.json` | Validates the source; extracted from Unicode CLDR |
 | Output | `dist/` | Compiled dataset (JSON) and its bill of materials (CycloneDX 1.7); not checked in |
 
@@ -44,7 +44,7 @@ materials against the CycloneDX schema, and checks code style and REUSE complian
 
 ## Seeding from Wikidata
 
-`lol-seed` fills the municipalities in `data/official_languages.yaml` from Wikidata.
+`lol-seed` fills the municipalities in `data/CH.yaml` from Wikidata.
 For now, it only supports Switzerland:
 
 ```sh
@@ -75,6 +75,13 @@ municipalities merge.
 
 
 ## Design Decisions
+
+### One source file per country
+
+`data/001.yaml` lists the countries; 001 is the region code for the world.
+`data/XX.yaml` holds the subdivisions and municipalities of country XX, so
+`lol-seed` only ever rewrites the file of the country it seeds, and changes stay
+small to review. `lol-validate` checks that every entry is in the right file.
 
 ### YAML source, JSON output
 

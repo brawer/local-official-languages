@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: MIT
 
-"""Seed the municipalities in official_languages.yaml from Wikidata.
+"""Seed the municipalities in data/XX.yaml from Wikidata.
 
 Only municipalities whose languages differ from the default of their subdivision
 are written. Existing municipalities of the seeded country get replaced.
@@ -378,8 +378,8 @@ def main() -> None:
     parser.add_argument(
         "--data",
         type=Path,
-        default=Path("data/official_languages.yaml"),
-        help="Path to official_languages.yaml, which gets modified.",
+        default=Path("data"),
+        help="Directory with the YAML source files; data/XX.yaml gets modified.",
     )
     parser.add_argument(
         "--cache-dir",
@@ -411,10 +411,11 @@ def main() -> None:
             zip(queries, pool.map(run, queries, queries.values()), strict=True)
         )
 
-    source = args.data.read_text(encoding="utf-8")
+    path = args.data / f"{args.country}.yaml"
+    source = path.read_text(encoding="utf-8")
     entries = seed(args.country, config, yaml.safe_load(source), results, run)
-    args.data.write_text(replace_municipalities(source, entries), encoding="utf-8")
-    print(f"\nWrote {len(entries)} municipalities to {args.data}.")
+    path.write_text(replace_municipalities(source, entries), encoding="utf-8")
+    print(f"\nWrote {len(entries)} municipalities to {path}.")
 
 
 if __name__ == "__main__":
