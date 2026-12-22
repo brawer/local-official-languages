@@ -27,6 +27,8 @@ Four tools work on this data:
 
 `lol-validate` checks that:
 
+- Every file is valid YAML without duplicate keys, and every entry is in the file
+  of its country.
 - Country and subdivision codes are known to CLDR, unless an entry is marked as
   `disputed`.
 - Language tags are valid BCP 47 and as short as possible: `de` instead of
@@ -81,7 +83,8 @@ municipalities merge.
 `data/001.yaml` lists the countries; 001 is the region code for the world.
 `data/XX.yaml` holds the subdivisions and municipalities of country XX, so
 `lol-seed` only ever rewrites the file of the country it seeds, and changes stay
-small to review. `lol-validate` checks that every entry is in the right file.
+small to review. `lol-validate` checks that every entry is in the right file, and
+reports errors with the file name and line.
 
 ### YAML source, JSON output
 

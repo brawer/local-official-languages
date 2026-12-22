@@ -325,7 +325,7 @@ def main() -> None:
     args = parser.parse_args()
 
     sources = read_sources(args.data)
-    data, errors = merge_sources(sources)
+    data, errors, _ = merge_sources(sources)
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
