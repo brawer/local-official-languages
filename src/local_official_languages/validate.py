@@ -3,7 +3,7 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: MIT
 
-"""Validate data/official_languages.yaml against schema and CLDR rules."""
+"""Validate the source dataset in data/ against schema and CLDR rules."""
 
 from __future__ import annotations
 
@@ -15,7 +15,8 @@ from pathlib import Path
 from typing import Any
 
 import langcodes
-import yaml
+
+from local_official_languages.dataset import DATA_DIR, load_dataset
 
 QID_RE = re.compile(r"^Q[1-9][0-9]*$")
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
@@ -386,8 +387,8 @@ def main() -> None:
     parser.add_argument(
         "--data",
         type=Path,
-        default=Path("data/official_languages.yaml"),
-        help="Path to official_languages.yaml.",
+        default=DATA_DIR,
+        help="Directory with the YAML source files.",
     )
     parser.add_argument(
         "--cldr-ref",
@@ -397,10 +398,10 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    data = yaml.safe_load(args.data.read_text(encoding="utf-8"))
+    data, errors = load_dataset(args.data)
     cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
 
-    errors = validate_dataset(data, cldr_ref)
+    errors += validate_dataset(data, cldr_ref)
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
