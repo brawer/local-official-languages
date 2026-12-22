@@ -146,3 +146,12 @@ def test_replace_municipalities_keeps_rest_of_file():
     assert out.startswith("# header\n---\n\nsubdivisions: []\n\nmunicipalities:\n")
     assert yaml.safe_load(out)["municipalities"] == entries
     assert "old" not in out
+
+
+def test_format_section_quotes_values_yaml_would_misread():
+    from local_official_languages.seed import format_section
+
+    entries = [{"code": "NO", "name": "Norway", "languages": ["no", "nb"]}]
+    out = format_section("countries", entries)
+    assert "code: 'NO'" in out
+    assert yaml.safe_load(out)["countries"] == entries

@@ -297,6 +297,12 @@ countries:
     name: Federated States of Micronesia
     languages: [en]
 
+  - code: FO
+    wikidata_id: Q4628
+    name: Faroe Islands
+    languages: [da, fo]
+    cldr_disagreements: [da]
+
   - code: FR
     wikidata_id: Q142
     name: France
@@ -640,6 +646,11 @@ countries:
     name: Kingdom of the Netherlands
     languages: [nl]
 
+  - code: 'NO'
+    wikidata_id: Q20
+    name: Norway
+    languages: [nb, nn]
+
   - code: NP
     wikidata_id: Q837
     name: Nepal
@@ -769,6 +780,12 @@ countries:
     wikidata_id: Q215
     name: Slovenia
     languages: [sl]
+
+  - code: SJ
+    wikidata_id: Q842829
+    name: Svalbard and Jan Mayen
+    languages: [nb, nn]
+    cldr_disagreements: [nn]
 
   - code: SK
     wikidata_id: Q214
