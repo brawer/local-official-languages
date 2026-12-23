@@ -96,9 +96,8 @@ For the countries, Wikidata is often less reliable than for municipalities, so
    can walk the list in order of preference. Wikidata has no usable figures for
    this, and we don't take them from CLDR, so the order is curated by hand from
    census or government sources. It is kept as long as the languages of a
-   country stay the same. `order_reviewed: true` marks a reviewed entry; the
-   report lists multilingual countries without it. Once every entry is reviewed,
-   the field goes away.
+   country stay the same; when they change, the report lists the country, so
+   that someone reviews the new order.
 3. **Agreement:** A country is written from Wikidata only if its languages match
    those that CLDR lists as official for it. Otherwise the existing entry stays as
    it is, so entries fixed by hand survive a refresh. `child_default` is kept, and

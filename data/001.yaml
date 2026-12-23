@@ -22,7 +22,6 @@ countries:
     wikidata_id: Q889
     name: Afghanistan
     languages: [fa, ps]
-    order_reviewed: true
     note: >-
       Article 16 of the constitution of 2004 makes Pashto and Dari the official
       languages, and Uzbek, Turkmen, Pashai, Nuristani, Baluchi and Pamiri official in
@@ -63,7 +62,6 @@ countries:
     wikidata_id: Q16641
     name: American Samoa
     languages: [sm, en]
-    order_reviewed: true
 
   - code: AT
     wikidata_id: Q40
@@ -79,7 +77,6 @@ countries:
     wikidata_id: Q21203
     name: Aruba
     languages: [pap, nl]
-    order_reviewed: true
 
   - code: AX
     wikidata_id: Q5689
@@ -95,7 +92,6 @@ countries:
     wikidata_id: Q225
     name: Bosnia and Herzegovina
     languages: [bs, sr, hr]
-    order_reviewed: true
 
   - code: BB
     wikidata_id: Q244
@@ -111,7 +107,6 @@ countries:
     wikidata_id: Q31
     name: Belgium
     languages: [nl, fr, de]
-    order_reviewed: true
 
   - code: BF
     wikidata_id: Q965
@@ -138,7 +133,6 @@ countries:
     wikidata_id: Q967
     name: Burundi
     languages: [rn, fr, en]
-    order_reviewed: true
 
   - code: BJ
     wikidata_id: Q962
@@ -208,7 +202,6 @@ countries:
     wikidata_id: Q184
     name: Belarus
     languages: [ru, be]
-    order_reviewed: true
 
   - code: BZ
     wikidata_id: Q242
@@ -220,7 +213,6 @@ countries:
     name: Canada
     languages: [en, fr]
     child_default: [en]
-    order_reviewed: true
 
   - code: CC
     wikidata_id: Q36004
@@ -236,7 +228,6 @@ countries:
     wikidata_id: Q929
     name: Central African Republic
     languages: [sg, fr]
-    order_reviewed: true
 
   - code: CG
     wikidata_id: Q971
@@ -248,7 +239,6 @@ countries:
     name: Switzerland
     languages: [de, fr, it]
     child_default: [de]
-    order_reviewed: true
 
   - code: CI
     wikidata_id: Q1008
@@ -259,7 +249,6 @@ countries:
     wikidata_id: Q26988
     name: Cook Islands
     languages: [en, rar]
-    order_reviewed: true
     cldr_disagreements: [rar]
 
   - code: CL
@@ -271,7 +260,6 @@ countries:
     wikidata_id: Q1009
     name: Cameroon
     languages: [fr, en]
-    order_reviewed: true
 
   - code: CN
     wikidata_id: Q148
@@ -311,7 +299,6 @@ countries:
     name: Curaçao
     languages: [pap, nl, en]
     cldr_disagreements: [en]
-    order_reviewed: true
     note: >-
       Article 2 of the Landsverordening officiële talen of 2007 makes Papiamentu, Dutch
       and English the official languages.
@@ -328,7 +315,6 @@ countries:
     note: >-
       Greek and Turkish are the official languages under Article 3 of the constitution
       of 1960.
-    order_reviewed: true
 
   - code: CZ
     wikidata_id: Q213
@@ -349,7 +335,6 @@ countries:
     wikidata_id: Q977
     name: Djibouti
     languages: [fr, ar]
-    order_reviewed: true
 
   - code: DK
     wikidata_id: Q35
@@ -409,7 +394,6 @@ countries:
     wikidata_id: Q986
     name: Eritrea
     languages: [ti, ar, en]
-    order_reviewed: true
 
   - code: ES
     wikidata_id: Q29
@@ -425,13 +409,11 @@ countries:
     wikidata_id: Q33
     name: Finland
     languages: [fi, sv]
-    order_reviewed: true
 
   - code: FJ
     wikidata_id: Q712
     name: Fiji
     languages: [fj, hif, en]
-    order_reviewed: true
 
   - code: FK
     wikidata_id: Q9648
@@ -448,7 +430,6 @@ countries:
     name: Faroe Islands
     languages: [fo, da]
     cldr_disagreements: [da]
-    order_reviewed: true
 
   - code: FR
     wikidata_id: Q142
@@ -519,7 +500,6 @@ countries:
     wikidata_id: Q983
     name: Equatorial Guinea
     languages: [es, fr, pt]
-    order_reviewed: true
 
   - code: GR
     wikidata_id: Q41
@@ -540,7 +520,6 @@ countries:
     wikidata_id: Q16635
     name: Guam
     languages: [en, ch]
-    order_reviewed: true
 
   - code: GW
     wikidata_id: Q1007
@@ -556,7 +535,6 @@ countries:
     wikidata_id: Q8646
     name: Hong Kong
     languages: [zh-Hant, en]
-    order_reviewed: true
     note: >-
       Article 9 of the Basic Law and the Official Languages Ordinance make Chinese and
       English the official languages. Chinese is not further defined; in practice, it is
@@ -576,7 +554,6 @@ countries:
     wikidata_id: Q790
     name: Haiti
     languages: [ht, fr]
-    order_reviewed: true
 
   - code: HU
     wikidata_id: Q28
@@ -592,13 +569,11 @@ countries:
     wikidata_id: Q27
     name: Republic of Ireland
     languages: [en, ga]
-    order_reviewed: true
 
   - code: IL
     wikidata_id: Q801
     name: Israel
     languages: [he, ar]
-    order_reviewed: true
     note: >-
       The Basic Law of 2018 makes Hebrew the language of the state and gives Arabic a
       special status in the state. Arabic remains widely used by the authorities, so
@@ -608,13 +583,11 @@ countries:
     wikidata_id: Q9676
     name: Isle of Man
     languages: [en, gv]
-    order_reviewed: true
 
   - code: IN
     wikidata_id: Q668
     name: India
     languages: [hi, en]
-    order_reviewed: true
 
   - code: IO
     wikidata_id: Q43448
@@ -625,7 +598,6 @@ countries:
     wikidata_id: Q796
     name: Iraq
     languages: [ar, ckb]
-    order_reviewed: true
     note: >-
       Article 4 of the constitution makes Arabic and Kurdish the official languages.
       Kurdish is given in its Sorani form, in which it is most often written in Iraq.
@@ -650,7 +622,6 @@ countries:
     name: Jersey
     languages: [en, fr, nrf]
     cldr_disagreements: [fr, nrf]
-    order_reviewed: true
 
   - code: JM
     wikidata_id: Q766
@@ -671,13 +642,11 @@ countries:
     wikidata_id: Q114
     name: Kenya
     languages: [sw, en]
-    order_reviewed: true
 
   - code: KG
     wikidata_id: Q813
     name: Kyrgyzstan
     languages: [ky, ru]
-    order_reviewed: true
     note: >-
       Article 13 of the constitution makes Kyrgyz the state language and Russian an
       official language.
@@ -691,13 +660,11 @@ countries:
     wikidata_id: Q710
     name: Kiribati
     languages: [gil, en]
-    order_reviewed: true
 
   - code: KM
     wikidata_id: Q970
     name: Comoros
     languages: [fr, ar]
-    order_reviewed: true
     note: >-
       Article 2 of the constitution makes Shikomori, French and Arabic the official
       languages. Shikomori has no common written standard; we store its varieties with
@@ -732,7 +699,6 @@ countries:
     wikidata_id: Q232
     name: Kazakhstan
     languages: [kk, ru]
-    order_reviewed: true
 
   - code: LA
     wikidata_id: Q819
@@ -758,7 +724,6 @@ countries:
     wikidata_id: Q854
     name: Sri Lanka
     languages: [si, ta]
-    order_reviewed: true
 
   - code: LR
     wikidata_id: Q1014
@@ -769,7 +734,6 @@ countries:
     wikidata_id: Q1013
     name: Lesotho
     languages: [st, en]
-    order_reviewed: true
 
   - code: LT
     wikidata_id: Q37
@@ -780,7 +744,6 @@ countries:
     wikidata_id: Q32
     name: Luxembourg
     languages: [lb, fr, de]
-    order_reviewed: true
 
   - code: LV
     wikidata_id: Q211
@@ -796,7 +759,6 @@ countries:
     wikidata_id: Q1028
     name: Morocco
     languages: [ar, zgh]
-    order_reviewed: true
     note: >-
       Article 5 of the constitution of 2011 makes Arabic and Amazigh the official
       languages. Amazigh is given in its standard form, Standard Moroccan Tamazight.
@@ -825,19 +787,16 @@ countries:
     wikidata_id: Q1019
     name: Madagascar
     languages: [mg, fr]
-    order_reviewed: true
 
   - code: MH
     wikidata_id: Q709
     name: Marshall Islands
     languages: [mh, en]
-    order_reviewed: true
 
   - code: MK
     wikidata_id: Q221
     name: North Macedonia
     languages: [mk, sq]
-    order_reviewed: true
     note: >-
       Macedonian is the official language throughout the country. The Law on the Use of
       Languages of 2019 extended the official use of Albanian to the whole country;
@@ -848,13 +807,13 @@ countries:
   - code: ML
     wikidata_id: Q912
     name: Mali
-    languages: [bm, ff, son, snk, kao, mey, myk, myq, taq, fr]
+    languages: [bm, ff, myq, snk, son, myk, taq, kao, mey, fr]
     cldr_disagreements: [ff, mey, myk, myq, son, taq]
     note: >-
       Article 31 of the constitution of 2023 makes the national languages official, and
       French the working language, which is listed last. A law lists thirteen national
       languages; those that Wikidata gives without a usable language tag are missing
-      here.
+      here. The order follows the mother tongues in the census of 2022.
 
   - code: MM
     wikidata_id: Q836
@@ -870,7 +829,6 @@ countries:
     wikidata_id: Q14773
     name: Macau
     languages: [zh-Hant, pt]
-    order_reviewed: true
     note: >-
       Article 9 of the Basic Law makes Chinese and Portuguese the official languages.
       Chinese is not further defined; in practice, it is written in Traditional
@@ -880,7 +838,6 @@ countries:
     wikidata_id: Q16644
     name: Northern Mariana Islands
     languages: [en, ch, cal]
-    order_reviewed: true
     cldr_disagreements: [cal]
 
   - code: MQ
@@ -905,13 +862,11 @@ countries:
     wikidata_id: Q233
     name: Malta
     languages: [mt, en]
-    order_reviewed: true
 
   - code: MU
     wikidata_id: Q1027
     name: Mauritius
     languages: [fr, en]
-    order_reviewed: true
 
   - code: MV
     wikidata_id: Q826
@@ -959,7 +914,6 @@ countries:
     name: Niger
     languages: [ha, fr, en]
     cldr_disagreements: [en]
-    order_reviewed: true
     note: >-
       Article 12 of the Charter of Refoundation of 2025 makes Hausa the national
       language, and English and French the working languages, which are listed last. The
@@ -969,7 +923,6 @@ countries:
     wikidata_id: Q31057
     name: Norfolk Island
     languages: [en, pih]
-    order_reviewed: true
     cldr_disagreements: [pih]
 
   - code: NG
@@ -994,7 +947,6 @@ countries:
     wikidata_id: Q20
     name: Norway
     languages: [nb, nn]
-    order_reviewed: true
 
   - code: NP
     wikidata_id: Q837
@@ -1005,19 +957,16 @@ countries:
     wikidata_id: Q697
     name: Nauru
     languages: [na, en]
-    order_reviewed: true
 
   - code: NU
     wikidata_id: Q34020
     name: Niue
     languages: [niu, en]
-    order_reviewed: true
 
   - code: NZ
     wikidata_id: Q664
     name: New Zealand
     languages: [en, mi]
-    order_reviewed: true
 
   - code: OM
     wikidata_id: Q842
@@ -1050,19 +999,16 @@ countries:
     wikidata_id: Q691
     name: Papua New Guinea
     languages: [tpi, en, ho]
-    order_reviewed: true
 
   - code: PH
     wikidata_id: Q928
     name: Philippines
     languages: [fil, en]
-    order_reviewed: true
 
   - code: PK
     wikidata_id: Q843
     name: Pakistan
     languages: [ur, en]
-    order_reviewed: true
 
   - code: PL
     wikidata_id: Q36
@@ -1078,14 +1024,12 @@ countries:
     wikidata_id: Q35672
     name: Pitcairn Islands
     languages: [en, pih]
-    order_reviewed: true
     cldr_disagreements: [pih]
 
   - code: PR
     wikidata_id: Q1183
     name: Puerto Rico
     languages: [es, en]
-    order_reviewed: true
 
   - code: PS
     wikidata_id: Q219060
@@ -1101,13 +1045,11 @@ countries:
     wikidata_id: Q695
     name: Palau
     languages: [pau, en]
-    order_reviewed: true
 
   - code: PY
     wikidata_id: Q733
     name: Paraguay
     languages: [es, gn]
-    order_reviewed: true
 
   - code: QA
     wikidata_id: Q846
@@ -1154,13 +1096,11 @@ countries:
     wikidata_id: Q1042
     name: Seychelles
     languages: [crs, en, fr]
-    order_reviewed: true
 
   - code: SD
     wikidata_id: Q1049
     name: Sudan
     languages: [ar, en]
-    order_reviewed: true
 
   - code: SE
     wikidata_id: Q34
@@ -1171,7 +1111,6 @@ countries:
     wikidata_id: Q334
     name: Singapore
     languages: [en, zh-Hans, ms, ta]
-    order_reviewed: true
 
   - code: SH
     wikidata_id: Q192184
@@ -1188,7 +1127,6 @@ countries:
     name: Svalbard and Jan Mayen
     languages: [nb, nn]
     cldr_disagreements: [nn]
-    order_reviewed: true
 
   - code: SK
     wikidata_id: Q214
@@ -1217,7 +1155,6 @@ countries:
     wikidata_id: Q1045
     name: Somalia
     languages: [so, ar]
-    order_reviewed: true
 
   - code: SR
     wikidata_id: Q730
@@ -1243,7 +1180,6 @@ countries:
     wikidata_id: Q26273
     name: Sint Maarten
     languages: [en, nl]
-    order_reviewed: true
 
   - code: SY
     wikidata_id: Q858
@@ -1254,7 +1190,6 @@ countries:
     wikidata_id: Q1050
     name: Eswatini
     languages: [ss, en]
-    order_reviewed: true
 
   - code: TA
     wikidata_id: Q34625512
@@ -1270,7 +1205,6 @@ countries:
     wikidata_id: Q657
     name: Chad
     languages: [ar, fr]
-    order_reviewed: true
 
   - code: TG
     wikidata_id: Q945
@@ -1291,13 +1225,11 @@ countries:
     wikidata_id: Q36823
     name: Tokelau
     languages: [tkl, en]
-    order_reviewed: true
 
   - code: TL
     wikidata_id: Q574
     name: Timor-Leste
     languages: [tet, pt]
-    order_reviewed: true
 
   - code: TM
     wikidata_id: Q874
@@ -1313,7 +1245,6 @@ countries:
     wikidata_id: Q678
     name: Tonga
     languages: [to, en]
-    order_reviewed: true
 
   - code: TR
     wikidata_id: Q43
@@ -1329,7 +1260,6 @@ countries:
     wikidata_id: Q672
     name: Tuvalu
     languages: [tvl, en]
-    order_reviewed: true
 
   - code: TW
     wikidata_id: Q865
@@ -1345,7 +1275,6 @@ countries:
     wikidata_id: Q924
     name: Tanzania
     languages: [sw, en]
-    order_reviewed: true
 
   - code: UA
     wikidata_id: Q212
@@ -1356,7 +1285,6 @@ countries:
     wikidata_id: Q1036
     name: Uganda
     languages: [en, sw]
-    order_reviewed: true
 
   - code: UM
     wikidata_id: Q16645
@@ -1416,7 +1344,6 @@ countries:
     wikidata_id: Q686
     name: Vanuatu
     languages: [bi, en, fr]
-    order_reviewed: true
 
   - code: WF
     wikidata_id: Q35555
@@ -1430,7 +1357,6 @@ countries:
     wikidata_id: Q683
     name: Samoa
     languages: [sm, en]
-    order_reviewed: true
 
   - code: XK
     wikidata_id: Q1246
@@ -1440,7 +1366,6 @@ countries:
       XK is a user-assigned code, not part of ISO 3166-1, which CLDR and others use for
       Kosovo. Albanian and Serbian are the official languages under Article 5 of
       Kosovo's constitution.
-    order_reviewed: true
 
   - code: YE
     wikidata_id: Q805
@@ -1456,7 +1381,6 @@ countries:
     wikidata_id: Q258
     name: South Africa
     languages: [zu, xh, af, nso, en, tn, st, ts, ss, ve, nr]
-    order_reviewed: true
     note: >-
       Section 6 of the constitution makes these eleven languages and South African Sign
       Language the official languages. They are ordered by the number of home-language
@@ -1470,9 +1394,11 @@ countries:
   - code: ZW
     wikidata_id: Q954
     name: Zimbabwe
-    languages: [sn, nd, en, ny, toi, kck, ndc, nmq, ts, ve, tn, st, xh, bwg, khi]
+    languages: [sn, nd, en, ndc, toi, ts, ve, kck, ny, nmq, tn, st, xh, bwg, khi]
     cldr_disagreements: [bwg, khi, nmq, st, toi, ts, xh]
     note: >-
       Section 6 of the constitution names sixteen officially recognised languages,
-      including sign language. Shona, Ndebele and English are the most widely used; the
-      order of the others is not reviewed.
+      including sign language. Shona and Ndebele come first, then English as the most
+      widely used second language, then the others by mother tongue in the census of
+      2022. Chewa, Nambya, Tswana, Sotho, Xhosa, Barwe and Khoisan, which the census
+      figures do not show separately, come last.

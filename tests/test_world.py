@@ -134,27 +134,23 @@ def test_seed_world_keeps_reviewed_order(capsys):
                 "wikidata_id": "Q16",
                 "name": "Canada",
                 "languages": ["fr", "en"],
-                "order_reviewed": True,
             },
             {
                 "code": "WS",
                 "wikidata_id": "Q683",
                 "name": "Samoa",
                 "languages": ["sm"],
-                "order_reviewed": True,
             },
         ]
     }
     entries = {e["code"]: e for e in seed_world(data, ROWS, CLDR)}
-    # Same languages: the curated order and the marker stay.
+    # Same languages: the curated order stays.
     assert entries["CA"]["languages"] == ["fr", "en"]
-    assert entries["CA"]["order_reviewed"] is True
     # Languages changed: sorted, and up for review again.
     assert entries["WS"]["languages"] == ["en", "sm"]
-    assert "order_reviewed" not in entries["WS"]
     report = capsys.readouterr().err
     assert "WS Samoa: ['en', 'sm']" in report
-    assert "CA Canada" not in report.split("not reviewed:")[1].split("\n\n")[0]
+    assert "CA Canada" not in report.split("review the order:")[1].split("\n\n")[0]
 
 
 def test_seed_world_keeps_refined_tags():
