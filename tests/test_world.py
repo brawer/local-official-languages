@@ -185,3 +185,9 @@ def test_seed_world_keeps_note():
     }
     (entry,) = [e for e in seed_world(data, ROWS, CLDR) if e["code"] == "AT"]
     assert entry["note"] == "Sign language left out."
+
+
+def test_query_leaves_out_claims_for_part_of_a_country():
+    from local_official_languages.world import QUERY
+
+    assert "FILTER NOT EXISTS { ?claim pq:P518 ?part. }" in QUERY

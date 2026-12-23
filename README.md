@@ -94,9 +94,9 @@ so that, for example, a filter for `pt` also finds `pt-BR`.
   speakers, so Switzerland lists `de`, `fr`, `it`, and Romansh appears in the
   canton of Graubünden and its Romansh municipalities. People are complicated:
   the canton writes Romansh in its standard form, Rumantsch Grischun
-  (`rm-CH-rumgr`), while each municipality uses its local idiom. Sami in Norway works the
-  same way: it is equal to Norwegian in the Sami administrative area, so it
-  belongs to the municipalities there. This is also why Wikidata, which lists all
+  (`rm-CH-rumgr`), while each municipality uses its local idiom. Sami in Norway
+  works the same way: it is equal to Norwegian in the Sami administrative area,
+  so we store it with the municipalities there. This is also why Wikidata, which lists all
   of a country's official languages, sometimes says more than this dataset.
 - **Sign languages** are left out. Several countries recognise a sign language in
   law, but software hardly ever needs it when it picks a language for text.
