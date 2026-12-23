@@ -81,7 +81,8 @@ countries:
   - code: BE
     wikidata_id: Q31
     name: Belgium
-    languages: [de, fr, nl]
+    languages: [nl, fr, de]
+    order_reviewed: true
 
   - code: BG
     wikidata_id: Q219
@@ -168,7 +169,7 @@ countries:
   - code: CH
     wikidata_id: Q39
     name: Switzerland
-    languages: [de, fr, it, rm]
+    languages: [de, fr, it]
     child_default: [de]
     order_reviewed: true
 
