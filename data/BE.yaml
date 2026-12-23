@@ -8,10 +8,7 @@ subdivisions:
     wikidata_id: Q240
     name: Brussels-Capital Region
     languages: [fr, nl]
-    note: >-
-      Article 4 of the constitution makes Brussels-Capital a bilingual area, where
-      French and Dutch are both official. French is listed first as the more widely used
-      language.
+    note: 'Article 4 of the constitution makes Brussels-Capital a bilingual area, where French and Dutch are both official. French is listed first as the more widely used language: in the BRIO Language Barometer of 2024, 41.3 % of adults in Brussels grew up with French as their only home language, 7.5 % with Dutch only, and 4.3 % with both; 81.0 % speak French well or excellently, and 22.3 % Dutch.'
 
   - code: BE-VLG
     country: BE
