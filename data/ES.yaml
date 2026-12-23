@@ -61,7 +61,12 @@ subdivisions:
     name: Catalonia
     languages: [es, ca, oc-aranes]
     child_default: [es, ca]
-    note: 'Article 6 of the Statute of Autonomy makes Catalan and Castilian official, and Occitan, called Aranese in Aran, official in Catalonia. In the municipalities of Aran, Castilian is the most common habitual language (45.9 %, against 16.3 % for Aranese alone, in the survey of 2023); Catalan''s share was not found, so the order of Aranese and Catalan there is uncertain.'
+    note: >-
+      Article 6 of the Statute of Autonomy makes Catalan and Castilian official, and
+      Occitan, called Aranese in Aran, official in Catalonia. In the municipalities of
+      Aran, Castilian is the most common habitual language (45.9 %, against 16.3 % for
+      Aranese alone, in the survey of 2023); Catalan's share was not found, so the order
+      of Aranese and Catalan there is uncertain.
 
   - code: ES-EX
     country: ES
@@ -106,7 +111,11 @@ subdivisions:
     wikidata_id: Q4018
     name: Navarre
     languages: [es]
-    note: 'Under the Foral Law on Basque of 1986, Basque is also official in the Basque-speaking zone that its Article 5 defines. There, Basque is the most common first language (sociolinguistic survey of 2021), so it comes first in those municipalities.'
+    note: >-
+      Under the Foral Law on Basque of 1986, Basque is also official in the
+      Basque-speaking zone that its Article 5 defines. There, Basque is the most common
+      first language (sociolinguistic survey of 2021), so it comes first in those
+      municipalities.
 
   - code: ES-PV
     country: ES

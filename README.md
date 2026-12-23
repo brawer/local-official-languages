@@ -14,8 +14,9 @@ have to scrape Wikidata or maintain your own tables.
 
 **Status:** Work in progress. Every country is listed. Switzerland is covered
 down to the municipalities, with sources in Wikidata, and Spain down to the
-municipalities where a regional language applies only locally. The subdivisions
-and municipalities of other countries are still missing.
+municipalities where a regional language applies only locally, and so is
+Belgium. The subdivisions and municipalities of other countries are still
+missing.
 
 
 ## Usage
