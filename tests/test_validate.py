@@ -26,6 +26,12 @@ ROOT = Path(__file__).resolve().parent.parent
         ("sr-Latn", "sr-Latn"),
         ("rm-sursilv", "rm-sursilv"),
         ("EN-us", "en"),
+        # Individual languages where CLDR prefers the macrolanguage...
+        ("cmn", "zh"),
+        ("arb", "ar"),
+        # ...but not where the individual language matters.
+        ("yue", "yue"),
+        ("nb", "nb"),
     ],
 )
 def test_minimize_tag(raw, minimal):
@@ -147,4 +153,14 @@ def test_order_reviewed_must_be_true(data, cldr_ref):
     data["countries"][0]["order_reviewed"] = False
     assert validate_dataset(data, cldr_ref) == [
         "countries[0].order_reviewed: must be true, or left out"
+    ]
+
+
+def test_note(data, cldr_ref):
+    data["countries"][0]["note"] = "Why we chose these languages."
+    data["municipalities"][0]["note"] = "Also allowed here."
+    assert validate_dataset(data, cldr_ref) == []
+    data["countries"][0]["note"] = " "
+    assert validate_dataset(data, cldr_ref) == [
+        "countries[0].note: must be a non-empty text"
     ]

@@ -18,6 +18,8 @@ from __future__ import annotations
 import sys
 from typing import Any
 
+import langcodes
+
 from local_official_languages.validate import _minimize_tag
 
 ENTITY_PREFIX = "http://www.wikidata.org/entity/"
@@ -66,9 +68,13 @@ def load_countries(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
         )
         item["dissolved"] |= "dissolved" in row
         if language := _value(row, "language").removeprefix(ENTITY_PREFIX):
-            tag = _value(row, "tag") or _value(row, "iso1")
             preferred = _value(row, "rank").endswith("PreferredRank")
-            item["claims"].setdefault(language, (preferred, tag))
+            claim = item["claims"].setdefault(
+                language, {"preferred": preferred, "tags": set(), "iso1": ""}
+            )
+            if tag := _value(row, "tag"):
+                claim["tags"].add(tag)
+            claim["iso1"] = claim["iso1"] or _value(row, "iso1")
 
     countries: dict[str, dict[str, Any]] = {}
     for (code, qid), item in sorted(
@@ -77,15 +83,12 @@ def load_countries(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
         if code in countries:
             continue
         claims = item["claims"]
-        if any(preferred for preferred, _ in claims.values()):
-            claims = {k: v for k, v in claims.items() if v[0]}
+        if any(claim["preferred"] for claim in claims.values()):
+            claims = {k: v for k, v in claims.items() if v["preferred"]}
         tags: list[str] = []
         untagged: list[str] = []
-        for language, (_, tag) in sorted(claims.items()):
-            try:
-                tag = _minimize_tag(tag) if tag else ""
-            except ValueError:
-                tag = ""
+        for language, claim in sorted(claims.items()):
+            tag = pick_tag(claim["tags"], claim["iso1"], code)
             if not tag:
                 untagged.append(language)
             elif tag not in tags:
@@ -97,6 +100,33 @@ def load_countries(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
             "untagged": untagged,
         }
     return countries
+
+
+def pick_tag(tags: set[str], iso1: str, country: str) -> str:
+    """Return the most useful tag for a language in a country, or "".
+
+    Wikidata gives IETF tags (P305) and ISO 639-1 codes (P218). An IETF tag
+    for a different base language than the ISO 639-1 code is not used, so
+    "Greek" becomes "el" rather than "grk" (the Hellenic language family).
+    A region of another country is dropped, so British English in Gibraltar
+    becomes "en"; a region of the country itself, as in "fa-AF", is kept.
+    """
+    candidates = []
+    for tag in sorted(tags):
+        try:
+            lang = langcodes.get(_minimize_tag(tag))
+        except ValueError:
+            continue
+        if iso1 and lang.language != iso1:
+            continue
+        if lang.territory and lang.territory != country:
+            lang = langcodes.Language.make(
+                language=lang.language, script=lang.script, variants=lang.variants
+            )
+        candidates.append(_minimize_tag(lang.to_tag()))
+    if not candidates and iso1:
+        candidates.append(iso1)
+    return min(candidates, key=lambda t: (len(t), t), default="")
 
 
 def _base(tags: list[str]) -> set[str]:
@@ -131,7 +161,7 @@ def seed_world(
                 # The order is curated by hand; keep it if nothing changed.
                 "languages": list(old["languages"]) if same else wd["languages"],
             }
-            keys = ["child_default", "cldr_disagreements", "disputed"]
+            keys = ["child_default", "cldr_disagreements", "disputed", "note"]
             if same:
                 keys.append("order_reviewed")
             for key in keys:
