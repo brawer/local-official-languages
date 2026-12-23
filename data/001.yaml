@@ -71,7 +71,8 @@ countries:
   - code: BA
     wikidata_id: Q225
     name: Bosnia and Herzegovina
-    languages: [bs, hr, sr]
+    languages: [bs, sr, hr]
+    order_reviewed: true
 
   - code: BD
     wikidata_id: Q902
@@ -217,6 +218,7 @@ countries:
     wikidata_id: Q229
     name: Cyprus
     languages: [el, tr]
+    order_reviewed: true
 
   - code: CZ
     wikidata_id: Q213
@@ -291,7 +293,7 @@ countries:
   - code: FK
     wikidata_id: Q9648
     name: Falkland Islands
-    languages: [en-GB]
+    languages: [en]
 
   - code: FM
     wikidata_id: Q702
@@ -338,7 +340,7 @@ countries:
   - code: GI
     wikidata_id: Q1410
     name: Gibraltar
-    languages: [en-GB]
+    languages: [en]
 
   - code: GL
     wikidata_id: Q223
@@ -359,6 +361,11 @@ countries:
     wikidata_id: Q983
     name: Equatorial Guinea
     languages: [es, fr, pt]
+
+  - code: GR
+    wikidata_id: Q41
+    name: Greece
+    languages: [el]
 
   - code: GS
     wikidata_id: Q35086
@@ -588,6 +595,12 @@ countries:
     name: Marshall Islands
     languages: [en, mh]
 
+  - code: MK
+    wikidata_id: Q221
+    name: North Macedonia
+    languages: [mk, sq]
+    order_reviewed: true
+
   - code: MM
     wikidata_id: Q836
     name: Myanmar
@@ -606,7 +619,8 @@ countries:
   - code: MT
     wikidata_id: Q233
     name: Malta
-    languages: [en, mt]
+    languages: [mt, en]
+    order_reviewed: true
 
   - code: MU
     wikidata_id: Q1027
@@ -916,6 +930,11 @@ countries:
     name: United States Minor Outlying Islands
     languages: [en]
 
+  - code: VA
+    wikidata_id: Q237
+    name: Vatican City
+    languages: [it]
+
   - code: VC
     wikidata_id: Q757
     name: Saint Vincent and the Grenadines
@@ -955,6 +974,7 @@ countries:
     wikidata_id: Q1246
     name: Kosovo
     languages: [sq, sr]
+    order_reviewed: true
 
   - code: YE
     wikidata_id: Q805

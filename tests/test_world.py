@@ -155,3 +155,17 @@ def test_seed_world_keeps_reviewed_order(capsys):
     report = capsys.readouterr().err
     assert "WS Samoa: ['en', 'sm']" in report
     assert "CA Canada" not in report.split("not reviewed:")[1].split("\n\n")[0]
+
+
+def test_pick_tag():
+    from local_official_languages.world import pick_tag
+
+    # Greek has the IETF tag of the Hellenic family, but the ISO 639-1 code el.
+    assert pick_tag({"grk"}, "el", "GR") == "el"
+    # A region of another country is dropped, one of the country itself kept.
+    assert pick_tag({"en-GB"}, "", "GI") == "en"
+    assert pick_tag({"fa-AF"}, "fa", "AF") == "fa-AF"
+    # Several tags: the shortest one wins, so the choice is stable.
+    assert pick_tag({"zh-TW", "cmn-TW", "zh-Hant-TW"}, "zh", "TW") == "zh-TW"
+    assert pick_tag(set(), "de", "DE") == "de"
+    assert pick_tag(set(), "", "DE") == ""
