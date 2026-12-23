@@ -169,3 +169,19 @@ def test_pick_tag():
     assert pick_tag({"zh-TW", "cmn-TW", "zh-Hant-TW"}, "zh", "TW") == "zh-TW"
     assert pick_tag(set(), "de", "DE") == "de"
     assert pick_tag(set(), "", "DE") == ""
+
+
+def test_seed_world_keeps_note():
+    data = {
+        "countries": [
+            {
+                "code": "AT",
+                "wikidata_id": "Q40",
+                "name": "Austria",
+                "languages": ["de"],
+                "note": "Sign language left out.",
+            },
+        ]
+    }
+    (entry,) = [e for e in seed_world(data, ROWS, CLDR) if e["code"] == "AT"]
+    assert entry["note"] == "Sign language left out."

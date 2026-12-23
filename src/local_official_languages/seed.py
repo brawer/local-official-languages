@@ -244,7 +244,9 @@ def find_subdivisions(
 
 def _scalar(value: str) -> str:
     """Format a string for YAML, with quotes only if needed."""
-    dumped = yaml.safe_dump([value], default_flow_style=True, allow_unicode=True)
+    dumped = yaml.safe_dump(
+        [value], default_flow_style=True, allow_unicode=True, width=float("inf")
+    )
     return dumped.strip()[1:-1]
 
 

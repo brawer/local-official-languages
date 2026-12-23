@@ -161,7 +161,7 @@ def seed_world(
                 # The order is curated by hand; keep it if nothing changed.
                 "languages": list(old["languages"]) if same else wd["languages"],
             }
-            keys = ["child_default", "cldr_disagreements", "disputed"]
+            keys = ["child_default", "cldr_disagreements", "disputed", "note"]
             if same:
                 keys.append("order_reviewed")
             for key in keys:

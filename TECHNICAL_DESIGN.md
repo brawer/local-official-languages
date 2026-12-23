@@ -98,7 +98,11 @@ For the countries, Wikidata is often less reliable than for municipalities, so
    the field goes away.
 3. **Agreement:** A country is written from Wikidata only if its languages match
    those that CLDR lists as official for it. Otherwise the existing entry stays as
-   it is, so entries fixed by hand survive a refresh. `child_default` is kept.
+   it is, so entries fixed by hand survive a refresh. `child_default` is kept, and
+   so is `note`, a short explanation of how we chose the languages of a place.
+   Notes help with politically sensitive places such as North Macedonia; they
+   are not part of the output. They are fields rather than YAML comments,
+   because `lol-seed` rewrites the file and would lose comments.
 4. **Report:** The tool lists every country where Wikidata and CLDR differ, for
    review.
 

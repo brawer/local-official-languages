@@ -190,7 +190,14 @@ def _validate_non_empty_str(value: Any, path: str, errors: list[str]) -> None:
         errors.append(f"{path}: must be a non-empty string")
 
 
+def _validate_note(entry: dict[str, Any], path: str, errors: list[str]) -> None:
+    note = entry.get("note")
+    if note is not None and (not isinstance(note, str) or not note.strip()):
+        errors.append(f"{path}.note: must be a non-empty text")
+
+
 def _validate_disputed(entry: dict[str, Any], path: str, errors: list[str]) -> bool:
+    _validate_note(entry, path, errors)
     if "disputed" not in entry:
         return False
     disputed = entry["disputed"]
@@ -257,6 +264,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "child_default",
                 "cldr_disagreements",
                 "disputed",
+                "note",
                 "order_reviewed",
             },
             path,
@@ -314,6 +322,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "child_default",
                 "cldr_disagreements",
                 "disputed",
+                "note",
             },
             path,
             errors,
@@ -382,6 +391,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "languages",
                 "cldr_disagreements",
                 "disputed",
+                "note",
             },
             path,
             errors,

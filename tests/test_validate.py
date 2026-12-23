@@ -154,3 +154,13 @@ def test_order_reviewed_must_be_true(data, cldr_ref):
     assert validate_dataset(data, cldr_ref) == [
         "countries[0].order_reviewed: must be true, or left out"
     ]
+
+
+def test_note(data, cldr_ref):
+    data["countries"][0]["note"] = "Why we chose these languages."
+    data["municipalities"][0]["note"] = "Also allowed here."
+    assert validate_dataset(data, cldr_ref) == []
+    data["countries"][0]["note"] = " "
+    assert validate_dataset(data, cldr_ref) == [
+        "countries[0].note: must be a non-empty text"
+    ]

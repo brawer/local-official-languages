@@ -223,6 +223,7 @@ countries:
     wikidata_id: Q229
     name: Cyprus
     languages: [el, tr]
+    note: Greek and Turkish are the official languages under Article 3 of the constitution of 1960.
     order_reviewed: true
 
   - code: CZ
@@ -605,6 +606,7 @@ countries:
     name: North Macedonia
     languages: [mk, sq]
     order_reviewed: true
+    note: 'Macedonian is the official language throughout the country. The Law on the Use of Languages of 2019 extended the official use of Albanian to the whole country; before, this applied where at least 20% of the population speaks it. The law has been discussed, among others in opinion CDL-AD(2019)033 of the Venice Commission, and CLDR lists Albanian as official in some regions only.'
 
   - code: MM
     wikidata_id: Q836
@@ -984,6 +986,7 @@ countries:
     wikidata_id: Q1246
     name: Kosovo
     languages: [sq, sr]
+    note: 'XK is a user-assigned code, not part of ISO 3166-1, which CLDR and others use for Kosovo. Albanian and Serbian are the official languages under Article 5 of Kosovo''s constitution.'
     order_reviewed: true
 
   - code: YE

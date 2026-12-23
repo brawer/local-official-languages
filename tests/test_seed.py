@@ -155,3 +155,12 @@ def test_format_section_quotes_values_yaml_would_misread():
     out = format_section("countries", entries)
     assert "code: 'NO'" in out
     assert yaml.safe_load(out)["countries"] == entries
+
+
+def test_format_section_keeps_long_plain_text_valid():
+    from local_official_languages.seed import format_section
+
+    note = " ".join(["Greek and Turkish are the official languages"] * 5)
+    entries = [{"code": "CY", "note": note}]
+    out = format_section("countries", entries)
+    assert yaml.safe_load(out)["countries"] == entries
