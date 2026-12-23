@@ -13,7 +13,8 @@ subdivisions can also define a default for the places within them, so you don't
 have to scrape Wikidata or maintain your own tables.
 
 **Status:** Work in progress. Switzerland is covered down to the municipalities,
-with sources in Wikidata. Other countries only have a few sample entries.
+with sources in Wikidata. Most countries are listed, but not yet their
+subdivisions and municipalities.
 
 
 ## Usage
@@ -60,7 +61,7 @@ Biel/Bienne shows why the dataset has several levels:
 
 | Place | Official languages | Default for places within |
 | --- | --- | --- |
-| Switzerland | `de`, `fr`, `it`, `rm` | `de` |
+| Switzerland | `de`, `fr`, `it` | `de` |
 | Canton of Bern | `de`, `fr` | `de` |
 | Biel/Bienne | `de`, `fr` | – |
 
@@ -75,6 +76,28 @@ use the `child_default` of the subdivision. If that is missing or empty, use the
 As always when working with language tags, don't compare them as strings. Use a
 matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),
 so that, for example, a filter for `pt` also finds `pt-BR`.
+
+
+## How languages are modelled
+
+- **Order:** Languages are listed with the most widely used first, so you can walk
+  the list in order of preference. The order is curated by hand from census or
+  government sources: Belgium is `nl`, `fr`, `de`, and Norway `nb`, `nn`.
+- **Specific tags:** Tags are as specific as is useful to software. Norway lists
+  Bokmål (`nb`) and Nynorsk (`nn`) rather than generic Norwegian (`no`), and the
+  Romansh municipalities in Graubünden list their idiom, such as Sursilvan
+  (`rm-CH-sursilv`).
+- **Partly official languages:** Some languages are official only in certain
+  regions, or only for speakers of that language. Such a language is listed where
+  it is fully official, not for the whole country. Romansh, for example, is an
+  official language of the Swiss Confederation only in dealings with Romansh
+  speakers, so Switzerland lists `de`, `fr`, `it`, and Romansh appears in the
+  canton of Graubünden and its Romansh municipalities. Sami in Norway works the
+  same way: it is equal to Norwegian in the Sami administrative area, so it
+  belongs to the municipalities there. This is also why Wikidata, which lists all
+  of a country's official languages, sometimes says more than this dataset.
+- **Sign languages** are left out. Several countries recognise a sign language in
+  law, but software hardly ever needs it when it picks a language for text.
 
 
 ## Licensing
