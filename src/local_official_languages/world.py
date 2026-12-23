@@ -155,7 +155,13 @@ def seed_world(
             if status in OFFICIAL_STATUSES
         )
         if wd and wd["languages"] and _base(wd["languages"]) == _base(official):
-            same = old is not None and set(old["languages"]) == set(wd["languages"])
+            # Same base languages: keep the curated order, and any tag
+            # refined by hand, such as zh-Hans for Wikidata's zh.
+            same = (
+                old is not None
+                and len(old["languages"]) == len(wd["languages"])
+                and _base(old["languages"]) == _base(wd["languages"])
+            )
             entry = {
                 "code": code,
                 "wikidata_id": wd["wikidata_id"],

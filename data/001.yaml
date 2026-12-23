@@ -3,6 +3,11 @@
 ---
 
 countries:
+  - code: AC
+    wikidata_id: Q31890709
+    name: Ascension
+    languages: [en]
+
   - code: AD
     wikidata_id: Q228
     name: Andorra
@@ -12,6 +17,17 @@ countries:
     wikidata_id: Q878
     name: United Arab Emirates
     languages: [ar]
+
+  - code: AF
+    wikidata_id: Q889
+    name: Afghanistan
+    languages: [fa, ps]
+    order_reviewed: true
+    note: >-
+      Article 16 of the constitution of 2004 makes Pashto and Dari the official
+      languages, and Uzbek, Turkmen, Pashai, Nuristani, Baluchi and Pamiri official in
+      the areas where most people speak them. We list Dari first, as it is the more
+      widely used common language, and store the others with those areas.
 
   - code: AG
     wikidata_id: Q781
@@ -46,7 +62,8 @@ countries:
   - code: AS
     wikidata_id: Q16641
     name: American Samoa
-    languages: [en, sm]
+    languages: [sm, en]
+    order_reviewed: true
 
   - code: AT
     wikidata_id: Q40
@@ -138,6 +155,14 @@ countries:
     name: Bermuda
     languages: [en]
 
+  - code: BN
+    wikidata_id: Q921
+    name: Brunei
+    languages: [ms]
+    note: >-
+      Article 82 of the constitution makes Malay the official language. English is
+      widely used, but not official.
+
   - code: BO
     wikidata_id: Q750
     name: Bolivia
@@ -182,7 +207,8 @@ countries:
   - code: BY
     wikidata_id: Q184
     name: Belarus
-    languages: [be, ru]
+    languages: [ru, be]
+    order_reviewed: true
 
   - code: BZ
     wikidata_id: Q242
@@ -229,6 +255,13 @@ countries:
     name: Ivory Coast
     languages: [fr]
 
+  - code: CK
+    wikidata_id: Q26988
+    name: Cook Islands
+    languages: [en, rar]
+    order_reviewed: true
+    cldr_disagreements: [rar]
+
   - code: CL
     wikidata_id: Q298
     name: Chile
@@ -243,7 +276,7 @@ countries:
   - code: CN
     wikidata_id: Q148
     name: People's Republic of China
-    languages: [zh]
+    languages: [zh-Hans]
 
   - code: CO
     wikidata_id: Q739
@@ -306,6 +339,11 @@ countries:
     wikidata_id: Q183
     name: Germany
     languages: [de]
+
+  - code: DG
+    wikidata_id: Q184851
+    name: Diego Garcia
+    languages: [en]
 
   - code: DJ
     wikidata_id: Q977
@@ -387,11 +425,13 @@ countries:
     wikidata_id: Q33
     name: Finland
     languages: [fi, sv]
+    order_reviewed: true
 
   - code: FJ
     wikidata_id: Q712
     name: Fiji
-    languages: [en, fj, hif]
+    languages: [fj, hif, en]
+    order_reviewed: true
 
   - code: FK
     wikidata_id: Q9648
@@ -499,7 +539,8 @@ countries:
   - code: GU
     wikidata_id: Q16635
     name: Guam
-    languages: [ch, en]
+    languages: [en, ch]
+    order_reviewed: true
 
   - code: GW
     wikidata_id: Q1007
@@ -510,6 +551,16 @@ countries:
     wikidata_id: Q734
     name: Guyana
     languages: [en]
+
+  - code: HK
+    wikidata_id: Q8646
+    name: Hong Kong
+    languages: [zh-Hant, en]
+    order_reviewed: true
+    note: >-
+      Article 9 of the Basic Law and the Official Languages Ordinance make Chinese and
+      English the official languages. Chinese is not further defined; in practice, it is
+      written in Traditional characters and spoken in Cantonese.
 
   - code: HN
     wikidata_id: Q783
@@ -541,11 +592,23 @@ countries:
     wikidata_id: Q27
     name: Republic of Ireland
     languages: [en, ga]
+    order_reviewed: true
+
+  - code: IL
+    wikidata_id: Q801
+    name: Israel
+    languages: [he, ar]
+    order_reviewed: true
+    note: >-
+      The Basic Law of 2018 makes Hebrew the language of the state and gives Arabic a
+      special status in the state. Arabic remains widely used by the authorities, so
+      both are listed.
 
   - code: IM
     wikidata_id: Q9676
     name: Isle of Man
     languages: [en, gv]
+    order_reviewed: true
 
   - code: IN
     wikidata_id: Q668
@@ -557,6 +620,15 @@ countries:
     wikidata_id: Q43448
     name: British Indian Ocean Territory
     languages: [en]
+
+  - code: IQ
+    wikidata_id: Q796
+    name: Iraq
+    languages: [ar, ckb]
+    order_reviewed: true
+    note: >-
+      Article 4 of the constitution makes Arabic and Kurdish the official languages.
+      Kurdish is given in its Sorani form, in which it is most often written in Iraq.
 
   - code: IR
     wikidata_id: Q794
@@ -601,6 +673,15 @@ countries:
     languages: [sw, en]
     order_reviewed: true
 
+  - code: KG
+    wikidata_id: Q813
+    name: Kyrgyzstan
+    languages: [ky, ru]
+    order_reviewed: true
+    note: >-
+      Article 13 of the constitution makes Kyrgyz the state language and Russian an
+      official language.
+
   - code: KH
     wikidata_id: Q424
     name: Cambodia
@@ -609,7 +690,8 @@ countries:
   - code: KI
     wikidata_id: Q710
     name: Kiribati
-    languages: [en, gil]
+    languages: [gil, en]
+    order_reviewed: true
 
   - code: KM
     wikidata_id: Q970
@@ -650,6 +732,7 @@ countries:
     wikidata_id: Q232
     name: Kazakhstan
     languages: [kk, ru]
+    order_reviewed: true
 
   - code: LA
     wikidata_id: Q819
@@ -675,6 +758,7 @@ countries:
     wikidata_id: Q854
     name: Sri Lanka
     languages: [si, ta]
+    order_reviewed: true
 
   - code: LR
     wikidata_id: Q1014
@@ -695,7 +779,8 @@ countries:
   - code: LU
     wikidata_id: Q32
     name: Luxembourg
-    languages: [de, fr, lb]
+    languages: [lb, fr, de]
+    order_reviewed: true
 
   - code: LV
     wikidata_id: Q211
@@ -745,7 +830,8 @@ countries:
   - code: MH
     wikidata_id: Q709
     name: Marshall Islands
-    languages: [en, mh]
+    languages: [mh, en]
+    order_reviewed: true
 
   - code: MK
     wikidata_id: Q221
@@ -779,6 +865,23 @@ countries:
     wikidata_id: Q711
     name: Mongolia
     languages: [mn]
+
+  - code: MO
+    wikidata_id: Q14773
+    name: Macau
+    languages: [zh-Hant, pt]
+    order_reviewed: true
+    note: >-
+      Article 9 of the Basic Law makes Chinese and Portuguese the official languages.
+      Chinese is not further defined; in practice, it is written in Traditional
+      characters and spoken in Cantonese.
+
+  - code: MP
+    wikidata_id: Q16644
+    name: Northern Mariana Islands
+    languages: [en, ch, cal]
+    order_reviewed: true
+    cldr_disagreements: [cal]
 
   - code: MQ
     wikidata_id: Q17054
@@ -862,6 +965,13 @@ countries:
       language, and English and French the working languages, which are listed last. The
       charter names no official language.
 
+  - code: NF
+    wikidata_id: Q31057
+    name: Norfolk Island
+    languages: [en, pih]
+    order_reviewed: true
+    cldr_disagreements: [pih]
+
   - code: NG
     wikidata_id: Q1033
     name: Nigeria
@@ -894,17 +1004,20 @@ countries:
   - code: NR
     wikidata_id: Q697
     name: Nauru
-    languages: [en, na]
+    languages: [na, en]
+    order_reviewed: true
 
   - code: NU
     wikidata_id: Q34020
     name: Niue
-    languages: [en, niu]
+    languages: [niu, en]
+    order_reviewed: true
 
   - code: NZ
     wikidata_id: Q664
     name: New Zealand
     languages: [en, mi]
+    order_reviewed: true
 
   - code: OM
     wikidata_id: Q842
@@ -925,20 +1038,31 @@ countries:
       other indigenous languages official where they predominate; we store them with
       those places.
 
+  - code: PF
+    wikidata_id: Q30971
+    name: French Polynesia
+    languages: [fr]
+    note: >-
+      French is the official language. Tahitian and the other Polynesian languages may
+      also be used; we store them with the islands where they are used.
+
   - code: PG
     wikidata_id: Q691
     name: Papua New Guinea
-    languages: [en, ho, tpi]
+    languages: [tpi, en, ho]
+    order_reviewed: true
 
   - code: PH
     wikidata_id: Q928
     name: Philippines
-    languages: [en, fil]
+    languages: [fil, en]
+    order_reviewed: true
 
   - code: PK
     wikidata_id: Q843
     name: Pakistan
-    languages: [en, ur]
+    languages: [ur, en]
+    order_reviewed: true
 
   - code: PL
     wikidata_id: Q36
@@ -949,6 +1073,13 @@ countries:
     wikidata_id: Q34617
     name: Saint Pierre and Miquelon
     languages: [fr]
+
+  - code: PN
+    wikidata_id: Q35672
+    name: Pitcairn Islands
+    languages: [en, pih]
+    order_reviewed: true
+    cldr_disagreements: [pih]
 
   - code: PR
     wikidata_id: Q1183
@@ -969,7 +1100,8 @@ countries:
   - code: PW
     wikidata_id: Q695
     name: Palau
-    languages: [en, pau]
+    languages: [pau, en]
+    order_reviewed: true
 
   - code: PY
     wikidata_id: Q733
@@ -1038,7 +1170,8 @@ countries:
   - code: SG
     wikidata_id: Q334
     name: Singapore
-    languages: [en, ms, ta, zh]
+    languages: [en, zh-Hans, ms, ta]
+    order_reviewed: true
 
   - code: SH
     wikidata_id: Q192184
@@ -1123,6 +1256,11 @@ countries:
     languages: [ss, en]
     order_reviewed: true
 
+  - code: TA
+    wikidata_id: Q34625512
+    name: Tristan da Cunha
+    languages: [en]
+
   - code: TC
     wikidata_id: Q18221
     name: Turks and Caicos Islands
@@ -1152,12 +1290,14 @@ countries:
   - code: TK
     wikidata_id: Q36823
     name: Tokelau
-    languages: [en, tkl]
+    languages: [tkl, en]
+    order_reviewed: true
 
   - code: TL
     wikidata_id: Q574
     name: Timor-Leste
-    languages: [pt, tet]
+    languages: [tet, pt]
+    order_reviewed: true
 
   - code: TM
     wikidata_id: Q874
@@ -1172,7 +1312,8 @@ countries:
   - code: TO
     wikidata_id: Q678
     name: Tonga
-    languages: [en, to]
+    languages: [to, en]
+    order_reviewed: true
 
   - code: TR
     wikidata_id: Q43
@@ -1187,13 +1328,29 @@ countries:
   - code: TV
     wikidata_id: Q672
     name: Tuvalu
-    languages: [en, tvl]
+    languages: [tvl, en]
+    order_reviewed: true
+
+  - code: TW
+    wikidata_id: Q865
+    name: Taiwan
+    languages: [zh-Hant]
+    note: >-
+      The National Languages Development Act of 2019 makes the natural languages of
+      Taiwan's groups national languages. Mandarin, written in Traditional characters,
+      is the common language of government; we store Hakka and the Indigenous languages
+      with the places where they are statutory languages.
 
   - code: TZ
     wikidata_id: Q924
     name: Tanzania
     languages: [sw, en]
     order_reviewed: true
+
+  - code: UA
+    wikidata_id: Q212
+    name: Ukraine
+    languages: [uk]
 
   - code: UG
     wikidata_id: Q1036
@@ -1259,11 +1416,21 @@ countries:
     wikidata_id: Q686
     name: Vanuatu
     languages: [bi, en, fr]
+    order_reviewed: true
+
+  - code: WF
+    wikidata_id: Q35555
+    name: Wallis and Futuna
+    languages: [fr]
+    note: >-
+      French is the official language. Wallisian and Futunan are used locally; we store
+      them with the islands where they are used.
 
   - code: WS
     wikidata_id: Q683
     name: Samoa
-    languages: [en, sm]
+    languages: [sm, en]
+    order_reviewed: true
 
   - code: XK
     wikidata_id: Q1246

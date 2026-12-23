@@ -67,6 +67,32 @@ def test_rejects_non_minimal_tag(data, cldr_ref):
     assert error.startswith("municipalities[0].languages[0]:")
 
 
+@pytest.mark.parametrize(
+    "country, qid, tag, error",
+    [
+        ("SG", "Q334", "zh-Hans", None),
+        ("HK", "Q8646", "zh-Hant", None),
+        ("SG", "Q334", "en-Latn", "non-minimal BCP 47 tag 'en-Latn' (expected 'en')"),
+    ],
+)
+def test_keeps_scripts_that_cldr_distinguishes(country, qid, tag, error, cldr_ref):
+    data = {
+        "countries": [
+            {
+                "code": country,
+                "wikidata_id": qid,
+                "name": country,
+                "languages": [tag],
+            }
+        ]
+    }
+    errors = validate_dataset(data, cldr_ref)
+    if error is None:
+        assert errors == []
+    else:
+        assert len(errors) == 1 and error in errors[0]
+
+
 def test_rejects_language_unknown_in_country(data, cldr_ref):
     data["municipalities"][0]["languages"] = ["ja"]
     errors = validate_dataset(data, cldr_ref)
