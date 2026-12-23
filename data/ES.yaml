@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: ES-AN
+    country: ES
+    wikidata_id: Q5783
+    name: Andalusia
+    languages: [es]
+
+  - code: ES-AR
+    country: ES
+    wikidata_id: Q4040
+    name: Aragon
+    languages: [es]
+    note: >-
+      Aragonese and Catalan are protected as the own languages of parts of Aragon, but
+      not official.
+
+  - code: ES-AS
+    country: ES
+    wikidata_id: Q3934
+    name: Asturias
+    languages: [es]
+    note: 'Asturian is protected, but not official.'
+
+  - code: ES-CB
+    country: ES
+    wikidata_id: Q3946
+    name: Cantabria
+    languages: [es]
+
+  - code: ES-CE
+    country: ES
+    wikidata_id: Q5823
+    name: Ceuta
+    languages: [es]
+
+  - code: ES-CL
+    country: ES
+    wikidata_id: Q5739
+    name: Castile and León
+    languages: [es]
+
+  - code: ES-CM
+    country: ES
+    wikidata_id: Q5748
+    name: Castilla–La Mancha
+    languages: [es]
+
+  - code: ES-CN
+    country: ES
+    wikidata_id: Q5813
+    name: Canary Islands
+    languages: [es]
+
+  - code: ES-CT
+    country: ES
+    wikidata_id: Q5705
+    name: Catalonia
+    languages: [es, ca, oc-aranes]
+    child_default: [es, ca]
+    note: >-
+      Article 6 of the Statute of Autonomy makes Catalan and Castilian official, and
+      Occitan, called Aranese in Aran, official in Catalonia. Aranese is the own
+      language of Aran, so we store it with the municipalities there.
+
+  - code: ES-EX
+    country: ES
+    wikidata_id: Q5777
+    name: Extremadura
+    languages: [es]
+
+  - code: ES-GA
+    country: ES
+    wikidata_id: Q3908
+    name: Galicia
+    languages: [es, gl]
+    note: Article 5 of the Statute of Autonomy makes Galician and Castilian official.
+
+  - code: ES-IB
+    country: ES
+    wikidata_id: Q107356467
+    name: Balearic Islands
+    languages: [es, ca]
+    note: Article 4 of the Statute of Autonomy makes Catalan and Castilian official.
+
+  - code: ES-MC
+    country: ES
+    wikidata_id: Q5772
+    name: Region of Murcia
+    languages: [es]
+
+  - code: ES-MD
+    country: ES
+    wikidata_id: Q5756
+    name: Community of Madrid
+    languages: [es]
+
+  - code: ES-ML
+    country: ES
+    wikidata_id: Q5831
+    name: Melilla
+    languages: [es]
+
+  - code: ES-NC
+    country: ES
+    wikidata_id: Q4018
+    name: Navarre
+    languages: [es]
+    note: >-
+      Basque is also official in the Basque-speaking zone defined by the Foral Law on
+      Basque of 1986; we store it with the municipalities there.
+
+  - code: ES-PV
+    country: ES
+    wikidata_id: Q3995
+    name: Basque Country
+    languages: [es, eu]
+    note: Article 6 of the Statute of Autonomy makes Basque and Castilian official.
+
+  - code: ES-RI
+    country: ES
+    wikidata_id: Q5727
+    name: La Rioja
+    languages: [es]
+
+  - code: ES-VC
+    country: ES
+    wikidata_id: Q5720
+    name: Valencian Community
+    languages: [es, ca-valencia]
+    note: Article 6 of the Statute of Autonomy makes Valencian and Castilian official.
