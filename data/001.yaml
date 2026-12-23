@@ -96,6 +96,17 @@ countries:
     languages: [nl, fr, de]
     order_reviewed: true
 
+  - code: BF
+    wikidata_id: Q965
+    name: Burkina Faso
+    languages: [mos, dyu, bib, fr, en]
+    cldr_disagreements: [bib, en]
+    note: >-
+      Article 35 of the constitution, as revised in 2023, makes the national languages
+      that a law declares official the official languages, and English and French
+      working languages. As that law was not found, the official languages are those
+      listed in Wikidata. The working languages are listed last.
+
   - code: BG
     wikidata_id: Q219
     name: Bulgaria
@@ -109,7 +120,8 @@ countries:
   - code: BI
     wikidata_id: Q967
     name: Burundi
-    languages: [en, fr, rn]
+    languages: [rn, fr, en]
+    order_reviewed: true
 
   - code: BJ
     wikidata_id: Q962
@@ -161,6 +173,12 @@ countries:
     name: Bhutan
     languages: [dz]
 
+  - code: BW
+    wikidata_id: Q963
+    name: Botswana
+    languages: [en]
+    note: English is the official language. Setswana is the national language.
+
   - code: BY
     wikidata_id: Q184
     name: Belarus
@@ -191,7 +209,8 @@ countries:
   - code: CF
     wikidata_id: Q929
     name: Central African Republic
-    languages: [fr, sg]
+    languages: [sg, fr]
+    order_reviewed: true
 
   - code: CG
     wikidata_id: Q971
@@ -218,7 +237,8 @@ countries:
   - code: CM
     wikidata_id: Q1009
     name: Cameroon
-    languages: [en, fr]
+    languages: [fr, en]
+    order_reviewed: true
 
   - code: CN
     wikidata_id: Q148
@@ -244,6 +264,14 @@ countries:
     wikidata_id: Q241
     name: Cuba
     languages: [es]
+
+  - code: CV
+    wikidata_id: Q1011
+    name: Cape Verde
+    languages: [pt]
+    note: >-
+      Portuguese is the official language. Cape Verdean Creole is widely spoken, but not
+      official.
 
   - code: CW
     wikidata_id: Q25279
@@ -282,7 +310,8 @@ countries:
   - code: DJ
     wikidata_id: Q977
     name: Djibouti
-    languages: [ar, fr]
+    languages: [fr, ar]
+    order_reviewed: true
 
   - code: DK
     wikidata_id: Q35
@@ -297,6 +326,20 @@ countries:
   - code: DO
     wikidata_id: Q786
     name: Dominican Republic
+    languages: [es]
+
+  - code: DZ
+    wikidata_id: Q262
+    name: Algeria
+    languages: [ar]
+    note: >-
+      Articles 3 and 4 of the constitution make Arabic and Tamazight the official
+      languages. Tamazight has no common written standard in Algeria; we store its
+      varieties, such as Kabyle, with the regions where they are used.
+
+  - code: EA
+    wikidata_id: Q28868874
+    name: Ceuta and Melilla
     languages: [es]
 
   - code: EC
@@ -327,7 +370,8 @@ countries:
   - code: ER
     wikidata_id: Q986
     name: Eritrea
-    languages: [ar, en, ti]
+    languages: [ti, ar, en]
+    order_reviewed: true
 
   - code: ES
     wikidata_id: Q29
@@ -435,6 +479,7 @@ countries:
     wikidata_id: Q983
     name: Equatorial Guinea
     languages: [es, fr, pt]
+    order_reviewed: true
 
   - code: GR
     wikidata_id: Q41
@@ -553,7 +598,8 @@ countries:
   - code: KE
     wikidata_id: Q114
     name: Kenya
-    languages: [en, sw]
+    languages: [sw, en]
+    order_reviewed: true
 
   - code: KH
     wikidata_id: Q424
@@ -564,6 +610,16 @@ countries:
     wikidata_id: Q710
     name: Kiribati
     languages: [en, gil]
+
+  - code: KM
+    wikidata_id: Q970
+    name: Comoros
+    languages: [fr, ar]
+    order_reviewed: true
+    note: >-
+      Article 2 of the constitution makes Shikomori, French and Arabic the official
+      languages. Shikomori has no common written standard; we store its varieties with
+      the islands where they are used.
 
   - code: KN
     wikidata_id: Q763
@@ -628,7 +684,8 @@ countries:
   - code: LS
     wikidata_id: Q1013
     name: Lesotho
-    languages: [en, st]
+    languages: [st, en]
+    order_reviewed: true
 
   - code: LT
     wikidata_id: Q37
@@ -650,6 +707,15 @@ countries:
     name: Libya
     languages: [ar]
 
+  - code: MA
+    wikidata_id: Q1028
+    name: Morocco
+    languages: [ar, zgh]
+    order_reviewed: true
+    note: >-
+      Article 5 of the constitution of 2011 makes Arabic and Amazigh the official
+      languages. Amazigh is given in its standard form, Standard Moroccan Tamazight.
+
   - code: MC
     wikidata_id: Q235
     name: Monaco
@@ -670,6 +736,12 @@ countries:
     name: Saint-Martin
     languages: [fr]
 
+  - code: MG
+    wikidata_id: Q1019
+    name: Madagascar
+    languages: [mg, fr]
+    order_reviewed: true
+
   - code: MH
     wikidata_id: Q709
     name: Marshall Islands
@@ -687,6 +759,17 @@ countries:
       been discussed, among others in opinion CDL-AD(2019)033 of the Venice Commission,
       and CLDR lists Albanian as official in some regions only.
 
+  - code: ML
+    wikidata_id: Q912
+    name: Mali
+    languages: [bm, ff, son, snk, kao, mey, myk, myq, taq, fr]
+    cldr_disagreements: [ff, mey, myk, myq, son, taq]
+    note: >-
+      Article 31 of the constitution of 2023 makes the national languages official, and
+      French the working language, which is listed last. A law lists thirteen national
+      languages; those that Wikidata gives without a usable language tag are missing
+      here.
+
   - code: MM
     wikidata_id: Q836
     name: Myanmar
@@ -702,6 +785,14 @@ countries:
     name: Martinique
     languages: [fr]
 
+  - code: MR
+    wikidata_id: Q1025
+    name: Mauritania
+    languages: [ar]
+    note: >-
+      Article 6 of the constitution makes Arabic the official language, and Arabic,
+      Pulaar, Soninke and Wolof the national languages.
+
   - code: MS
     wikidata_id: Q13353
     name: Montserrat
@@ -716,12 +807,19 @@ countries:
   - code: MU
     wikidata_id: Q1027
     name: Mauritius
-    languages: [en, fr]
+    languages: [fr, en]
+    order_reviewed: true
 
   - code: MV
     wikidata_id: Q826
     name: Maldives
     languages: [dv]
+
+  - code: MW
+    wikidata_id: Q1020
+    name: Malawi
+    languages: [en]
+    note: English is the official language. Chichewa is the national language.
 
   - code: MX
     wikidata_id: Q96
@@ -752,6 +850,25 @@ countries:
     wikidata_id: Q33788
     name: New Caledonia
     languages: [fr]
+
+  - code: NE
+    wikidata_id: Q1032
+    name: Niger
+    languages: [ha, fr, en]
+    cldr_disagreements: [en]
+    order_reviewed: true
+    note: >-
+      Article 12 of the Charter of Refoundation of 2025 makes Hausa the national
+      language, and English and French the working languages, which are listed last. The
+      charter names no official language.
+
+  - code: NG
+    wikidata_id: Q1033
+    name: Nigeria
+    languages: [en]
+    note: >-
+      English is the official language. Section 55 of the constitution also allows
+      Hausa, Igbo and Yoruba in the National Assembly.
 
   - code: NI
     wikidata_id: Q811
@@ -885,6 +1002,12 @@ countries:
     name: Russia
     languages: [ru]
 
+  - code: RW
+    wikidata_id: Q1037
+    name: Rwanda
+    languages: [rw, en, fr, sw]
+    cldr_disagreements: [sw]
+
   - code: SA
     wikidata_id: Q851
     name: Saudi Arabia
@@ -895,10 +1018,17 @@ countries:
     name: Solomon Islands
     languages: [en]
 
+  - code: SC
+    wikidata_id: Q1042
+    name: Seychelles
+    languages: [crs, en, fr]
+    order_reviewed: true
+
   - code: SD
     wikidata_id: Q1049
     name: Sudan
     languages: [ar, en]
+    order_reviewed: true
 
   - code: SE
     wikidata_id: Q34
@@ -932,15 +1062,29 @@ countries:
     name: Slovakia
     languages: [sk]
 
+  - code: SL
+    wikidata_id: Q1044
+    name: Sierra Leone
+    languages: [en]
+
   - code: SM
     wikidata_id: Q238
     name: San Marino
     languages: [it]
 
+  - code: SN
+    wikidata_id: Q1041
+    name: Senegal
+    languages: [fr]
+    note: >-
+      Article 1 of the constitution makes French the official language. Wolof and other
+      languages are national languages.
+
   - code: SO
     wikidata_id: Q1045
     name: Somalia
-    languages: [ar, so]
+    languages: [so, ar]
+    order_reviewed: true
 
   - code: SR
     wikidata_id: Q730
@@ -976,7 +1120,8 @@ countries:
   - code: SZ
     wikidata_id: Q1050
     name: Eswatini
-    languages: [en, ss]
+    languages: [ss, en]
+    order_reviewed: true
 
   - code: TC
     wikidata_id: Q18221
@@ -987,6 +1132,7 @@ countries:
     wikidata_id: Q657
     name: Chad
     languages: [ar, fr]
+    order_reviewed: true
 
   - code: TG
     wikidata_id: Q945
@@ -1018,6 +1164,11 @@ countries:
     name: Turkmenistan
     languages: [tk]
 
+  - code: TN
+    wikidata_id: Q948
+    name: Tunisia
+    languages: [ar]
+
   - code: TO
     wikidata_id: Q678
     name: Tonga
@@ -1041,12 +1192,14 @@ countries:
   - code: TZ
     wikidata_id: Q924
     name: Tanzania
-    languages: [en, sw]
+    languages: [sw, en]
+    order_reviewed: true
 
   - code: UG
     wikidata_id: Q1036
     name: Uganda
     languages: [en, sw]
+    order_reviewed: true
 
   - code: UM
     wikidata_id: Q16645
@@ -1127,7 +1280,32 @@ countries:
     name: Yemen
     languages: [ar]
 
+  - code: YT
+    wikidata_id: Q17063
+    name: Mayotte
+    languages: [fr]
+
+  - code: ZA
+    wikidata_id: Q258
+    name: South Africa
+    languages: [zu, xh, af, nso, en, tn, st, ts, ss, ve, nr]
+    order_reviewed: true
+    note: >-
+      Section 6 of the constitution makes these eleven languages and South African Sign
+      Language the official languages. They are ordered by the number of home-language
+      speakers in the census of 2022.
+
   - code: ZM
     wikidata_id: Q953
     name: Zambia
     languages: [en]
+
+  - code: ZW
+    wikidata_id: Q954
+    name: Zimbabwe
+    languages: [sn, nd, en, ny, toi, kck, ndc, nmq, ts, ve, tn, st, xh, bwg, khi]
+    cldr_disagreements: [bwg, khi, nmq, st, toi, ts, xh]
+    note: >-
+      Section 6 of the constitution names sixteen officially recognised languages,
+      including sign language. Shona, Ndebele and English are the most widely used; the
+      order of the others is not reviewed.
