@@ -77,6 +77,15 @@ As always when working with language tags, don't compare them as strings. Use a
 matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),
 so that, for example, a filter for `pt` also finds `pt-BR`.
 
+Tags in this dataset include the country, such as `es-MX` for Spanish in Mexico,
+because spelling, vocabulary and number formats can differ between countries. If
+you have no catalog for that exact tag, fall back along the parent locales of
+[Unicode CLDR](https://cldr.unicode.org/): `es-MX` → `es-419` (Latin American
+Spanish) → `es`, `en-IN` → `en-001` (International English) → `en`, or `pt-MZ` →
+`pt-PT` → `pt`. Plain RFC 4647 lookup goes straight from `es-MX` to `es`, which
+usually means Spanish as used in Spain. Libraries such as
+[ICU](https://icu.unicode.org/) follow the CLDR parent locales for you.
+
 
 ## How languages are modelled
 
