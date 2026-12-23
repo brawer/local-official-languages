@@ -1,0 +1,306 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: BE-BRU
+    country: BE
+    wikidata_id: Q240
+    name: Brussels-Capital Region
+    languages: [fr, nl]
+    note: >-
+      Article 4 of the constitution makes Brussels-Capital a bilingual area, where
+      French and Dutch are both official. French is listed first as the more widely used
+      language.
+
+  - code: BE-VLG
+    country: BE
+    wikidata_id: Q9337
+    name: Flemish Region
+    languages: [nl]
+    note: >-
+      Article 4 of the constitution makes Flanders part of the Dutch language area. Some
+      municipalities offer facilities in French; they are listed individually.
+
+  - code: BE-WAL
+    country: BE
+    wikidata_id: Q231
+    name: Wallonia
+    languages: [fr, de]
+    child_default: [fr]
+    note: >-
+      Wallonia consists of the French language area and the German language area of
+      Article 4 of the constitution. German is stored with the nine municipalities of
+      the German language area; some municipalities offer facilities in another language
+      and are listed individually.
+
+municipalities:
+  - wikidata_id: Q839017
+    name: Bever
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q688377
+    name: Drogenbos
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q499584
+    name: Herstappe
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q839023
+    name: Kraainem
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q631639
+    name: Linkebeek
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q737077
+    name: Mesen
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q268219
+    name: Ronse
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q841597
+    name: Sint-Genesius-Rode
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q846212
+    name: Spiere-Helkijn
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q460479
+    name: Voeren
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q913195
+    name: Wemmel
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q912091
+    name: Wezembeek-Oppem
+    country: BE
+    subdivision: BE-VLG
+    languages: [nl, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, Dutch is the
+      language of this municipality, and residents may also use French with the
+      authorities. Dutch is listed first as the language of the language area.
+
+  - wikidata_id: Q159868
+    name: Amel
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q159981
+    name: Burg-Reuland
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q152737
+    name: Büllingen
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q160005
+    name: Bütgenbach
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q665761
+    name: Comines-Warneton
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, nl]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use Dutch with the
+      authorities. French is listed first as the language of the language area.
+
+  - wikidata_id: Q666238
+    name: Enghien
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, nl]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use Dutch with the
+      authorities. French is listed first as the language of the language area.
+
+  - wikidata_id: Q151831
+    name: Eupen
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q666559
+    name: Flobecq
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, nl]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use Dutch with the
+      authorities. French is listed first as the language of the language area.
+
+  - wikidata_id: Q159864
+    name: Kelmis
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q159958
+    name: Lontzen
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q159838
+    name: Malmedy
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, de]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use German with the
+      authorities. French is listed first as the language of the language area.
+
+  - wikidata_id: Q220145
+    name: Mouscron
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, nl]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use Dutch with the
+      authorities. French is listed first as the language of the language area.
+
+  - wikidata_id: Q152734
+    name: Raeren
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q152748
+    name: Sankt Vith
+    country: BE
+    subdivision: BE-WAL
+    languages: [de, fr]
+    note: >-
+      Under the laws on the use of languages in administrative matters, German is the
+      language of this municipality, and residents may also use French with the
+      authorities. German is listed first as the language of the language area.
+
+  - wikidata_id: Q159961
+    name: Waimes
+    country: BE
+    subdivision: BE-WAL
+    languages: [fr, de]
+    note: >-
+      Under the laws on the use of languages in administrative matters, French is the
+      language of this municipality, and residents may also use German with the
+      authorities. French is listed first as the language of the language area.
