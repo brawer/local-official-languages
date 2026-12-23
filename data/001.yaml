@@ -300,8 +300,9 @@ countries:
   - code: FO
     wikidata_id: Q4628
     name: Faroe Islands
-    languages: [da, fo]
+    languages: [fo, da]
     cldr_disagreements: [da]
+    order_reviewed: true
 
   - code: FR
     wikidata_id: Q142
@@ -650,6 +651,7 @@ countries:
     wikidata_id: Q20
     name: Norway
     languages: [nb, nn]
+    order_reviewed: true
 
   - code: NP
     wikidata_id: Q837
@@ -786,6 +788,7 @@ countries:
     name: Svalbard and Jan Mayen
     languages: [nb, nn]
     cldr_disagreements: [nn]
+    order_reviewed: true
 
   - code: SK
     wikidata_id: Q214
