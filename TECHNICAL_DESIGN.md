@@ -32,7 +32,9 @@ Four tools work on this data:
 - Country and subdivision codes are known to CLDR, unless an entry is marked as
   `disputed`.
 - Language tags are valid BCP 47 and as short as possible: `de` instead of
-  `de-DE`, but `de-CH` stays as it is.
+  `de-DE`, but `de-CH` stays as it is. A script stays where CLDR has a locale
+  for it, such as `zh-Hans` or `sr-Latn`, because software needs to know it; a
+  redundant one, such as `en-Latn`, is rejected.
 - CLDR knows each language in the country of the entry: either it has a locale,
   such as `de-CH` for German in Switzerland, or it lists the language as spoken
   in that country, such as Samoan in Samoa. This catches mistyped language codes.

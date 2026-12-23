@@ -157,6 +157,7 @@ def _validate_lang_list(
     errors: list[str],
     *,
     allow_empty: bool = False,
+    scripts: frozenset[str] = frozenset(),
 ) -> None:
     if not isinstance(value, list):
         errors.append(f"{path}: expected list of BCP 47 language tags")
@@ -175,6 +176,16 @@ def _validate_lang_list(
             errors.append(f"{item_path}: invalid BCP 47 tag {raw_tag!r}")
             continue
         minimized = _minimize_tag(raw_tag)
+        # Keep a script that CLDR distinguishes, such as zh-Hans or sr-Latn.
+        script = langcodes.get(raw_tag).script
+        if script and f"{langcodes.get(raw_tag).language}-{script}" in scripts:
+            m = langcodes.get(minimized)
+            minimized = langcodes.Language.make(
+                language=m.language,
+                script=script,
+                territory=m.territory,
+                variants=m.variants,
+            ).to_tag()
         if raw_tag != minimized:
             errors.append(
                 f"{item_path}: non-minimal BCP 47 tag {raw_tag!r} "
@@ -230,6 +241,11 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
     # A language is fine in a country if CLDR has a locale for it, or if CLDR
     # lists the language as spoken there; CLDR has no locale for, say, Samoan.
     known_locales = {_locale_key(tag) for tag in cldr_locales}
+    scripts = frozenset(
+        tag
+        for tag in cldr_locales
+        if tag.count("-") == 1 and len(tag.split("-")[1]) == 4
+    )
     for country, languages in cldr_ref.get("territory_languages", {}).items():
         known_locales.update(
             _locale_key(localize_tag(tag, country)) for tag in languages
@@ -277,13 +293,16 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
-        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+        _validate_lang_list(
+            entry.get("languages"), f"{path}.languages", errors, scripts=scripts
+        )
         if "child_default" in entry:
             _validate_lang_list(
                 entry["child_default"],
                 f"{path}.child_default",
                 errors,
                 allow_empty=True,
+                scripts=scripts,
             )
 
         code = entry.get("code")
@@ -332,13 +351,16 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
-        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+        _validate_lang_list(
+            entry.get("languages"), f"{path}.languages", errors, scripts=scripts
+        )
         if "child_default" in entry:
             _validate_lang_list(
                 entry["child_default"],
                 f"{path}.child_default",
                 errors,
                 allow_empty=True,
+                scripts=scripts,
             )
 
         country = entry.get("country")
@@ -401,7 +423,9 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
-        _validate_lang_list(entry.get("languages"), f"{path}.languages", errors)
+        _validate_lang_list(
+            entry.get("languages"), f"{path}.languages", errors, scripts=scripts
+        )
 
         country = entry.get("country")
         subdivision = entry.get("subdivision")

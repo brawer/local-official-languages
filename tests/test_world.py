@@ -157,6 +157,21 @@ def test_seed_world_keeps_reviewed_order(capsys):
     assert "CA Canada" not in report.split("not reviewed:")[1].split("\n\n")[0]
 
 
+def test_seed_world_keeps_refined_tags():
+    data = {
+        "countries": [
+            {
+                "code": "AT",
+                "wikidata_id": "Q40",
+                "name": "Austria",
+                "languages": ["de-Latn"],
+            }
+        ]
+    }
+    entries = {e["code"]: e for e in seed_world(data, ROWS, CLDR)}
+    assert entries["AT"]["languages"] == ["de-Latn"]
+
+
 def test_pick_tag():
     from local_official_languages.world import pick_tag
 
