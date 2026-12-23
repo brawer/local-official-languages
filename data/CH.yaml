@@ -63,7 +63,7 @@ subdivisions:
     country: CH
     wikidata_id: Q11925
     name: Grisons
-    languages: [de, rm, it]
+    languages: [de, rm-rumgr, it]
     child_default: [de]
 
   - code: CH-JU

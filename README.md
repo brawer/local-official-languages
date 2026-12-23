@@ -92,7 +92,9 @@ so that, for example, a filter for `pt` also finds `pt-BR`.
   it is fully official, not for the whole country. Romansh, for example, is an
   official language of the Swiss Confederation only in dealings with Romansh
   speakers, so Switzerland lists `de`, `fr`, `it`, and Romansh appears in the
-  canton of Graubünden and its Romansh municipalities. Sami in Norway works the
+  canton of Graubünden and its Romansh municipalities. People are complicated:
+  the canton writes Romansh in its standard form, Rumantsch Grischun
+  (`rm-CH-rumgr`), while each municipality uses its local idiom. Sami in Norway works the
   same way: it is equal to Norwegian in the Sami administrative area, so it
   belongs to the municipalities there. This is also why Wikidata, which lists all
   of a country's official languages, sometimes says more than this dataset.
