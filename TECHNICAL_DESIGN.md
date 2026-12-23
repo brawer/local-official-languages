@@ -87,9 +87,9 @@ For the countries, Wikidata is often less reliable than for municipalities, so
 `--region 001` works differently:
 
 1. **Query:** One query fetches every item with an ISO 3166-1 code (`P297`) and its
-   official languages, ignoring claims that have ended, and claims that apply to
-   only a part of the country (`P518`), which belong to its subdivisions. Preferred claims win over
-   normal ones.
+   official languages. It ignores claims that have ended, and claims that apply
+   to only a part of the country (`P518`), whose languages we store with the
+   subdivisions. Preferred claims win over normal ones.
 2. **Order:** Languages are listed with the most widely used first, so clients
    can walk the list in order of preference. Wikidata has no usable figures for
    this, and we don't take them from CLDR, so the order is curated by hand from

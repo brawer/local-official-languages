@@ -134,8 +134,8 @@ countries:
       Article 5 of the constitution of 2009 makes Spanish and the languages of the 36
       indigenous nations and peoples official. The national and departmental governments
       must use at least two of them, one of which is Spanish, chosen by use in the
-      population or territory. Spanish is listed here; the indigenous languages belong
-      to the departments where they are used.
+      population or territory. We list Spanish here, and store the indigenous languages
+      with the departments where they are used.
 
   - code: BQ
     wikidata_id: Q27561
@@ -143,8 +143,8 @@ countries:
     languages: [nl]
     note: >-
       Dutch is the official language. Papiamentu on Bonaire, and English on Sint
-      Eustatius and Saba, may also be used with the authorities; they belong to these
-      islands.
+      Eustatius and Saba, may also be used with the authorities; we store them with
+      these islands.
 
   - code: BR
     wikidata_id: Q155
@@ -306,8 +306,8 @@ countries:
     note: >-
       Article 2 of the constitution of 2008 makes Spanish the official language. Kichwa
       and Shuar are official languages for intercultural relations, and other ancestral
-      languages are official in the territories of their peoples; they belong to those
-      territories.
+      languages are official in the territories of their peoples; we store them with
+      those territories.
 
   - code: EE
     wikidata_id: Q191
@@ -731,7 +731,7 @@ countries:
       Mexico has no official language in law. The General Law on Linguistic Rights of
       Indigenous Peoples of 2003 makes Spanish and the indigenous languages national
       languages with the same validity. Spanish is the language of the federal
-      government; the indigenous languages belong to the places where they are used.
+      government; we store the indigenous languages with the places where they are used.
 
   - code: MY
     wikidata_id: Q833
@@ -805,8 +805,8 @@ countries:
     languages: [es]
     note: >-
       Article 48 of the constitution makes Spanish official, and Quechua, Aymara and the
-      other indigenous languages official where they predominate; they belong to those
-      places.
+      other indigenous languages official where they predominate; we store them with
+      those places.
 
   - code: PG
     wikidata_id: Q691
