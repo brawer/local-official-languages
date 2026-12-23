@@ -1081,6 +1081,10 @@ countries:
     name: Rwanda
     languages: [rw, en, fr, sw]
     cldr_disagreements: [sw]
+    note: >-
+      Almost everyone speaks Kinyarwanda at home, so English, French and Swahili follow
+      in the order of literacy in the census of 2022: 21 %, 8 % and 4 % of people aged
+      15 and over.
 
   - code: SA
     wikidata_id: Q851
