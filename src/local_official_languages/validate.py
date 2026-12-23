@@ -281,14 +281,11 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "cldr_disagreements",
                 "disputed",
                 "note",
-                "order_reviewed",
             },
             path,
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
-        if entry.get("order_reviewed", True) is not True:
-            errors.append(f"{path}.order_reviewed: must be true, or left out")
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
