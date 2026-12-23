@@ -13,6 +13,11 @@ countries:
     name: United Arab Emirates
     languages: [ar]
 
+  - code: AG
+    wikidata_id: Q781
+    name: Antigua and Barbuda
+    languages: [en]
+
   - code: AI
     wikidata_id: Q25228
     name: Anguilla
@@ -56,7 +61,8 @@ countries:
   - code: AW
     wikidata_id: Q21203
     name: Aruba
-    languages: [nl, pap]
+    languages: [pap, nl]
+    order_reviewed: true
 
   - code: AX
     wikidata_id: Q5689
@@ -73,6 +79,11 @@ countries:
     name: Bosnia and Herzegovina
     languages: [bs, sr, hr]
     order_reviewed: true
+
+  - code: BB
+    wikidata_id: Q244
+    name: Barbados
+    languages: [en]
 
   - code: BD
     wikidata_id: Q902
@@ -114,6 +125,26 @@ countries:
     wikidata_id: Q23635
     name: Bermuda
     languages: [en]
+
+  - code: BO
+    wikidata_id: Q750
+    name: Bolivia
+    languages: [es]
+    note: >-
+      Article 5 of the constitution of 2009 makes Spanish and the languages of the 36
+      indigenous nations and peoples official. The national and departmental governments
+      must use at least two of them, one of which is Spanish, chosen by use in the
+      population or territory. Spanish is listed here; the indigenous languages belong
+      to the departments where they are used.
+
+  - code: BQ
+    wikidata_id: Q27561
+    name: Caribbean Netherlands
+    languages: [nl]
+    note: >-
+      Dutch is the official language. Papiamentu on Bonaire, and English on Sint
+      Eustatius and Saba, may also be used with the authorities; they belong to these
+      islands.
 
   - code: BR
     wikidata_id: Q155
@@ -214,6 +245,16 @@ countries:
     name: Cuba
     languages: [es]
 
+  - code: CW
+    wikidata_id: Q25279
+    name: Curaçao
+    languages: [pap, nl, en]
+    cldr_disagreements: [en]
+    order_reviewed: true
+    note: >-
+      Article 2 of the Landsverordening officiële talen of 2007 makes Papiamentu, Dutch
+      and English the official languages.
+
   - code: CX
     wikidata_id: Q31063
     name: Christmas Island
@@ -257,6 +298,16 @@ countries:
     wikidata_id: Q786
     name: Dominican Republic
     languages: [es]
+
+  - code: EC
+    wikidata_id: Q736
+    name: Ecuador
+    languages: [es]
+    note: >-
+      Article 2 of the constitution of 2008 makes Spanish the official language. Kichwa
+      and Shuar are official languages for intercultural relations, and other ancestral
+      languages are official in the territories of their peoples; they belong to those
+      territories.
 
   - code: EE
     wikidata_id: Q191
@@ -330,10 +381,20 @@ countries:
     name: United Kingdom
     languages: [en]
 
+  - code: GD
+    wikidata_id: Q769
+    name: Grenada
+    languages: [en]
+
   - code: GE
     wikidata_id: Q230
     name: Georgia
     languages: [ka]
+
+  - code: GF
+    wikidata_id: Q3769
+    name: French Guiana
+    languages: [fr]
 
   - code: GG
     wikidata_id: Q25230
@@ -363,6 +424,11 @@ countries:
   - code: GN
     wikidata_id: Q1006
     name: Guinea
+    languages: [fr]
+
+  - code: GP
+    wikidata_id: Q17012
+    name: Guadeloupe
     languages: [fr]
 
   - code: GQ
@@ -413,7 +479,8 @@ countries:
   - code: HT
     wikidata_id: Q790
     name: Haiti
-    languages: [fr, ht]
+    languages: [ht, fr]
+    order_reviewed: true
 
   - code: HU
     wikidata_id: Q28
@@ -467,6 +534,11 @@ countries:
     languages: [en, fr, nrf]
     cldr_disagreements: [fr, nrf]
     order_reviewed: true
+
+  - code: JM
+    wikidata_id: Q766
+    name: Jamaica
+    languages: [en]
 
   - code: JO
     wikidata_id: Q810
@@ -625,6 +697,11 @@ countries:
     name: Mongolia
     languages: [mn]
 
+  - code: MQ
+    wikidata_id: Q17054
+    name: Martinique
+    languages: [fr]
+
   - code: MS
     wikidata_id: Q13353
     name: Montserrat
@@ -645,6 +722,16 @@ countries:
     wikidata_id: Q826
     name: Maldives
     languages: [dv]
+
+  - code: MX
+    wikidata_id: Q96
+    name: Mexico
+    languages: [es]
+    note: >-
+      Mexico has no official language in law. The General Law on Linguistic Rights of
+      Indigenous Peoples of 2003 makes Spanish and the indigenous languages national
+      languages with the same validity. Spanish is the language of the federal
+      government; the indigenous languages belong to the places where they are used.
 
   - code: MY
     wikidata_id: Q833
@@ -712,6 +799,15 @@ countries:
     name: Panama
     languages: [es]
 
+  - code: PE
+    wikidata_id: Q419
+    name: Peru
+    languages: [es]
+    note: >-
+      Article 48 of the constitution makes Spanish official, and Quechua, Aymara and the
+      other indigenous languages official where they predominate; they belong to those
+      places.
+
   - code: PG
     wikidata_id: Q691
     name: Papua New Guinea
@@ -740,7 +836,8 @@ countries:
   - code: PR
     wikidata_id: Q1183
     name: Puerto Rico
-    languages: [en, es]
+    languages: [es, en]
+    order_reviewed: true
 
   - code: PS
     wikidata_id: Q219060
@@ -752,10 +849,16 @@ countries:
     name: Portugal
     languages: [pt]
 
+  - code: PW
+    wikidata_id: Q695
+    name: Palau
+    languages: [en, pau]
+
   - code: PY
     wikidata_id: Q733
     name: Paraguay
     languages: [es, gn]
+    order_reviewed: true
 
   - code: QA
     wikidata_id: Q846
@@ -863,6 +966,7 @@ countries:
     wikidata_id: Q26273
     name: Sint Maarten
     languages: [en, nl]
+    order_reviewed: true
 
   - code: SY
     wikidata_id: Q858
@@ -948,6 +1052,25 @@ countries:
     wikidata_id: Q16645
     name: United States Minor Outlying Islands
     languages: [en]
+
+  - code: US
+    wikidata_id: Q30
+    name: United States
+    languages: [en]
+    note: >-
+      Executive Order 14224 of 2025 designates English as the official language of the
+      United States. Wikidata ranks this claim as deprecated, and lists other languages
+      for parts of the country only.
+
+  - code: UY
+    wikidata_id: Q77
+    name: Uruguay
+    languages: [es]
+
+  - code: UZ
+    wikidata_id: Q265
+    name: Uzbekistan
+    languages: [uz]
 
   - code: VA
     wikidata_id: Q237
