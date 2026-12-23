@@ -61,10 +61,7 @@ subdivisions:
     name: Catalonia
     languages: [es, ca, oc-aranes]
     child_default: [es, ca]
-    note: >-
-      Article 6 of the Statute of Autonomy makes Catalan and Castilian official, and
-      Occitan, called Aranese in Aran, official in Catalonia. Aranese is the own
-      language of Aran, so we store it with the municipalities there.
+    note: 'Article 6 of the Statute of Autonomy makes Catalan and Castilian official, and Occitan, called Aranese in Aran, official in Catalonia. In the municipalities of Aran, Castilian is the most common habitual language (45.9 %, against 16.3 % for Aranese alone, in the survey of 2023); Catalan''s share was not found, so the order of Aranese and Catalan there is uncertain.'
 
   - code: ES-EX
     country: ES
@@ -109,9 +106,7 @@ subdivisions:
     wikidata_id: Q4018
     name: Navarre
     languages: [es]
-    note: >-
-      Basque is also official in the Basque-speaking zone defined by the Foral Law on
-      Basque of 1986; we store it with the municipalities there.
+    note: 'Under the Foral Law on Basque of 1986, Basque is also official in the Basque-speaking zone that its Article 5 defines. There, Basque is the most common first language (sociolinguistic survey of 2021), so it comes first in those municipalities.'
 
   - code: ES-PV
     country: ES
@@ -132,3 +127,442 @@ subdivisions:
     name: Valencian Community
     languages: [es, ca-valencia]
     note: Article 6 of the Statute of Autonomy makes Valencian and Castilian official.
+
+municipalities:
+  - wikidata_id: Q12611
+    name: Arres
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12613
+    name: Bausen
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12615
+    name: Bossòst
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12627
+    name: Canejan
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12624
+    name: Es Bòrdes
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12633
+    name: Les
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q985682
+    name: Naut Aran
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12647
+    name: Vielha e Mijaran
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q12650
+    name: Vilamòs
+    country: ES
+    subdivision: ES-CT
+    languages: [es, oc-aranes, ca]
+
+  - wikidata_id: Q968727
+    name: Abaurregaina/Abaurrea Alta
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q546401
+    name: Abaurrepea/Abaurrea Baja
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1635681
+    name: Altsasu/Alsasua
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1636204
+    name: Anue
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1773024
+    name: Araitz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1753006
+    name: Arakil
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q768954
+    name: Arano
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1763689
+    name: Arantza
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1645754
+    name: Arbizu
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1645791
+    name: Areso
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1985331
+    name: Aria
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1763748
+    name: Aribe
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1645811
+    name: Arruazu
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1645800
+    name: Atetz/Atez
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q5431
+    name: Auritz/Burguete
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1754154
+    name: Bakaiku
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1773013
+    name: Basaburua
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q641755
+    name: Baztan
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1763727
+    name: Beintza-Labaien
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q818675
+    name: Bera
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1643873
+    name: Bertizarana
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q610479
+    name: Betelu
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q668061
+    name: Donamaria
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647359
+    name: Doneztebe/Santesteban
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1641834
+    name: Elgorriaga
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1648027
+    name: Eratsun
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647998
+    name: Ergoiena
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q674983
+    name: Erroibar/Valle de Erro
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q617571
+    name: Esteribar
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q923976
+    name: Etxalar
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1648046
+    name: Etxarri Aranatz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1767938
+    name: Ezkurra
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1773009
+    name: Garaioa
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1753012
+    name: Garralda
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q303366
+    name: Goizueta
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q284142
+    name: Hiriberri/Villanueva de Aezkoa
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1751880
+    name: Igantzi
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647962
+    name: Imotz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q784935
+    name: Irañeta
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q674117
+    name: Irurtzun
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647956
+    name: Ituren
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647946
+    name: Iturmendi
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q779180
+    name: Lakuntza
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647913
+    name: Lantz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1648037
+    name: Larraun
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1648056
+    name: Leitza
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1773037
+    name: Lekunberri
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647457
+    name: Lesaka
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q524479
+    name: Luzaide/Valcarlos
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1922581
+    name: Oiz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1641794
+    name: Olazti/Olazagutía
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647894
+    name: Orbaizeta
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647403
+    name: Orbara
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q917891
+    name: Orreaga/Roncesvalles
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1648100
+    name: Saldias
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q605538
+    name: Sunbilla
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647888
+    name: Uharte Arakil
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q735232
+    name: Ultzama
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647365
+    name: Urdazubi/Urdax
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647425
+    name: Urdiain
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1647396
+    name: Urroz
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1751477
+    name: Ziordia
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1643571
+    name: Zubieta
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]
+
+  - wikidata_id: Q1643583
+    name: Zugarramurdi
+    country: ES
+    subdivision: ES-NC
+    languages: [eu, es]

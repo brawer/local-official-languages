@@ -13,9 +13,9 @@ subdivisions can also define a default for the places within them, so you don't
 have to scrape Wikidata or maintain your own tables.
 
 **Status:** Work in progress. Every country is listed. Switzerland is covered
-down to the municipalities, with sources in Wikidata, and Spain down to its
-autonomous communities. The subdivisions and municipalities of other countries
-are still missing.
+down to the municipalities, with sources in Wikidata, and Spain down to the
+municipalities where a regional language applies only locally. The subdivisions
+and municipalities of other countries are still missing.
 
 
 ## Usage
