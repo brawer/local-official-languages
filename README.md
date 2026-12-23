@@ -12,9 +12,10 @@ region, such as `de-CH` for German in Switzerland. Countries and
 subdivisions can also define a default for the places within them, so you don't
 have to scrape Wikidata or maintain your own tables.
 
-**Status:** Work in progress. Switzerland is covered down to the municipalities,
-with sources in Wikidata. Most countries are listed, but not yet their
-subdivisions and municipalities.
+**Status:** Work in progress. Every country is listed. Switzerland is covered
+down to the municipalities, with sources in Wikidata, and Spain down to its
+autonomous communities. The subdivisions and municipalities of other countries
+are still missing.
 
 
 ## Usage

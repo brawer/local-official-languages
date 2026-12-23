@@ -98,6 +98,11 @@ For the countries, Wikidata is often less reliable than for municipalities, so
    census or government sources. It is kept as long as the languages of a
    country stay the same; when they change, the report lists the country, so
    that someone reviews the new order.
+   "Most widely used" means the language that most people use in daily life,
+   as the census or a government survey reports it: the home or habitual
+   language where such figures exist, otherwise the mother tongue. Where a
+   language is placed differently, such as a second language that more people
+   speak than any home language, the entry's note says so.
 3. **Agreement:** A country is written from Wikidata only if its languages match
    those that CLDR lists as official for it. Otherwise the existing entry stays as
    it is, so entries fixed by hand survive a refresh. `child_default` is kept, and
