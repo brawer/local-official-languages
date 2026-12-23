@@ -28,7 +28,7 @@ class ValidationError(Exception):
 
 
 def _minimize_tag(raw_tag: str) -> str:
-    tag = langcodes.standardize_tag(raw_tag)
+    tag = langcodes.standardize_tag(raw_tag, macro=True)
     lang = langcodes.get(tag)
     maximized = lang.maximize()
 

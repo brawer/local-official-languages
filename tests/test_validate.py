@@ -26,6 +26,12 @@ ROOT = Path(__file__).resolve().parent.parent
         ("sr-Latn", "sr-Latn"),
         ("rm-sursilv", "rm-sursilv"),
         ("EN-us", "en"),
+        # Individual languages where CLDR prefers the macrolanguage...
+        ("cmn", "zh"),
+        ("arb", "ar"),
+        # ...but not where the individual language matters.
+        ("yue", "yue"),
+        ("nb", "nb"),
     ],
 )
 def test_minimize_tag(raw, minimal):

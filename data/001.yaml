@@ -189,6 +189,11 @@ countries:
     name: Cameroon
     languages: [en, fr]
 
+  - code: CN
+    wikidata_id: Q148
+    name: People's Republic of China
+    languages: [zh]
+
   - code: CO
     wikidata_id: Q739
     name: Colombia
@@ -787,6 +792,11 @@ countries:
     wikidata_id: Q34
     name: Sweden
     languages: [sv]
+
+  - code: SG
+    wikidata_id: Q334
+    name: Singapore
+    languages: [en, ms, ta, zh]
 
   - code: SH
     wikidata_id: Q192184
