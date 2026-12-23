@@ -3,6 +3,10 @@
 
 """Seed the countries in data/001.yaml from Wikidata.
 
+Languages are listed with the most widely used first. Wikidata has no order,
+so the order is curated by hand: it is kept as long as the languages of a country
+stay the same, and `order_reviewed: true` marks a reviewed entry.
+
 A country is written from Wikidata only if its official languages there match
 the official languages that Unicode CLDR lists for it. Otherwise, the existing
 entry is kept as it is, so entries that were fixed by hand survive a refresh.
@@ -119,13 +123,18 @@ def seed_world(
             if status in OFFICIAL_STATUSES
         )
         if wd and wd["languages"] and _base(wd["languages"]) == _base(official):
+            same = old is not None and set(old["languages"]) == set(wd["languages"])
             entry = {
                 "code": code,
                 "wikidata_id": wd["wikidata_id"],
                 "name": old["name"] if old else wd["name"],
-                "languages": wd["languages"],
+                # The order is curated by hand; keep it if nothing changed.
+                "languages": list(old["languages"]) if same else wd["languages"],
             }
-            for key in ("child_default", "cldr_disagreements", "disputed"):
+            keys = ["child_default", "cldr_disagreements", "disputed"]
+            if same:
+                keys.append("order_reviewed")
+            for key in keys:
                 if old and old.get(key):
                     entry[key] = old[key]
             entries.append(entry)
@@ -141,7 +150,15 @@ def seed_world(
             line += f", untagged {wd['untagged']}"
         (kept if old else missing).append(line)
 
+    unordered = [
+        f"  {e['code']} {e['name']}: {e['languages']}"
+        for e in entries
+        if len(e["languages"]) > 1 and not e.get("order_reviewed")
+    ]
     print(f"Written from Wikidata: {len(written)} countries", file=sys.stderr)
+    if unordered:
+        print("\nOrder of languages not reviewed:", file=sys.stderr)
+        print("\n".join(unordered), file=sys.stderr)
     if kept:
         print("\nKept as they are, Wikidata and CLDR differ:", file=sys.stderr)
         print("\n".join(kept), file=sys.stderr)

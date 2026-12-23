@@ -85,12 +85,12 @@ def test_seed_world_writes_only_where_wikidata_and_cldr_agree(capsys):
         ]
     }
     entries = {e["code"]: e for e in seed_world(data, ROWS, CLDR)}
-    # Agreement: written from Wikidata, sorted, child_default kept.
+    # Agreement: written from Wikidata, keeping the order and child_default.
     assert entries["CA"] == {
         "code": "CA",
         "wikidata_id": "Q16",
         "name": "Canada",
-        "languages": ["en", "fr"],
+        "languages": ["fr", "en"],
         "child_default": ["en"],
     }
     assert entries["AT"]["languages"] == ["de"]
@@ -124,3 +124,34 @@ def test_seed_world_keeps_cldr_disagreements():
     }
     (entry,) = [e for e in seed_world(data, ROWS, CLDR) if e["code"] == "WS"]
     assert entry["cldr_disagreements"] == ["sm"]
+
+
+def test_seed_world_keeps_reviewed_order(capsys):
+    data = {
+        "countries": [
+            {
+                "code": "CA",
+                "wikidata_id": "Q16",
+                "name": "Canada",
+                "languages": ["fr", "en"],
+                "order_reviewed": True,
+            },
+            {
+                "code": "WS",
+                "wikidata_id": "Q683",
+                "name": "Samoa",
+                "languages": ["sm"],
+                "order_reviewed": True,
+            },
+        ]
+    }
+    entries = {e["code"]: e for e in seed_world(data, ROWS, CLDR)}
+    # Same languages: the curated order and the marker stay.
+    assert entries["CA"]["languages"] == ["fr", "en"]
+    assert entries["CA"]["order_reviewed"] is True
+    # Languages changed: sorted, and up for review again.
+    assert entries["WS"]["languages"] == ["en", "sm"]
+    assert "order_reviewed" not in entries["WS"]
+    report = capsys.readouterr().err
+    assert "WS Samoa: ['en', 'sm']" in report
+    assert "CA Canada" not in report.split("not reviewed:")[1].split("\n\n")[0]

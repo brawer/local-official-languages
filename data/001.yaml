@@ -143,6 +143,7 @@ countries:
     name: Canada
     languages: [en, fr]
     child_default: [en]
+    order_reviewed: true
 
   - code: CC
     wikidata_id: Q36004
@@ -169,6 +170,7 @@ countries:
     name: Switzerland
     languages: [de, fr, it, rm]
     child_default: [de]
+    order_reviewed: true
 
   - code: CI
     wikidata_id: Q1008
@@ -413,7 +415,8 @@ countries:
   - code: IN
     wikidata_id: Q668
     name: India
-    languages: [en, hi]
+    languages: [hi, en]
+    order_reviewed: true
 
   - code: IO
     wikidata_id: Q43448
@@ -440,6 +443,7 @@ countries:
     name: Jersey
     languages: [en, fr, nrf]
     cldr_disagreements: [fr, nrf]
+    order_reviewed: true
 
   - code: JO
     wikidata_id: Q810
