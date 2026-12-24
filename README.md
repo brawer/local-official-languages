@@ -40,11 +40,14 @@ Clients with OpenStreetMap data can take them from the `wikidata` and
 
 ```python
 official_languages(lookup, ["Q1034", "CH-BE", "CH"])  # Biel/Bienne: ['de-CH', 'fr-CH']
-official_languages(lookup, ["Q70", "CH-BE", "CH"])  # City of Bern: ['de-CH']
+official_languages(lookup, ["Q67849", "CH-BE", "CH"])  # Pieterlen: ['de-CH']
+official_languages(lookup, ["Q67016", "CH-BE", "CH"])  # Orvin: ['fr-CH']
 ```
 
-[examples/lookup.py](examples/lookup.py) implements this in a few lines, with
-comments that explain the lookup file.
+These three are neighbours in the canton of Bern. Biel/Bienne is bilingual,
+Pieterlen uses German like most of the canton, and Orvin uses French.
+[examples/lookup.py](examples/lookup.py) implements the lookup in a few lines,
+with comments that explain the lookup file.
 
 Municipalities are only listed if their languages differ from the default. The
 default for a subdivision or country is its `child_default` or, if that is empty,

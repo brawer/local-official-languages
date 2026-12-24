@@ -57,6 +57,8 @@ def lookup():
         (["Q1020193", "Q1034", "CH-BE", "CH"], ["de-CH", "fr-CH"]),  # Bözingen
         (["CH-BE", "CH"], ["de-CH", "fr-CH"]),  # the canton itself
         (["Q70", "CH-BE", "CH"], ["de-CH"]),  # City of Bern, not listed
+        (["Q67849", "CH-BE", "CH"], ["de-CH"]),  # Pieterlen, not listed
+        (["Q67016", "CH-BE", "CH"], ["fr-CH"]),  # Orvin
         (["Q11925", "Q39"], ["de-CH", "rm-CH-rumgr", "it-CH"]),  # Graubünden
         (["CH-GR", "CH"], ["de-CH", "rm-CH-rumgr", "it-CH"]),
         (["Q1", "BE-WLG", "BE"], ["fr-BE"]),  # a village in Liège province

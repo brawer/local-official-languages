@@ -63,8 +63,12 @@ def main() -> None:
     # The canton of Bern itself is bilingual too.
     print(official_languages(lookup, ["CH-BE", "CH"]))  # ['de-CH', 'fr-CH']
 
-    # The city of Bern isn't listed, so it gets the default of its canton.
-    print(official_languages(lookup, ["Q70", "CH-BE", "CH"]))  # ['de-CH']
+    # Pieterlen, a neighbour of Biel/Bienne, uses German like most of the
+    # canton; it isn't listed, so it gets the default of its canton.
+    print(official_languages(lookup, ["Q67849", "CH-BE", "CH"]))  # ['de-CH']
+
+    # Orvin, another neighbour, uses French; it is listed with its own language.
+    print(official_languages(lookup, ["Q67016", "CH-BE", "CH"]))  # ['fr-CH']
 
     # Wikidata IDs work for areas, too: Q11925 is the canton of Graubünden.
     print(official_languages(lookup, ["Q11925", "Q39"]))
