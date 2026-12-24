@@ -65,6 +65,9 @@ def lookup():
         (["Q151831", "BE-WLG", "BE"], ["de-BE", "fr-BE"]),  # Eupen
         (["Q1", "ES-B", "ES"], ["es-ES", "ca-ES"]),  # a village near Barcelona
         (["Q1", "CA-QC", "CA"], ["fr-CA"]),  # a place in Quebec
+        (["Q139497", "CA-QC", "CA"], ["fr-CA", "en-CA"]),  # Westmount
+        (["Q672089", "Q139473", "CA-QC", "CA"], ["fr-CA", "en-CA"]),  # Lennoxville
+        (["Q1", "Q139473", "CA-QC", "CA"], ["fr-CA"]),  # elsewhere in Sherbrooke
         (["Q1930", "CA-ON", "CA"], ["en-CA", "fr-CA"]),  # Ottawa
         (["Q1", "CA-ON", "CA"], ["en-CA"]),  # another place in Ontario
         (["Q1", "CA-NB", "CA"], ["en-CA", "fr-CA"]),  # a place in New Brunswick
