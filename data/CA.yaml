@@ -2,6 +2,117 @@
 # SPDX-License-Identifier: CC0-1.0
 ---
 
+subdivisions:
+  - code: CA-AB
+    country: CA
+    wikidata_id: Q1951
+    name: Alberta
+    languages: [en]
+
+  - code: CA-BC
+    country: CA
+    wikidata_id: Q1973
+    name: British Columbia
+    languages: [en]
+
+  - code: CA-MB
+    country: CA
+    wikidata_id: Q1948
+    name: Manitoba
+    languages: [en, fr]
+    note: >-
+      Section 23 of the Manitoba Act of 1870 requires English and French in the
+      legislature, its records and laws, and the courts. English comes first as by far
+      the most common home language.
+
+  - code: CA-NB
+    country: CA
+    wikidata_id: Q1965
+    name: New Brunswick
+    languages: [en, fr]
+    note: >-
+      Section 16 of the Canadian Charter of Rights and Freedoms makes English and French
+      the official languages of New Brunswick. English comes first as the more common
+      home language.
+
+  - code: CA-NL
+    country: CA
+    wikidata_id: Q2003
+    name: Newfoundland and Labrador
+    languages: [en]
+
+  - code: CA-NS
+    country: CA
+    wikidata_id: Q1952
+    name: Nova Scotia
+    languages: [en]
+
+  - code: CA-NT
+    country: CA
+    wikidata_id: Q2007
+    name: Northwest Territories
+    languages: [en, dgr, fr, chp, ikt, den, scs, iu, cr, gwi]
+    cldr_disagreements: [ikt, scs]
+    note: >-
+      The Official Languages Act makes eleven languages official: Chipewyan, Cree,
+      English, French, Gwich'in, Inuinnaqtun, Inuktitut, Inuvialuktun, North Slavey,
+      South Slavey and Tłı̨chǫ. They are ordered by mother tongue in the census of 2021;
+      another 875 people gave Slavey without naming North or South. Inuinnaqtun and
+      Inuvialuktun share the tag ikt, so it appears once, by their combined count. South
+      Slavey is tagged den, because CLDR maps its own code, xsl, to den.
+
+  - code: CA-NU
+    country: CA
+    wikidata_id: Q2023
+    name: Nunavut
+    languages: [en, iu, fr]
+    note: >-
+      The Official Languages Act of 2008 makes Inuktut, English and French the official
+      languages; Inuktut comprises Inuktitut and Inuinnaqtun. English comes first as the
+      language spoken most often at home in the census of 2021 (46.6 %, against 41.4 %
+      for Inuktut). Inuinnaqtun is used in the western Kitikmeot region; we store it
+      with the communities there.
+
+  - code: CA-ON
+    country: CA
+    wikidata_id: Q1904
+    name: Ontario
+    languages: [en]
+    note: >-
+      English is the language of the government. The French Language Services Act
+      guarantees services in French in designated areas, but does not make French an
+      official language.
+
+  - code: CA-PE
+    country: CA
+    wikidata_id: Q1978
+    name: Prince Edward Island
+    languages: [en]
+
+  - code: CA-QC
+    country: CA
+    wikidata_id: Q176
+    name: Quebec
+    languages: [fr]
+    note: >-
+      Section 1 of the Charter of the French Language makes French the official language
+      of Quebec.
+
+  - code: CA-SK
+    country: CA
+    wikidata_id: Q1989
+    name: Saskatchewan
+    languages: [en]
+
+  - code: CA-YT
+    country: CA
+    wikidata_id: Q2009
+    name: Yukon
+    languages: [en, fr]
+    note: >-
+      The Languages Act makes English and French the languages of the legislature, the
+      laws and the courts.
+
 municipalities:
   - wikidata_id: Q1930
     name: Ottawa
