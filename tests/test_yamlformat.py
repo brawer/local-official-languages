@@ -9,7 +9,10 @@ from local_official_languages.yamlformat import format_source, unformatted
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# A file header, as in data/*.yaml; not this file's license.
+# REUSE-IgnoreStart
 HEADER = "# SPDX-License-Identifier: CC0-1.0\n---\n\n"
+# REUSE-IgnoreEnd
 FORMATTED = HEADER + "countries:\n  - code: LI\n    languages: [de]\n"
 
 
