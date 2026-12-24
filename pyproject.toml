@@ -17,6 +17,7 @@ dependencies = [
 
 [project.scripts]
 lol-compile = "local_official_languages.compile:main"
+lol-format = "local_official_languages.yamlformat:main"
 lol-seed = "local_official_languages.seed:main"
 lol-validate = "local_official_languages.validate:main"
 lol-vendor-cldr = "local_official_languages.vendor_cldr:main"

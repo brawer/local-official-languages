@@ -14,7 +14,6 @@ import argparse
 import http.client
 import json
 import sys
-import textwrap
 import time
 import urllib.error
 import urllib.parse
@@ -30,6 +29,7 @@ import yaml
 
 from local_official_languages import world
 from local_official_languages.dataset import WORLD
+from local_official_languages.yamlformat import format_section
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 REPO_URL = "https://github.com/brawer/local-official-languages"
@@ -243,54 +243,8 @@ def find_subdivisions(
     return set()
 
 
-def _scalar(value: str) -> str:
-    """Format a string for YAML, with quotes only if needed."""
-    dumped = yaml.safe_dump(
-        [value], default_flow_style=True, allow_unicode=True, width=float("inf")
-    )
-    return dumped.strip()[1:-1]
-
-
-# Longer text gets written in YAML's folded block style, wrapped to this width.
-LINE_WIDTH = 88
-
-
-def _wrap(value: str) -> list[str]:
-    return textwrap.wrap(
-        value, width=LINE_WIDTH - 6, break_long_words=False, break_on_hyphens=False
-    )
-
-
-def _needs_folding(key: str, value: Any) -> bool:
-    """Whether to fold a value; only plain one-line text folds back unchanged."""
-    if not isinstance(value, str) or len(f"    {key}: {_scalar(value)}") <= LINE_WIDTH:
-        return False
-    plain = value == value.strip() and "  " not in value and value.isprintable()
-    return plain and " ".join(_wrap(value)) == value
-
-
 def format_municipalities(entries: list[dict[str, Any]]) -> str:
     return format_section("municipalities", entries)
-
-
-def format_section(section: str, entries: list[dict[str, Any]]) -> str:
-    if not entries:
-        return f"{section}: []\n"
-    blocks = []
-    for entry in entries:
-        lines = []
-        for key, value in entry.items():
-            if isinstance(value, list):
-                text = "[" + ", ".join(_scalar(v) for v in value) + "]"
-            elif isinstance(value, bool):
-                text = str(value).lower()
-            elif _needs_folding(key, value):
-                text = ">-" + "".join(f"\n      {line}" for line in _wrap(value))
-            else:
-                text = _scalar(value)
-            lines.append(f"{key}: {text}")
-        blocks.append("  - " + "\n    ".join(lines) + "\n")
-    return f"{section}:\n" + "\n".join(blocks)
 
 
 def replace_municipalities(source: str, entries: list[dict[str, Any]]) -> str:
