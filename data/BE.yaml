@@ -15,6 +15,20 @@ subdivisions:
       grew up with French as their only home language, 7.5 % with Dutch only, and 4.3 %
       with both; 81.0 % speak French well or excellently, and 22.3 % Dutch.
 
+  - code: BE-VAN
+    country: BE
+    wikidata_id: Q1116
+    name: Antwerp
+    parent: BE-VLG
+    languages: [nl]
+
+  - code: BE-VBR
+    country: BE
+    wikidata_id: Q1118
+    name: Flemish Brabant
+    parent: BE-VLG
+    languages: [nl]
+
   - code: BE-VLG
     country: BE
     wikidata_id: Q9337
@@ -23,6 +37,27 @@ subdivisions:
     note: >-
       Article 4 of the constitution makes Flanders part of the Dutch language area. Some
       municipalities offer facilities in French; they are listed individually.
+
+  - code: BE-VLI
+    country: BE
+    wikidata_id: Q1095
+    name: Limburg
+    parent: BE-VLG
+    languages: [nl]
+
+  - code: BE-VOV
+    country: BE
+    wikidata_id: Q1114
+    name: East Flanders
+    parent: BE-VLG
+    languages: [nl]
+
+  - code: BE-VWV
+    country: BE
+    wikidata_id: Q1113
+    name: West Flanders
+    parent: BE-VLG
+    languages: [nl]
 
   - code: BE-WAL
     country: BE
@@ -35,6 +70,46 @@ subdivisions:
       Article 4 of the constitution. German is stored with the nine municipalities of
       the German language area; some municipalities offer facilities in another language
       and are listed individually.
+
+  - code: BE-WBR
+    country: BE
+    wikidata_id: Q1122
+    name: Walloon Brabant
+    parent: BE-WAL
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: BE-WHT
+    country: BE
+    wikidata_id: Q1129
+    name: Hainaut
+    parent: BE-WAL
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: BE-WLG
+    country: BE
+    wikidata_id: Q1127
+    name: Liège
+    parent: BE-WAL
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: BE-WLX
+    country: BE
+    wikidata_id: Q1126
+    name: Luxembourg Province
+    parent: BE-WAL
+    languages: [fr, de]
+    child_default: [fr]
+
+  - code: BE-WNA
+    country: BE
+    wikidata_id: Q1125
+    name: Namur
+    parent: BE-WAL
+    languages: [fr, de]
+    child_default: [fr]
 
 municipalities:
   - wikidata_id: Q839017

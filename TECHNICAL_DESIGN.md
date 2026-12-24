@@ -49,6 +49,9 @@ Four tools work on this data:
   is not checked.
 - Subdivisions and municipalities refer to countries and subdivisions that are
   defined in the source data.
+- A subdivision with a `parent`, such as a province within its region, has the
+  same `languages` and `child_default` as the parent. The copy lets clients look
+  up either ISO code, and the check keeps the two from drifting apart.
 
 CI runs these checks on every pull request. It also validates the generated bill of
 materials against the CycloneDX schema, and checks code style and REUSE compliance.

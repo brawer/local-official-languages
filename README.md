@@ -75,6 +75,11 @@ If a municipality is not in the dataset, but you know its subdivision or country
 use the `child_default` of the subdivision. If that is missing or empty, use the
 `child_default` of the country.
 
+Where ISO 3166-2 has two levels, both work as the code. Belgium, for example, has
+regions (`BE-WAL`) and provinces (`BE-WLG` for Liège), and Spain has autonomous
+communities (`ES-CT`) and provinces (`ES-B` for Barcelona). A province has the
+same languages as its region, and names it in `parent`.
+
 As always when working with language tags, don't compare them as strings. Use a
 matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),
 so that, for example, a filter for `pt` also finds `pt-BR`.
