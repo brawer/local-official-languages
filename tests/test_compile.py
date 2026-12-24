@@ -64,6 +64,11 @@ def lookup():
         (["Q1", "BE-WLG", "BE"], ["fr-BE"]),  # a village in Liège province
         (["Q151831", "BE-WLG", "BE"], ["de-BE", "fr-BE"]),  # Eupen
         (["Q1", "ES-B", "ES"], ["es-ES", "ca-ES"]),  # a village near Barcelona
+        (["Q1", "CA-QC", "CA"], ["fr-CA"]),  # a place in Quebec
+        (["Q1930", "CA-ON", "CA"], ["en-CA", "fr-CA"]),  # Ottawa
+        (["Q1", "CA-ON", "CA"], ["en-CA"]),  # another place in Ontario
+        (["Q1", "CA-NB", "CA"], ["en-CA", "fr-CA"]),  # a place in New Brunswick
+        (["CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # Nunavut
         (["Q1", "XX"], []),
     ],
 )
