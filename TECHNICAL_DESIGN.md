@@ -145,6 +145,18 @@ In the output, countries and subdivisions are keyed by ISO code, and municipalit
 by Wikidata ID, so consumers can look up entries directly. `lol-compile` sorts all
 entries by key, so the same input always produces the same JSON file.
 
+`lol-compile` also writes a compact lookup file, `local-official-languages.lookup.json`,
+for clients that only need the answer, such as a web page. It lists each distinct
+list of languages once, most used first. A map from keys to indexes then gives each
+place, under its Wikidata ID and, for countries and subdivisions, also under its ISO
+code. An area whose default differs from its own languages gets a pair of indexes.
+A municipality whose languages are the default of its subdivision is left out, so
+the source may list such municipalities for documentation without bloating the
+file. Clients pass a place with the areas around it, finest first, and
+[examples/lookup.py](examples/lookup.py) shows the lookup. With about 1,200 keys and
+under 300 distinct lists, the file is a sixth of the size of the full JSON, and
+parses into a flat map instead of a thousand nested objects.
+
 The source uses short tags, such as `de`. In the output, `lol-compile` adds the
 region of the country, such as `de-CH`, unless the tag already has one. Clients
 need to know the country anyway, so a more specific tag costs them nothing, and it

@@ -27,33 +27,27 @@ Build the dataset with [uv](https://docs.astral.sh/uv/):
 uv run lol-compile
 ```
 
-This writes the data to `dist/local-official-languages.json`, and a bill of
-materials to `dist/local-official-languages.cdx.json`.
+This writes three files to `dist/`:
 
-To find the official languages of a municipality, pass its Wikidata ID and the ISO
-code of its subdivision, or of its country if you don't know the subdivision:
+- `local-official-languages.json`: the complete data, with names and Wikidata IDs.
+- `local-official-languages.lookup.json`: a compact file for looking up places.
+- `local-official-languages.cdx.json`: a bill of materials.
+
+To find the official languages of a place, pass it together with the areas that
+contain it, from the finest to the coarsest, as Wikidata IDs or ISO 3166 codes.
+Clients with OpenStreetMap data can take them from the `wikidata` and
+`ISO3166-2` tags of the boundaries around a point:
 
 ```python
-import json
-from pathlib import Path
-
-path = Path("dist/local-official-languages.json")
-dataset = json.loads(path.read_text(encoding="utf-8"))
-
-
-def official_languages(qid: str, code: str) -> list[str]:
-    if municipality := dataset["municipalities"].get(qid):
-        return municipality["languages"]
-    # Try the subdivision first, then the country: "CH-BE", "CH".
-    for area in (dataset["subdivisions"].get(code), dataset["countries"].get(code[:2])):
-        if area:
-            return area["child_default"] or area["languages"]
-    return []
-
-
-print(official_languages("Q1034", "CH-BE"))  # Biel/Bienne: ['de-CH', 'fr-CH']
-print(official_languages("Q70", "CH-BE"))  # City of Bern: ['de-CH']
+official_languages(lookup, ["Q1034", "CH-BE", "CH"])  # Biel/Bienne: ['de-CH', 'fr-CH']
+official_languages(lookup, ["Q67849", "CH-BE", "CH"])  # Pieterlen: ['de-CH']
+official_languages(lookup, ["Q67016", "CH-BE", "CH"])  # Orvin: ['fr-CH']
 ```
+
+These three are neighbours in the canton of Bern. Biel/Bienne is bilingual,
+Pieterlen uses German like most of the canton, and Orvin uses French.
+[examples/lookup.py](examples/lookup.py) implements the lookup in a few lines,
+with comments that explain the lookup file.
 
 Municipalities are only listed if their languages differ from the default. The
 default for a subdivision or country is its `child_default` or, if that is empty,
@@ -71,9 +65,14 @@ The canton of Bern has two official languages, but most of its municipalities on
 use German, so its default is `de`. Biel/Bienne is officially bilingual, and
 therefore lists both languages itself.
 
-If a municipality is not in the dataset, but you know its subdivision or country,
-use the `child_default` of the subdivision. If that is missing or empty, use the
-`child_default` of the country.
+If a place is not in the dataset, the lookup uses the default of the finest area
+around it that is: a municipality's subdivision, or else its country. IDs the
+dataset doesn't know, such as districts or neighbourhoods, are skipped.
+
+The first item is the place you ask about. Passing `["CH-BE", "CH"]` asks about
+the canton itself, which gives its own languages, `de` and `fr`. To ask about a
+place within the canton, pass that place first, even if the dataset may not
+know it.
 
 Where ISO 3166-2 has two levels, both work as the code. Belgium, for example, has
 regions (`BE-WAL`) and provinces (`BE-WLG` for Liège), and Spain has autonomous
