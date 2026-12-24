@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import uuid
+from collections import Counter
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -116,9 +117,51 @@ def compile_runtime_dataset(
     }
 
 
+def _default(area: dict[str, Any]) -> list[str]:
+    return area["child_default"] or area["languages"]
+
+
+def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
+    """Return the compact file for looking up places, as examples/lookup.py does.
+
+    Every place is a key, under its Wikidata ID and, for countries and
+    subdivisions, also under its ISO code. Its value indexes `languages`, a
+    table of distinct language lists, most used first. An area whose default
+    for the places within it differs from its own languages has a pair:
+    [languages, default]. A municipality whose languages are the default of
+    its subdivision (or country) is left out, since the lookup finds that
+    default anyway.
+    """
+    countries = runtime["countries"]
+    subdivisions = runtime["subdivisions"]
+    places: dict[str, tuple[list[str], list[str]]] = {}
+    for code, area in [*countries.items(), *subdivisions.items()]:
+        value = (area["languages"], _default(area))
+        places[code] = places[area["wikidata_id"]] = value
+    for qid, muni in runtime["municipalities"].items():
+        parent = subdivisions.get(muni["subdivision"]) or countries.get(muni["country"])
+        if parent is None or muni["languages"] != _default(parent):
+            places[qid] = (muni["languages"], muni["languages"])
+
+    usage = Counter(tuple(lang) for value in places.values() for lang in value)
+    table = sorted(usage, key=lambda lang: (-usage[lang], lang))
+    index = {lang: i for i, lang in enumerate(table)}
+
+    def encode(value: tuple[list[str], list[str]]) -> int | list[int]:
+        own, default = (index[tuple(lang)] for lang in value)
+        return own if own == default else [own, default]
+
+    return {
+        "meta": runtime["meta"],
+        "languages": [list(lang) for lang in table],
+        "places": {key: encode(places[key]) for key in sorted(places)},
+    }
+
+
 def build_cyclonedx_bom(
     sources: dict[str, bytes],
     runtime_bytes: bytes,
+    lookup_bytes: bytes,
     cldr_ref: dict[str, Any],
     dataset_version: str,
     *,
@@ -132,6 +175,7 @@ def build_cyclonedx_bom(
         "".join(f"{h}  {n}\n" for n, h in source_hashes.items()).encode("utf-8")
     ).hexdigest()
     runtime_sha256 = hashlib.sha256(runtime_bytes).hexdigest()
+    lookup_sha256 = hashlib.sha256(lookup_bytes).hexdigest()
     runtime_purl = f"pkg:generic/brawer/local-official-languages@{dataset_version}"
     cldr_version = str(cldr_ref.get("version", ""))
     cldr_archive = str(cldr_ref.get("archive", f"cldr-{cldr_version}-json-full.zip"))
@@ -153,7 +197,7 @@ def build_cyclonedx_bom(
     serial_uuid = uuid.uuid5(
         CYCLONEDX_NAMESPACE,
         f"local-official-languages:{dataset_version}:"
-        f"{source_sha256}:{runtime_sha256}:{cldr_sha256}",
+        f"{source_sha256}:{runtime_sha256}:{lookup_sha256}:{cldr_sha256}",
     )
 
     source_components: list[dict[str, Any]] = [
@@ -198,6 +242,17 @@ def build_cyclonedx_bom(
             "licenses": _license_entry(DATASET_LICENSE),
             "hashes": [{"alg": "SHA-256", "content": runtime_sha256}],
         },
+        {
+            "type": "data",
+            "bom-ref": "local-official-languages-lookup",
+            "supplier": lol_supplier,
+            "group": "brawer.ch",
+            "name": "local-official-languages-lookup",
+            "version": dataset_version,
+            "purl": f"{lol_purl}#lookup",
+            "licenses": _license_entry(DATASET_LICENSE),
+            "hashes": [{"alg": "SHA-256", "content": lookup_sha256}],
+        },
     ]
 
     return {
@@ -224,10 +279,17 @@ def build_cyclonedx_bom(
         "dependencies": [
             {
                 "ref": "local-official-languages",
-                "dependsOn": ["local-official-languages-data"],
+                "dependsOn": [
+                    "local-official-languages-data",
+                    "local-official-languages-lookup",
+                ],
             },
             {
                 "ref": "local-official-languages-data",
+                "dependsOn": [],
+            },
+            {
+                "ref": "local-official-languages-lookup",
                 "dependsOn": [],
             },
         ],
@@ -307,6 +369,12 @@ def main() -> None:
         help="Output path for normalized runtime JSON.",
     )
     parser.add_argument(
+        "--out-lookup",
+        type=Path,
+        default=Path("dist/local-official-languages.lookup.json"),
+        help="Output path for the compact lookup JSON.",
+    )
+    parser.add_argument(
         "--out-bom",
         type=Path,
         default=Path("dist/local-official-languages.cdx.json"),
@@ -338,10 +406,17 @@ def main() -> None:
 
     args.out_json.parent.mkdir(parents=True, exist_ok=True)
     args.out_json.write_bytes(runtime_bytes)
+    lookup_obj = compile_lookup(runtime_obj)
+    lookup_bytes = (
+        json.dumps(lookup_obj, separators=(",", ":"), ensure_ascii=False) + "\n"
+    ).encode("utf-8")
+    args.out_lookup.parent.mkdir(parents=True, exist_ok=True)
+    args.out_lookup.write_bytes(lookup_bytes)
 
     bom_obj = build_cyclonedx_bom(
         sources,
         runtime_bytes,
+        lookup_bytes,
         cldr_ref,
         args.dataset_version,
         source_date_epoch=args.source_date_epoch,
@@ -352,7 +427,8 @@ def main() -> None:
     args.out_bom.write_bytes(bom_bytes)
 
     print(
-        f"Wrote {args.out_json} ({len(runtime_bytes)} bytes) and "
+        f"Wrote {args.out_json} ({len(runtime_bytes)} bytes), "
+        f"{args.out_lookup} ({len(lookup_bytes)} bytes) and "
         f"{args.out_bom} ({len(bom_bytes)} bytes)."
     )
 

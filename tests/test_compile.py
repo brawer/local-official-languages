@@ -4,11 +4,14 @@
 from __future__ import annotations
 
 import ast
+import importlib.util
 import json
 import re
 from pathlib import Path
 
-from local_official_languages.compile import compile_runtime_dataset
+import pytest
+
+from local_official_languages.compile import compile_lookup, compile_runtime_dataset
 from local_official_languages.dataset import load_dataset
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,26 +32,72 @@ def test_keeps_tags_without_country(data, cldr_ref):
     assert out["municipalities"]["Q64924"]["disputed"] is True
 
 
-def test_readme_example(cldr_ref):
-    """Run the lookup example in README.md against the real data."""
+def _load_example():
+    spec = importlib.util.spec_from_file_location(
+        "lookup_example", ROOT / "examples" / "lookup.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture(scope="module")
+def lookup():
     data, errors, _ = load_dataset(ROOT / "data")
     assert errors == []
-    dataset = json.loads(json.dumps(compile_runtime_dataset(data, cldr_ref, "0.0.0")))
+    cldr_ref = json.loads((ROOT / "vendor/cldr-reference.json").read_text("utf-8"))
+    runtime = json.loads(json.dumps(compile_runtime_dataset(data, cldr_ref, "0.0.0")))
+    return json.loads(json.dumps(compile_lookup(runtime)))
+
+
+@pytest.mark.parametrize(
+    "place, expected",
+    [
+        (["Q1034", "CH-BE", "CH"], ["de-CH", "fr-CH"]),  # Biel/Bienne
+        (["Q1020193", "Q1034", "CH-BE", "CH"], ["de-CH", "fr-CH"]),  # Bözingen
+        (["CH-BE", "CH"], ["de-CH", "fr-CH"]),  # the canton itself
+        (["Q70", "CH-BE", "CH"], ["de-CH"]),  # City of Bern, not listed
+        (["Q11925", "Q39"], ["de-CH", "rm-CH-rumgr", "it-CH"]),  # Graubünden
+        (["CH-GR", "CH"], ["de-CH", "rm-CH-rumgr", "it-CH"]),
+        (["Q1", "BE-WLG", "BE"], ["fr-BE"]),  # a village in Liège province
+        (["Q151831", "BE-WLG", "BE"], ["de-BE", "fr-BE"]),  # Eupen
+        (["Q1", "ES-B", "ES"], ["es-ES", "ca-ES"]),  # a village near Barcelona
+        (["Q1", "XX"], []),
+    ],
+)
+def test_example_lookup(lookup, place, expected):
+    assert _load_example().official_languages(lookup, place) == expected
+
+
+def test_readme_matches_example(lookup):
+    """The calls shown in README.md give the answers it shows."""
     readme = (ROOT / "README.md").read_text("utf-8")
-    example = re.search(r"```python\n(.*?)```", readme, re.S).group(1)
-    function = example[
-        example.index("def official_languages") : example.index("print(")
-    ]
-    scope = {"dataset": dataset}
-    exec(function, scope)
-    lookup = scope["official_languages"]
-
-    printed = re.findall(
-        r"^print\(official_languages\((.*?)\)\)\s*# .*?: (.*)$", example, re.M
+    calls = re.findall(
+        r"^official_languages\(lookup, (\[.*?\])\)\s*# .*?: (.*)$", readme, re.M
     )
-    assert printed, "README example prints nothing"
-    for args, expected in printed:
-        assert repr(lookup(*ast.literal_eval(f"({args},)"))) == expected
+    assert calls, "README shows no lookup"
+    example = _load_example()
+    for place, expected in calls:
+        got = example.official_languages(lookup, ast.literal_eval(place))
+        assert repr(got) == expected
 
-    assert lookup("Q1", "CH-TI") == ["it-CH"]
-    assert lookup("Q1", "XX") == []
+
+def test_lookup_leaves_out_municipalities_with_the_default(data, cldr_ref):
+    data["municipalities"].append(
+        {
+            "wikidata_id": "Q66",
+            "name": "Chur",
+            "country": "CH",
+            "subdivision": "CH-GR",
+            "languages": ["de"],
+        }
+    )
+    out = compile_lookup(compile_runtime_dataset(data, cldr_ref, "0.0.0"))
+    assert "Q66" not in out["places"]
+    assert "Q64924" in out["places"]  # Breil/Brigels: rm-sursilv
+    # Areas are there under both their code and their Wikidata ID, and the
+    # canton has a pair: its own languages, and its default.
+    assert out["places"]["CH-GR"] == out["places"]["Q11925"]
+    own, default = out["places"]["CH-GR"]
+    assert out["languages"][own] == ["de-CH", "it-CH", "rm-CH"]
+    assert out["languages"][default] == ["de-CH"]
