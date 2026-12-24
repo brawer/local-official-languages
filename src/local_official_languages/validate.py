@@ -17,6 +17,7 @@ from typing import Any
 import langcodes
 
 from local_official_languages.dataset import DATA_DIR, load_dataset, locate
+from local_official_languages.yamlformat import unformatted
 
 QID_RE = re.compile(r"^Q[1-9][0-9]*$")
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
@@ -477,6 +478,10 @@ def main() -> None:
     cldr_ref = json.loads(args.cldr_ref.read_text(encoding="utf-8"))
 
     errors += [locate(err, origins) for err in validate_dataset(data, cldr_ref)]
+    errors += [
+        f"{name}: not in canonical format; run lol-format"
+        for name in unformatted(args.data)
+    ]
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)

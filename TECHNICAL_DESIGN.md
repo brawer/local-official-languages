@@ -20,6 +20,7 @@ Four tools work on this data:
 - `lol-vendor-cldr` extracts the reference data from a CLDR release.
 - `lol-seed` fills in countries and municipalities from Wikidata.
 - `lol-validate` checks the source data.
+- `lol-format` rewrites the source files in their canonical format.
 - `lol-compile` builds the output.
 
 
@@ -29,6 +30,9 @@ Four tools work on this data:
 
 - Every file is valid YAML without duplicate keys, and every entry is in the file
   of its country.
+- Every file is in the canonical format that `lol-seed` and `lol-format` write:
+  lists inline, and long text folded at 88 columns. After editing a file by hand,
+  run `uv run lol-format`.
 - Country and subdivision codes are known to CLDR, unless an entry is marked as
   `disputed`.
 - Language tags are valid BCP 47 and as short as possible: `de` instead of

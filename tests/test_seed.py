@@ -149,7 +149,7 @@ def test_replace_municipalities_keeps_rest_of_file():
 
 
 def test_format_section_quotes_values_yaml_would_misread():
-    from local_official_languages.seed import format_section
+    from local_official_languages.yamlformat import format_section
 
     entries = [{"code": "NO", "name": "Norway", "languages": ["no", "nb"]}]
     out = format_section("countries", entries)
@@ -158,7 +158,7 @@ def test_format_section_quotes_values_yaml_would_misread():
 
 
 def test_format_section_keeps_long_plain_text_valid():
-    from local_official_languages.seed import format_section
+    from local_official_languages.yamlformat import format_section
 
     note = " ".join(["Greek and Turkish are the official languages"] * 5)
     entries = [{"code": "CY", "note": note}]
@@ -167,7 +167,7 @@ def test_format_section_keeps_long_plain_text_valid():
 
 
 def test_format_section_folds_long_text():
-    from local_official_languages.seed import LINE_WIDTH, format_section
+    from local_official_languages.yamlformat import LINE_WIDTH, format_section
 
     notes = [
         "Short note.",
