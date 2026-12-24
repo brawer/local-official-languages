@@ -338,6 +338,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "languages",
                 "child_default",
                 "cldr_disagreements",
+                "parent",
                 "disputed",
                 "note",
             },
@@ -388,6 +389,27 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                     errors.append(
                         f"{path}.code: {code!r} not in CLDR reference for {country}"
                     )
+
+    # A province repeats the languages of its region, so that clients can look
+    # up either code; the two must stay the same.
+    by_code = {
+        e["code"]: e for e in subdivisions if isinstance(e, dict) and "code" in e
+    }
+    for idx, entry in enumerate(subdivisions):
+        if not isinstance(entry, dict) or "parent" not in entry:
+            continue
+        path = f"subdivisions[{idx}].parent"
+        parent = by_code.get(entry["parent"])
+        if parent is None or parent.get("country") != entry.get("country"):
+            errors.append(
+                f"{path}: {entry['parent']!r} must be a subdivision of the same country"
+            )
+            continue
+        if "parent" in parent:
+            errors.append(f"{path}: {entry['parent']!r} must not have a parent itself")
+        for key in ("languages", "child_default"):
+            if entry.get(key) != parent.get(key):
+                errors.append(f"{path}: {key} must be the same as in {entry['parent']}")
 
     # 3. Municipalities
     municipalities = data.get("municipalities", [])

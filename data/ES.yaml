@@ -3,6 +3,27 @@
 ---
 
 subdivisions:
+  - code: ES-A
+    country: ES
+    wikidata_id: Q54936
+    name: Province of Alicante
+    parent: ES-VC
+    languages: [es, ca-valencia]
+
+  - code: ES-AB
+    country: ES
+    wikidata_id: Q54889
+    name: Albacete Province
+    parent: ES-CM
+    languages: [es]
+
+  - code: ES-AL
+    country: ES
+    wikidata_id: Q81802
+    name: Almería Province
+    parent: ES-AN
+    languages: [es]
+
   - code: ES-AN
     country: ES
     wikidata_id: Q5783
@@ -25,10 +46,67 @@ subdivisions:
     languages: [es]
     note: 'Asturian is protected, but not official.'
 
+  - code: ES-AV
+    country: ES
+    wikidata_id: Q55288
+    name: Province of Ávila
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-B
+    country: ES
+    wikidata_id: Q81949
+    name: Barcelona Province
+    parent: ES-CT
+    languages: [es, ca, oc-aranes]
+    child_default: [es, ca]
+
+  - code: ES-BA
+    country: ES
+    wikidata_id: Q81803
+    name: Province of Badajoz
+    parent: ES-EX
+    languages: [es]
+
+  - code: ES-BI
+    country: ES
+    wikidata_id: Q93366
+    name: Biscay
+    parent: ES-PV
+    languages: [es, eu]
+
+  - code: ES-BU
+    country: ES
+    wikidata_id: Q55271
+    name: Province of Burgos
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-C
+    country: ES
+    wikidata_id: Q82119
+    name: A Coruña Province
+    parent: ES-GA
+    languages: [es, gl]
+
+  - code: ES-CA
+    country: ES
+    wikidata_id: Q81978
+    name: Cádiz Province
+    parent: ES-AN
+    languages: [es]
+
   - code: ES-CB
     country: ES
     wikidata_id: Q3946
     name: Cantabria
+    languages: [es]
+
+  - code: ES-CC
+    country: ES
+    wikidata_id: Q81977
+    name: Cáceres Province
+    parent: ES-EX
     languages: [es]
 
   - code: ES-CE
@@ -55,6 +133,27 @@ subdivisions:
     name: Canary Islands
     languages: [es]
 
+  - code: ES-CO
+    country: ES
+    wikidata_id: Q81972
+    name: Córdoba Province
+    parent: ES-AN
+    languages: [es]
+
+  - code: ES-CR
+    country: ES
+    wikidata_id: Q54932
+    name: Province of Ciudad Real
+    parent: ES-CM
+    languages: [es]
+
+  - code: ES-CS
+    country: ES
+    wikidata_id: Q54942
+    name: Castellón
+    parent: ES-VC
+    languages: [es, ca-valencia]
+
   - code: ES-CT
     country: ES
     wikidata_id: Q5705
@@ -67,6 +166,13 @@ subdivisions:
       Aran, Castilian is the most common habitual language (45.9 %, against 16.3 % for
       Aranese alone, in the survey of 2023); Catalan's share was not found, so the order
       of Aranese and Catalan there is uncertain.
+
+  - code: ES-CU
+    country: ES
+    wikidata_id: Q54888
+    name: Cuenca Province
+    parent: ES-CM
+    languages: [es]
 
   - code: ES-EX
     country: ES
@@ -81,12 +187,105 @@ subdivisions:
     languages: [es, gl]
     note: Article 5 of the Statute of Autonomy makes Galician and Castilian official.
 
+  - code: ES-GC
+    country: ES
+    wikidata_id: Q95080
+    name: Las Palmas
+    parent: ES-CN
+    languages: [es]
+
+  - code: ES-GI
+    country: ES
+    wikidata_id: Q7194
+    name: Girona
+    parent: ES-CT
+    languages: [es, ca, oc-aranes]
+    child_default: [es, ca]
+
+  - code: ES-GR
+    country: ES
+    wikidata_id: Q82142
+    name: Province of Granada
+    parent: ES-AN
+    languages: [es]
+
+  - code: ES-GU
+    country: ES
+    wikidata_id: Q54925
+    name: Guadalajara Province
+    parent: ES-CM
+    languages: [es]
+
+  - code: ES-H
+    country: ES
+    wikidata_id: Q95015
+    name: Province of Huelva
+    parent: ES-AN
+    languages: [es]
+
+  - code: ES-HU
+    country: ES
+    wikidata_id: Q55182
+    name: Huesca Province
+    parent: ES-AR
+    languages: [es]
+
   - code: ES-IB
     country: ES
     wikidata_id: Q107356467
     name: Balearic Islands
     languages: [es, ca]
     note: Article 4 of the Statute of Autonomy makes Catalan and Castilian official.
+
+  - code: ES-J
+    country: ES
+    wikidata_id: Q95025
+    name: Jaén Province
+    parent: ES-AN
+    languages: [es]
+
+  - code: ES-L
+    country: ES
+    wikidata_id: Q13904
+    name: Province of Lleida
+    parent: ES-CT
+    languages: [es, ca, oc-aranes]
+    child_default: [es, ca]
+
+  - code: ES-LE
+    country: ES
+    wikidata_id: Q71140
+    name: León Province
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-LO
+    country: ES
+    wikidata_id: Q31844097
+    name: Province of La Rioja
+    parent: ES-RI
+    languages: [es]
+
+  - code: ES-LU
+    country: ES
+    wikidata_id: Q95027
+    name: Lugo Province
+    parent: ES-GA
+    languages: [es, gl]
+
+  - code: ES-M
+    country: ES
+    wikidata_id: Q24004405
+    name: Madrid Province
+    parent: ES-MD
+    languages: [es]
+
+  - code: ES-MA
+    country: ES
+    wikidata_id: Q95028
+    name: Málaga Province
+    parent: ES-AN
+    languages: [es]
 
   - code: ES-MC
     country: ES
@@ -106,6 +305,20 @@ subdivisions:
     name: Melilla
     languages: [es]
 
+  - code: ES-MU
+    country: ES
+    wikidata_id: Q24271891
+    name: Murcia Province
+    parent: ES-MC
+    languages: [es]
+
+  - code: ES-NA
+    country: ES
+    wikidata_id: Q24004404
+    name: Province of Navarre
+    parent: ES-NC
+    languages: [es]
+
   - code: ES-NC
     country: ES
     wikidata_id: Q4018
@@ -116,6 +329,41 @@ subdivisions:
       Basque-speaking zone that its Article 5 defines. There, Basque is the most common
       first language (sociolinguistic survey of 2021), so it comes first in those
       municipalities.
+
+  - code: ES-O
+    country: ES
+    wikidata_id: Q24004403
+    name: Province of Asturias
+    parent: ES-AS
+    languages: [es]
+
+  - code: ES-OR
+    country: ES
+    wikidata_id: Q95038
+    name: Ourense
+    parent: ES-GA
+    languages: [es, gl]
+
+  - code: ES-P
+    country: ES
+    wikidata_id: Q55269
+    name: Palencia Province
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-PM
+    country: ES
+    wikidata_id: Q107356469
+    name: Province of the Balearic Islands
+    parent: ES-IB
+    languages: [es, ca]
+
+  - code: ES-PO
+    country: ES
+    wikidata_id: Q95086
+    name: Pontevedra Province
+    parent: ES-GA
+    languages: [es, gl]
 
   - code: ES-PV
     country: ES
@@ -130,12 +378,118 @@ subdivisions:
     name: La Rioja
     languages: [es]
 
+  - code: ES-S
+    country: ES
+    wikidata_id: Q31920747
+    name: Cantabria Province
+    parent: ES-CB
+    languages: [es]
+
+  - code: ES-SA
+    country: ES
+    wikidata_id: Q71080
+    name: Province of Salamanca
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-SE
+    country: ES
+    wikidata_id: Q95088
+    name: Province of Seville
+    parent: ES-AN
+    languages: [es]
+
+  - code: ES-SG
+    country: ES
+    wikidata_id: Q55283
+    name: Segovia Province
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-SO
+    country: ES
+    wikidata_id: Q55276
+    name: Soria Province
+    parent: ES-CL
+    languages: [es]
+
+  - code: ES-SS
+    country: ES
+    wikidata_id: Q95010
+    name: Gipuzkoa
+    parent: ES-PV
+    languages: [es, eu]
+
+  - code: ES-T
+    country: ES
+    wikidata_id: Q98392
+    name: Province of Tarragona
+    parent: ES-CT
+    languages: [es, ca, oc-aranes]
+    child_default: [es, ca]
+
+  - code: ES-TE
+    country: ES
+    wikidata_id: Q54955
+    name: Teruel Province
+    parent: ES-AR
+    languages: [es]
+
+  - code: ES-TF
+    country: ES
+    wikidata_id: Q99976
+    name: Santa Cruz de Tenerife Province
+    parent: ES-CN
+    languages: [es]
+
+  - code: ES-TO
+    country: ES
+    wikidata_id: Q54929
+    name: Toledo Province
+    parent: ES-CM
+    languages: [es]
+
+  - code: ES-V
+    country: ES
+    wikidata_id: Q54939
+    name: Province of Valencia
+    parent: ES-VC
+    languages: [es, ca-valencia]
+
+  - code: ES-VA
+    country: ES
+    wikidata_id: Q71097
+    name: Valladolid Province
+    parent: ES-CL
+    languages: [es]
+
   - code: ES-VC
     country: ES
     wikidata_id: Q5720
     name: Valencian Community
     languages: [es, ca-valencia]
     note: Article 6 of the Statute of Autonomy makes Valencian and Castilian official.
+
+  - code: ES-VI
+    country: ES
+    wikidata_id: Q81801
+    name: Álava
+    parent: ES-PV
+    languages: [es, eu]
+
+  - code: ES-Z
+    country: ES
+    wikidata_id: Q55180
+    name: Zaragoza Province
+    parent: ES-AR
+    languages: [es]
+
+  - code: ES-ZA
+    country: ES
+    wikidata_id: Q71113
+    name: Zamora Province
+    parent: ES-CL
+    languages: [es]
 
 municipalities:
   - wikidata_id: Q12611

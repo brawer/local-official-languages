@@ -181,3 +181,43 @@ def test_note(data, cldr_ref):
     assert validate_dataset(data, cldr_ref) == [
         "countries[0].note: must be a non-empty text"
     ]
+
+
+def province(**extra):
+    entry = {
+        "code": "CH-TI",
+        "country": "CH",
+        "wikidata_id": "Q12724",
+        "name": "Ticino",
+        "parent": "CH-GR",
+        "languages": ["de", "it", "rm"],
+        "child_default": ["de"],
+    }
+    return entry | extra
+
+
+def test_accepts_province_with_languages_of_its_parent(data, cldr_ref):
+    data["subdivisions"].append(province())
+    assert validate_dataset(data, cldr_ref) == []
+
+
+@pytest.mark.parametrize(
+    "extra, error",
+    [
+        (
+            {"languages": ["de"]},
+            "subdivisions[1].parent: languages must be the same as in CH-GR",
+        ),
+        (
+            {"child_default": ["it"]},
+            "subdivisions[1].parent: child_default must be the same as in CH-GR",
+        ),
+        (
+            {"parent": "CH-ZH"},
+            "subdivisions[1].parent: 'CH-ZH' must be a subdivision of the same country",
+        ),
+    ],
+)
+def test_rejects_province_that_differs_from_its_parent(extra, error, data, cldr_ref):
+    data["subdivisions"].append(province(**extra))
+    assert validate_dataset(data, cldr_ref) == [error]

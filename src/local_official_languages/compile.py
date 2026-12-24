@@ -89,6 +89,7 @@ def compile_runtime_dataset(
             "child_default": _localize(
                 entry.get("child_default", []), entry["country"]
             ),
+            **({"parent": entry["parent"]} if entry.get("parent") else {}),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
