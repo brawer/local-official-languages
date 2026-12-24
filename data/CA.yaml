@@ -117,4 +117,29 @@ municipalities:
   - wikidata_id: Q1930
     name: Ottawa
     country: CA
+    subdivision: CA-ON
     languages: [en, fr]
+
+  - wikidata_id: Q719611
+    name: Cambridge Bay
+    country: CA
+    subdivision: CA-NU
+    languages: [en, ikt, fr]
+    cldr_disagreements: [ikt]
+    note: >-
+      Nunavut's Official Languages Act makes Inuktut official, and counts both Inuktitut
+      and Inuinnaqtun as Inuktut. Inuinnaqtun is the variety used in the western
+      Kitikmeot, so we list it here in place of Inuktitut, which the territory's entry
+      uses. English comes first as the more common home language.
+
+  - wikidata_id: Q719707
+    name: Kugluktuk
+    country: CA
+    subdivision: CA-NU
+    languages: [en, ikt, fr]
+    cldr_disagreements: [ikt]
+    note: >-
+      Nunavut's Official Languages Act makes Inuktut official, and counts both Inuktitut
+      and Inuinnaqtun as Inuktut. Inuinnaqtun is the variety used in the western
+      Kitikmeot, so we list it here in place of Inuktitut, which the territory's entry
+      uses. English comes first as the more common home language.

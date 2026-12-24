@@ -69,6 +69,8 @@ def lookup():
         (["Q1", "CA-ON", "CA"], ["en-CA"]),  # another place in Ontario
         (["Q1", "CA-NB", "CA"], ["en-CA", "fr-CA"]),  # a place in New Brunswick
         (["CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # Nunavut
+        (["Q719611", "CA-NU", "CA"], ["en-CA", "ikt-CA", "fr-CA"]),  # Cambridge Bay
+        (["Q1", "CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # e.g. Iqaluit
         (["Q1", "XX"], []),
     ],
 )
