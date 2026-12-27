@@ -77,6 +77,15 @@ def lookup():
         (["CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # Nunavut
         (["Q719611", "CA-NU", "CA"], ["en-CA", "ikt-CA", "fr-CA"]),  # Cambridge Bay
         (["Q1", "CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # e.g. Iqaluit
+        (["Q1", "IT-BZ", "IT-32", "IT"], ["de-IT", "it-IT"]),  # South Tyrol
+        (["Q6526", "IT-BZ", "IT-32", "IT"], ["it-IT", "de-IT"]),  # Bolzano
+        (["Q255568", "IT-BZ", "IT-32", "IT"], ["lld-IT", "de-IT", "it-IT"]),  # Ortisei
+        (["Q60050", "IT-TN", "IT-32", "IT"], ["lld-IT", "it-IT"]),  # Moena
+        (["Q546", "IT-TS", "IT-36", "IT"], ["it-IT", "sl-IT"]),  # Trieste
+        (["Q1", "IT-UD", "IT-36", "IT"], ["it-IT"]),  # e.g. Udine
+        (["Q1", "IT-AO", "IT-23", "IT"], ["it-IT", "fr-IT"]),  # Aosta Valley
+        (["IT-32", "IT"], ["it-IT", "de-IT"]),  # Trentino-South Tyrol
+        (["Q1", "IT-RM", "IT-62", "IT"], ["it-IT"]),  # e.g. Rome
         (["Q1", "XX"], []),
     ],
 )

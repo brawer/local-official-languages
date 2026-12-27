@@ -1,0 +1,1449 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: IT-21
+    country: IT
+    wikidata_id: Q1216
+    name: Piedmont
+    languages: [it]
+
+  - code: IT-23
+    country: IT
+    wikidata_id: Q1222
+    name: Aosta Valley
+    languages: [it, fr]
+    note: >-
+      Article 38 of the special statute makes French equal to Italian in the Aosta
+      Valley. Italian comes first as the language most residents speak at home.
+      Franco-Provençal, the local vernacular, is protected but not official.
+
+  - code: IT-25
+    country: IT
+    wikidata_id: Q1210
+    name: Lombardy
+    languages: [it]
+
+  - code: IT-32
+    country: IT
+    wikidata_id: Q1237
+    name: Trentino-South Tyrol
+    languages: [it, de]
+    note: >-
+      Article 99 of the autonomy statute makes German equal to Italian in the region.
+      Italian comes first, because the Trentino half of the region speaks Italian. The
+      provinces of Bolzano and Trento have their own entries.
+
+  - code: IT-34
+    country: IT
+    wikidata_id: Q1243
+    name: Veneto
+    languages: [it]
+
+  - code: IT-36
+    country: IT
+    wikidata_id: Q1250
+    name: Friuli Venezia Giulia
+    languages: [it]
+    note: >-
+      Italian is the official language. Slovene may also be used in 32 municipalities
+      under Law 38/2001, which we list. Friulian and German are protected minority
+      languages under Law 482/1999; see
+      https://github.com/brawer/local-official-languages/issues/48
+
+  - code: IT-42
+    country: IT
+    wikidata_id: Q1256
+    name: Liguria
+    languages: [it]
+
+  - code: IT-45
+    country: IT
+    wikidata_id: Q1263
+    name: Emilia-Romagna
+    languages: [it]
+
+  - code: IT-52
+    country: IT
+    wikidata_id: Q1273
+    name: Tuscany
+    languages: [it]
+
+  - code: IT-55
+    country: IT
+    wikidata_id: Q1280
+    name: Umbria
+    languages: [it]
+
+  - code: IT-57
+    country: IT
+    wikidata_id: Q1279
+    name: Marche
+    languages: [it]
+
+  - code: IT-62
+    country: IT
+    wikidata_id: Q1282
+    name: Lazio
+    languages: [it]
+
+  - code: IT-65
+    country: IT
+    wikidata_id: Q1284
+    name: Abruzzo
+    languages: [it]
+
+  - code: IT-67
+    country: IT
+    wikidata_id: Q1443
+    name: Molise
+    languages: [it]
+
+  - code: IT-72
+    country: IT
+    wikidata_id: Q1438
+    name: Campania
+    languages: [it]
+
+  - code: IT-75
+    country: IT
+    wikidata_id: Q1447
+    name: Apulia
+    languages: [it]
+
+  - code: IT-77
+    country: IT
+    wikidata_id: Q1452
+    name: Basilicata
+    languages: [it]
+
+  - code: IT-78
+    country: IT
+    wikidata_id: Q1458
+    name: Calabria
+    languages: [it]
+
+  - code: IT-82
+    country: IT
+    wikidata_id: Q1460
+    name: Sicily
+    languages: [it]
+
+  - code: IT-88
+    country: IT
+    wikidata_id: Q1462
+    name: Sardinia
+    languages: [it]
+
+  - code: IT-AG
+    country: IT
+    wikidata_id: Q26160406
+    name: Free Municipal Consortium of Agrigento
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-AL
+    country: IT
+    wikidata_id: Q15097
+    name: Province of Alessandria
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-AN
+    country: IT
+    wikidata_id: Q16114
+    name: Province of Ancona
+    parent: IT-57
+    languages: [it]
+
+  - code: IT-AO
+    country: IT
+    wikidata_id: Q15118
+    name: Aosta
+    parent: IT-23
+    languages: [it, fr]
+
+  - code: IT-AP
+    country: IT
+    wikidata_id: Q16117
+    name: Province of Ascoli Piceno
+    parent: IT-57
+    languages: [it]
+
+  - code: IT-AQ
+    country: IT
+    wikidata_id: Q16189
+    name: Province of L'Aquila
+    parent: IT-65
+    languages: [it]
+
+  - code: IT-AR
+    country: IT
+    wikidata_id: Q16115
+    name: Province of Arezzo
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-AT
+    country: IT
+    wikidata_id: Q15099
+    name: Province of Asti
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-AV
+    country: IT
+    wikidata_id: Q16120
+    name: Province of Avellino
+    parent: IT-72
+    languages: [it]
+
+  - code: IT-BA
+    country: IT
+    wikidata_id: Q18241854
+    name: Metropolitan City of Bari
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-BG
+    country: IT
+    wikidata_id: Q16137
+    name: Province of Bergamo
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-BI
+    country: IT
+    wikidata_id: Q15094
+    name: Province of Biella
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-BL
+    country: IT
+    wikidata_id: Q16126
+    name: Province of Belluno
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-BN
+    country: IT
+    wikidata_id: Q16134
+    name: Province of Benevento
+    parent: IT-72
+    languages: [it]
+
+  - code: IT-BO
+    country: IT
+    wikidata_id: Q18288145
+    name: Metropolitan City of Bologna
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-BR
+    country: IT
+    wikidata_id: Q16148
+    name: Province of Brindisi
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-BS
+    country: IT
+    wikidata_id: Q16144
+    name: Province of Brescia
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-BT
+    country: IT
+    wikidata_id: Q16124
+    name: Province of Barletta-Andria-Trani
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-BZ
+    country: IT
+    wikidata_id: Q15124
+    name: South Tyrol
+    languages: [de, it]
+    note: >-
+      Article 99 of the autonomy statute makes German equal to Italian. German comes
+      first: in the language census of 2024, 68.61 % declared themselves
+      German-speaking, 26.98 % Italian-speaking and 4.41 % Ladin-speaking. Ladin is
+      official only in the Ladin municipalities, which we list with the Italian-majority
+      municipalities.
+
+  - code: IT-CA
+    country: IT
+    wikidata_id: Q3622022
+    name: Metropolitan City of Cagliari
+    parent: IT-88
+    languages: [it]
+
+  - code: IT-CB
+    country: IT
+    wikidata_id: Q16151
+    name: province of Campobasso
+    parent: IT-67
+    languages: [it]
+
+  - code: IT-CE
+    country: IT
+    wikidata_id: Q16153
+    name: Province of Caserta
+    parent: IT-72
+    languages: [it]
+
+  - code: IT-CH
+    country: IT
+    wikidata_id: Q16160
+    name: Province of Chieti
+    parent: IT-65
+    languages: [it]
+
+  - code: IT-CL
+    country: IT
+    wikidata_id: Q26160410
+    name: Free Municipal Consortium of Caltanissetta
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-CN
+    country: IT
+    wikidata_id: Q15091
+    name: Province of Cuneo
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-CO
+    country: IT
+    wikidata_id: Q16161
+    name: Province of Como
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-CR
+    country: IT
+    wikidata_id: Q16163
+    name: Province of Cremona
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-CS
+    country: IT
+    wikidata_id: Q16162
+    name: Province of Cosenza
+    parent: IT-78
+    languages: [it]
+
+  - code: IT-CT
+    country: IT
+    wikidata_id: Q20991246
+    name: Metropolitan City of Catania
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-CZ
+    country: IT
+    wikidata_id: Q16159
+    name: Province of Catanzaro
+    parent: IT-78
+    languages: [it]
+
+  - code: IT-EN
+    country: IT
+    wikidata_id: Q26160408
+    name: Free Municipal Consortium of Enna
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-FC
+    country: IT
+    wikidata_id: Q16180
+    name: Province of Forlì-Cesena
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-FE
+    country: IT
+    wikidata_id: Q16168
+    name: Province of Ferrara
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-FG
+    country: IT
+    wikidata_id: Q15129
+    name: Province of Foggia
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-FI
+    country: IT
+    wikidata_id: Q18288148
+    name: Metropolitan City of Florence
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-FM
+    country: IT
+    wikidata_id: Q16167
+    name: Province of Fermo
+    parent: IT-57
+    languages: [it]
+
+  - code: IT-FR
+    country: IT
+    wikidata_id: Q16181
+    name: Province of Frosinone
+    parent: IT-62
+    languages: [it]
+
+  - code: IT-GE
+    country: IT
+    wikidata_id: Q18288152
+    name: Metropolitan City of Genoa
+    parent: IT-42
+    languages: [it]
+
+  - code: IT-GO
+    country: IT
+    wikidata_id: Q104182151
+    name: regional decentralization entity of Gorizia
+    parent: IT-36
+    languages: [it]
+
+  - code: IT-GR
+    country: IT
+    wikidata_id: Q16185
+    name: Province of Grosseto
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-IM
+    country: IT
+    wikidata_id: Q16186
+    name: Province of Imperia
+    parent: IT-42
+    languages: [it]
+
+  - code: IT-IS
+    country: IT
+    wikidata_id: Q16187
+    name: province of Isernia
+    parent: IT-67
+    languages: [it]
+
+  - code: IT-KR
+    country: IT
+    wikidata_id: Q16165
+    name: Province of Crotone
+    parent: IT-78
+    languages: [it]
+
+  - code: IT-LC
+    country: IT
+    wikidata_id: Q16199
+    name: Province of Lecco
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-LE
+    country: IT
+    wikidata_id: Q16197
+    name: province of Lecce
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-LI
+    country: IT
+    wikidata_id: Q16200
+    name: Province of Livorno
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-LO
+    country: IT
+    wikidata_id: Q16201
+    name: Province of Lodi
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-LT
+    country: IT
+    wikidata_id: Q16196
+    name: Province of Latina
+    parent: IT-62
+    languages: [it]
+
+  - code: IT-LU
+    country: IT
+    wikidata_id: Q16202
+    name: Province of Lucca
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-MB
+    country: IT
+    wikidata_id: Q16210
+    name: Province of Monza and Brianza
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-MC
+    country: IT
+    wikidata_id: Q16203
+    name: Province of Macerata
+    parent: IT-57
+    languages: [it]
+
+  - code: IT-ME
+    country: IT
+    wikidata_id: Q20991250
+    name: Metropolitan City of Messina
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-MI
+    country: IT
+    wikidata_id: Q18288155
+    name: Metropolitan City of Milan
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-MN
+    country: IT
+    wikidata_id: Q16204
+    name: Province of Mantua
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-MO
+    country: IT
+    wikidata_id: Q16209
+    name: Province of Modena
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-MS
+    country: IT
+    wikidata_id: Q16205
+    name: Province of Massa-Carrara
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-MT
+    country: IT
+    wikidata_id: Q16206
+    name: province of Matera
+    parent: IT-77
+    languages: [it]
+
+  - code: IT-NA
+    country: IT
+    wikidata_id: Q18241891
+    name: Metropolitan City of Naples
+    parent: IT-72
+    languages: [it]
+
+  - code: IT-NO
+    country: IT
+    wikidata_id: Q16216
+    name: Province of Novara
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-NU
+    country: IT
+    wikidata_id: Q16220
+    name: Province of Nuoro
+    parent: IT-88
+    languages: [it]
+
+  - code: IT-OR
+    country: IT
+    wikidata_id: Q16225
+    name: Province of Oristano
+    parent: IT-88
+    languages: [it]
+
+  - code: IT-PA
+    country: IT
+    wikidata_id: Q20795016
+    name: Metropolitan City of Palermo
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-PC
+    country: IT
+    wikidata_id: Q16243
+    name: Province of Piacenza
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-PD
+    country: IT
+    wikidata_id: Q16226
+    name: Province of Padua
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-PE
+    country: IT
+    wikidata_id: Q16242
+    name: Province of Pescara
+    parent: IT-65
+    languages: [it]
+
+  - code: IT-PG
+    country: IT
+    wikidata_id: Q16240
+    name: province of Perugia
+    parent: IT-55
+    languages: [it]
+
+  - code: IT-PI
+    country: IT
+    wikidata_id: Q16244
+    name: Province of Pisa
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-PN
+    country: IT
+    wikidata_id: Q104155857
+    name: regional decentralization entity of Pordenone
+    parent: IT-36
+    languages: [it]
+
+  - code: IT-PO
+    country: IT
+    wikidata_id: Q16250
+    name: Province of Prato
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-PR
+    country: IT
+    wikidata_id: Q16228
+    name: Province of Parma
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-PT
+    country: IT
+    wikidata_id: Q16245
+    name: Province of Pistoia
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-PU
+    country: IT
+    wikidata_id: Q16241
+    name: Province of Pesaro and Urbino
+    parent: IT-57
+    languages: [it]
+
+  - code: IT-PV
+    country: IT
+    wikidata_id: Q16231
+    name: Province of Pavia
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-PZ
+    country: IT
+    wikidata_id: Q16249
+    name: province of Potenza
+    parent: IT-77
+    languages: [it]
+
+  - code: IT-RA
+    country: IT
+    wikidata_id: Q16252
+    name: Province of Ravenna
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-RC
+    country: IT
+    wikidata_id: Q3678586
+    name: Metropolitan City of Reggio Calabria
+    parent: IT-78
+    languages: [it]
+
+  - code: IT-RE
+    country: IT
+    wikidata_id: Q16254
+    name: Province of Reggio Emilia
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-RG
+    country: IT
+    wikidata_id: Q26160405
+    name: Free Municipal Consortium of Ragusa
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-RI
+    country: IT
+    wikidata_id: Q16267
+    name: Province of Rieti
+    parent: IT-62
+    languages: [it]
+
+  - code: IT-RM
+    country: IT
+    wikidata_id: Q18288160
+    name: Metropolitan City of Rome
+    parent: IT-62
+    languages: [it]
+
+  - code: IT-RN
+    country: IT
+    wikidata_id: Q16268
+    name: Province of Rimini
+    parent: IT-45
+    languages: [it]
+
+  - code: IT-RO
+    country: IT
+    wikidata_id: Q16270
+    name: Province of Rovigo
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-SA
+    country: IT
+    wikidata_id: Q16271
+    name: Province of Salerno
+    parent: IT-72
+    languages: [it]
+
+  - code: IT-SI
+    country: IT
+    wikidata_id: Q16275
+    name: Province of Siena
+    parent: IT-52
+    languages: [it]
+
+  - code: IT-SO
+    country: IT
+    wikidata_id: Q16282
+    name: Province of Sondrio
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-SP
+    country: IT
+    wikidata_id: Q16188
+    name: Province of La Spezia
+    parent: IT-42
+    languages: [it]
+
+  - code: IT-SR
+    country: IT
+    wikidata_id: Q25510290
+    name: Free Municipal Consortium of Syracuse
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-SS
+    country: IT
+    wikidata_id: Q16272
+    name: Province of Sassari
+    parent: IT-88
+    languages: [it]
+
+  - code: IT-SU
+    country: IT
+    wikidata_id: Q23498165
+    name: Province of South Sardinia
+    parent: IT-88
+    languages: [it]
+
+  - code: IT-SV
+    country: IT
+    wikidata_id: Q16274
+    name: Province of Savona
+    parent: IT-42
+    languages: [it]
+
+  - code: IT-TA
+    country: IT
+    wikidata_id: Q16283
+    name: Province of Taranto
+    parent: IT-75
+    languages: [it]
+
+  - code: IT-TE
+    country: IT
+    wikidata_id: Q16284
+    name: Province of Teramo
+    parent: IT-65
+    languages: [it]
+
+  - code: IT-TN
+    country: IT
+    wikidata_id: Q16289
+    name: Trentino
+    languages: [it]
+    note: >-
+      Italian is the official language. Ladin may also be used in the municipalities of
+      the Fassa valley (Legislative Decree 592/1993), which we list. The Mòcheno and
+      Cimbrian communities have weaker protections, which we don't list.
+
+  - code: IT-TO
+    country: IT
+    wikidata_id: Q18288162
+    name: Metropolitan City of Turin
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-TP
+    country: IT
+    wikidata_id: Q26160403
+    name: Free Municipal Consortium of Trapani
+    parent: IT-82
+    languages: [it]
+
+  - code: IT-TR
+    country: IT
+    wikidata_id: Q16286
+    name: province of Terni
+    parent: IT-55
+    languages: [it]
+
+  - code: IT-TS
+    country: IT
+    wikidata_id: Q104182228
+    name: regional decentralization entity of Trieste
+    parent: IT-36
+    languages: [it]
+
+  - code: IT-TV
+    country: IT
+    wikidata_id: Q16292
+    name: Province of Treviso
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-UD
+    country: IT
+    wikidata_id: Q104182212
+    name: regional decentralization entity of Udine
+    parent: IT-36
+    languages: [it]
+
+  - code: IT-VA
+    country: IT
+    wikidata_id: Q16299
+    name: Province of Varese
+    parent: IT-25
+    languages: [it]
+
+  - code: IT-VB
+    country: IT
+    wikidata_id: Q16312
+    name: Province of Verbano-Cusio-Ossola
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-VC
+    country: IT
+    wikidata_id: Q15096
+    name: Province of Vercelli
+    parent: IT-21
+    languages: [it]
+
+  - code: IT-VE
+    country: IT
+    wikidata_id: Q3678587
+    name: Metropolitan City of Venice
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-VI
+    country: IT
+    wikidata_id: Q16316
+    name: Province of Vicenza
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-VR
+    country: IT
+    wikidata_id: Q16314
+    name: Province of Verona
+    parent: IT-34
+    languages: [it]
+
+  - code: IT-VT
+    country: IT
+    wikidata_id: Q16318
+    name: Province of Viterbo
+    parent: IT-62
+    languages: [it]
+
+  - code: IT-VV
+    country: IT
+    wikidata_id: Q16315
+    name: Province of Vibo Valentia
+    parent: IT-78
+    languages: [it]
+
+municipalities:
+  - wikidata_id: Q333816
+    name: Badia
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q380043
+    name: Corvara in Badia
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q427253
+    name: Marebbe
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q494793
+    name: San Martino in Badia
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q504253
+    name: Santa Cristina Valgardena
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q499129
+    name: Selva di Val Gardena
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, it, de]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. Italian comes second as
+      the next largest language group.
+
+  - wikidata_id: Q419733
+    name: La Valle
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, de, it]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. German comes second as
+      the next largest language group.
+
+  - wikidata_id: Q255568
+    name: Ortisei
+    country: IT
+    subdivision: IT-BZ
+    languages: [lld, de, it]
+    note: >-
+      Article 102 of the autonomy statute protects the Ladin population, and Ladin may
+      be used in the public offices of the Ladin municipalities. Most residents declared
+      themselves Ladin-speaking in the language census of 2024. German comes second as
+      the next largest language group.
+
+  - wikidata_id: Q6526
+    name: Bolzano
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 74.71 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q244607
+    name: Laives
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 74.47 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q376275
+    name: Bronzolo
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 63.46 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q258810
+    name: Salorno sulla Strada del Vino
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 62.49 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q499700
+    name: Vadena
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 61.52 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q131605
+    name: Merano
+    country: IT
+    subdivision: IT-BZ
+    languages: [it, de]
+    note: >-
+      German and Italian are equal in South Tyrol. Italian comes first: in the language
+      census of 2024, 51.37 % of residents declared themselves Italian-speaking.
+
+  - wikidata_id: Q257783
+    name: Campitello di Fassa
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q258031
+    name: Canazei
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q295297
+    name: Mazzin
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q60050
+    name: Moena
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q44834809
+    name: San Giovanni di Fassa
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q305698
+    name: Soraga di Fassa
+    country: IT
+    subdivision: IT-TN
+    languages: [lld, it]
+    note: >-
+      Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
+      Fassa valley use Ladin with public offices. In the census of 2011, 81.5 % of the
+      valley's residents declared themselves Ladin. Italian comes second.
+
+  - wikidata_id: Q546
+    name: Trieste
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q16934
+    name: Duino-Aurisina
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q16939
+    name: Sgonico
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q16935
+    name: Monrupino
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q16938
+    name: San Dorligo della Valle
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q16937
+    name: Muggia
+    country: IT
+    subdivision: IT-TS
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q6596
+    name: Gorizia
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53124
+    name: Cormons
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53125
+    name: Doberdò del Lago
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53133
+    name: Monfalcone
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53137
+    name: Ronchi dei Legionari
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53141
+    name: San Floriano del Collio
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53144
+    name: Savogna d'Isonzo
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53138
+    name: Sagrado
+    country: IT
+    subdivision: IT-GO
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53245
+    name: Cividale del Friuli
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53221
+    name: Attimis
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53254
+    name: Drenchia
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53256
+    name: Faedis
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53267
+    name: Grimacco
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53275
+    name: Lusevera
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53278
+    name: Malborghetto Valbruna
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53296
+    name: Nimis
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53320
+    name: Prepotto
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53321
+    name: Pulfero
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53335
+    name: Resia
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53357
+    name: San Leonardo
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53358
+    name: San Pietro al Natisone
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53367
+    name: Stregna
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53364
+    name: Savogna
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53374
+    name: Taipana
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q18801
+    name: Tarvisio
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
+
+  - wikidata_id: Q53382
+    name: Torreano
+    country: IT
+    subdivision: IT-UD
+    languages: [it, sl]
+    note: >-
+      Law 38/2001 lets residents use Slovene with public offices in the 32
+      municipalities listed by the decree of 12 September 2007, in all or part of each
+      municipality. Italy's census asks no language question, so we list Italian first
+      as the language of the state.
