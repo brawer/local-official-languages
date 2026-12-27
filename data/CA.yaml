@@ -33,7 +33,12 @@ subdivisions:
     note: >-
       Section 16 of the Canadian Charter of Rights and Freedoms makes English and French
       the official languages of New Brunswick. English comes first as the more common
-      home language.
+      home language. Municipalities only have to work in both languages if they are
+      cities, or if their official language minority is at least 20 % (s. 35–36), so
+      many use one language. Places that aren't listed, such as rural communities, which
+      the Act does not cover, get both languages of the province. Five municipalities
+      are still being researched:
+      https://github.com/brawer/local-official-languages/issues/46
 
   - code: CA-NL
     country: CA
@@ -1122,3 +1127,716 @@ municipalities:
       québécois de la langue française has recognized this municipality under article
       29.1 of the Charter of the French Language, which lets it use English together
       with French. We list French first, as the official language, and English second.
+
+  - wikidata_id: Q116245115
+    name: Arcadia
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 3.2 and 3.5 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q810807
+    name: Bathurst
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      51.3 and 51.5 % had English and between 48.5 and 48.7 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116371333
+    name: Beaurivage
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, between 24.5 and 28.7 % had English
+      as their first official language. Counted on the municipalities merged in 2023,
+      plus census parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q115802704
+    name: Belle-Baie
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must adopt by-laws and offer services in both
+      languages (s. 35–36). According to the Commissioner of Official Languages, 12.8 %
+      of Belle-Baie's population is English-speaking, so we list only French.
+
+  - wikidata_id: Q2894839
+    name: Belledune
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 12.1 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1030568
+    name: Campbellton
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      37.7 and 40.8 % had English and between 59.3 and 62.3 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245105
+    name: Cap-Acadie
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, 24.8 % had English as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1035422
+    name: Caraquet
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 2.8 % had English as their first official language, so we list only
+      French. Counted on the municipalities merged in 2023, plus census parishes for the
+      annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116243403
+    name: Carleton North
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.6 and 1.9 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q264075
+    name: Dieppe
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      32.7 and 42.6 % had English and between 57.2 and 67.0 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q3033253
+    name: Doaktown
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.2 and 1.5 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q991257
+    name: Edmundston
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      6.2 and 6.7 % had English and between 93.3 and 93.8 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116312070
+    name: Five Rivers
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, between 20.3 and 48.4 % had French
+      as their first official language. Counted on the municipalities merged in 2023,
+      plus census parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2138
+    name: Fredericton
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      92.7 and 92.9 % had English and between 6.6 and 6.9 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q3087207
+    name: Fredericton Junction
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 3.7 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245125
+    name: Fundy Albert
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 3.8 and 5.3 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116233023
+    name: Fundy-St. Martins
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.2 and 1.6 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2002394
+    name: Grand Bay-Westfield
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 3.2 and 3.3 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q644273
+    name: Grand Falls
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, between 21.5 and 25.2 % had English
+      as their first official language. Counted on the municipalities merged in 2023,
+      plus census parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245130
+    name: Grand Lake
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.7 and 4.6 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q54801369
+    name: Grand Manan
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 1 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q928252
+    name: Hampton
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.4 and 2.6 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1019096
+    name: Hartland
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.1 and 2.5 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q29960485
+    name: Haut-Madawaska
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 7.3 % had English as their first official language, so we list only
+      French. Counted on the municipalities merged in 2023, plus census parishes for the
+      annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116286581
+    name: Hautes-Terres
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.0 and 2.1 % had English as their first official language,
+      so we list only French. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245128
+    name: Heron Bay
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, between 46.9 and 49.0 % had English
+      as their first official language. Counted on the municipalities merged in 2023,
+      plus census parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245137
+    name: Lakeland Ridges
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.4 and 3.4 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2912591
+    name: McAdam
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 1.3 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1956633
+    name: Memramcook
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, 24.1 % had English as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1348913
+    name: Miramichi
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      91.0 and 92.3 % had English and between 7.7 and 9.0 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q457334
+    name: Moncton
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, between
+      69.8 and 70.0 % had English and between 29.5 and 29.7 % French as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q3347001
+    name: Neguac
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 16.3 % had English as their first official language, so we list only
+      French. Counted on the municipalities merged in 2023, plus census parishes for the
+      annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1383701
+    name: New Maryland
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 10.8 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1966925
+    name: Oromocto
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 11.6 and 14.3 % had French as their first official language,
+      so we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q964313
+    name: Quispamsis
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 4.2 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2532991
+    name: Riverview
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 8.9 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245143
+    name: Rivière-du-Nord
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.7 and 14.8 % had English as their first official language,
+      so we list only French. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q240864
+    name: Rothesay
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 3.3 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q957700
+    name: Saint Andrews
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 2.9 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q203403
+    name: Saint John
+    country: CA
+    subdivision: CA-NB
+    languages: [en, fr]
+    note: >-
+      The Official Languages Act requires every city to adopt its by-laws and offer
+      services in both official languages (s. 35(2), 36). In the 2021 census, 95.8 % had
+      English and 3.7 % French as their first official language. Counted on the
+      municipalities merged in 2023, plus census parishes for the annexed areas where
+      they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2385189
+    name: Saint-Quentin
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 3.2 and 3.9 % had English as their first official language,
+      so we list only French. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1009713
+    name: Shediac
+    country: CA
+    subdivision: CA-NB
+    languages: [fr, en]
+    note: >-
+      The Official Languages Act requires a municipality whose official language
+      minority is at least 20 % to adopt its by-laws and offer services in both
+      languages (s. 35(1), 36). In the 2021 census, 33.7 % had English as their first
+      official language. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q1006756
+    name: Shippagan
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.8 and 2.9 % had English as their first official language,
+      so we list only French. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116371350
+    name: Southern Victoria
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 3.6 and 4.1 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2358467
+    name: St. Stephen
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.4 and 1.5 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q984084
+    name: Sussex
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 2 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116245121
+    name: Tantramar
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 4.3 and 5.0 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116233016
+    name: Three Rivers
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 2.4 and 3.0 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116207949
+    name: Tobique Valley
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 4.1 and 4.8 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q16639950
+    name: Tracadie
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 2.8 % had English as their first official language, so we list only
+      French. Counted on the municipalities merged in 2023, plus census parishes for the
+      annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q3536341
+    name: Tracy
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 1.6 % had French as their first official language, so we list only
+      English. Counted on the municipalities merged in 2023, plus census parishes for
+      the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116233014
+    name: Valley Waters
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.1 and 1.4 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q115801316
+    name: Vallée-des-Rivières
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 6.3 and 8.3 % had English as their first official language,
+      so we list only French. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q2559651
+    name: Woodstock
+    country: CA
+    subdivision: CA-NB
+    languages: [en]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, between 1.4 and 1.6 % had French as their first official language, so
+      we list only English. Counted on the municipalities merged in 2023, plus census
+      parishes for the annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
+
+  - wikidata_id: Q116269596
+    name: Île-de-Lamèque
+    country: CA
+    subdivision: CA-NB
+    languages: [fr]
+    note: >-
+      Under the Official Languages Act, only cities and municipalities whose official
+      language minority is at least 20 % must work in both languages (s. 35–36). In the
+      2021 census, 1.7 % had English as their first official language, so we list only
+      French. Counted on the municipalities merged in 2023, plus census parishes for the
+      annexed areas where they could be matched; see
+      https://github.com/brawer/local-official-languages/issues/46 for the method.
