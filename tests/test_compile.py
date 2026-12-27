@@ -70,7 +70,10 @@ def lookup():
         (["Q1", "Q139473", "CA-QC", "CA"], ["fr-CA"]),  # elsewhere in Sherbrooke
         (["Q1930", "CA-ON", "CA"], ["en-CA", "fr-CA"]),  # Ottawa
         (["Q1", "CA-ON", "CA"], ["en-CA"]),  # another place in Ontario
-        (["Q1", "CA-NB", "CA"], ["en-CA", "fr-CA"]),  # a place in New Brunswick
+        (["Q1", "CA-NB", "CA"], ["en-CA", "fr-CA"]),  # e.g. a rural community
+        (["Q264075", "CA-NB", "CA"], ["fr-CA", "en-CA"]),  # Dieppe
+        (["Q2532991", "CA-NB", "CA"], ["en-CA"]),  # Riverview
+        (["Q1035422", "CA-NB", "CA"], ["fr-CA"]),  # Caraquet
         (["CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # Nunavut
         (["Q719611", "CA-NU", "CA"], ["en-CA", "ikt-CA", "fr-CA"]),  # Cambridge Bay
         (["Q1", "CA-NU", "CA"], ["en-CA", "iu-CA", "fr-CA"]),  # e.g. Iqaluit
