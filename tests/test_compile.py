@@ -108,6 +108,10 @@ def lookup():
         (["Q186230", "SE-BD", "SE"], ["sv-SE", "fi-SE", "fit-SE"]),  # Pajala
         (["Q493855", "SE-BD", "SE"], ["sv-SE", "sje-SE"]),  # Arjeplog
         (["Q1", "SE-BD", "SE"], ["sv-SE"]),  # elsewhere in Sweden
+        (["Q301284", "AT-1", "AT"], ["de-AT", "hr-AT"]),  # Stinatz
+        (["Q663379", "AT-1", "AT"], ["de-AT", "hr-AT", "hu-AT"]),  # Rotenturm
+        (["Q702095", "AT-2", "AT"], ["de-AT", "sl-AT"]),  # Eisenkappel-Vellach
+        (["Q1", "AT-2", "AT"], ["de-AT"]),  # elsewhere in Carinthia
         (["Q1", "XX"], []),
     ],
 )
