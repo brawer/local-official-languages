@@ -180,7 +180,14 @@ def merge_sources(
                 continue
             for idx, entry in enumerate(entries):
                 country = entry.get("country") if isinstance(entry, dict) else None
-                if stem != WORLD and country != stem:
+                # A disputed area without a country, such as the Republic of
+                # Crimea, goes in the file of the country ISO lists it under.
+                stateless = (
+                    country is None
+                    and isinstance(entry, dict)
+                    and entry.get("disputed") is True
+                )
+                if stem != WORLD and country != stem and not stateless:
                     origin = file_origins[section][idx]
                     errors.append(
                         f"{name}:{origin.key_lines.get('country', origin.line)}: "

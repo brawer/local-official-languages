@@ -57,6 +57,24 @@ def test_rejects_entry_in_wrong_file():
     ]
 
 
+def test_accepts_disputed_area_without_country():
+    ua = b"""subdivisions:
+  - wikidata_id: Q15966495
+    name: Republic of Crimea
+    languages: [ru]
+    disputed: true
+    administered_by: RU
+"""
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "UA.yaml": ua})
+    assert errors == []
+    _, errors, _ = merge_sources(
+        {"001.yaml": WORLD, "UA.yaml": ua.replace(b"disputed: true", b"note: x")}
+    )
+    assert errors == [
+        "UA.yaml:2: subdivisions[0]: country None does not belong in UA.yaml"
+    ]
+
+
 def test_rejects_duplicate_keys():
     ch = CH.replace(b"    languages: [fr]\n", b"    languages: [fr]\n    name: X\n")
     _, errors, _ = merge_sources({"001.yaml": WORLD, "CH.yaml": ch})

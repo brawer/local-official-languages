@@ -117,6 +117,13 @@ def lookup():
         (["Q1", "DE-SH", "DE"], ["de-DE", "nds-DE"]),  # elsewhere in Schleswig-Holstein
         (["Q3214", "DE-BB", "DE"], ["de-DE", "dsb-DE"]),  # Cottbus
         (["Q1", "DE-SN", "DE"], ["de-DE"]),  # elsewhere in Saxony
+        # Disputed areas: the areas passed around a place decide whose law applies.
+        (["Q7525", "Q756294", "UA"], ["uk-UA"]),  # Sevastopol, Ukrainian law
+        (["Q7525", "Q15966495", "RU"], ["ru-RU"]),  # Sevastopol, Russian admin.
+        (["UA-43", "UA"], ["ru-UA", "uk-UA"]),
+        (["Q1", "Q15966495", "RU"], ["ru-RU", "uk-RU", "crh-RU"]),
+        (["Q23681"], ["tr"]),  # Northern Cyprus
+        (["CY"], ["el-CY", "tr-CY"]),
         (["Q1", "XX"], []),
     ],
 )
