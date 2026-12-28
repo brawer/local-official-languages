@@ -280,6 +280,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "languages",
                 "child_default",
                 "cldr_disagreements",
+                "aliases",
                 "disputed",
                 "note",
             },
@@ -339,6 +340,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "child_default",
                 "cldr_disagreements",
                 "parent",
+                "aliases",
                 "disputed",
                 "note",
             },
@@ -410,6 +412,40 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
         for key in ("languages", "child_default"):
             if entry.get(key) != parent.get(key):
                 errors.append(f"{path}: {key} must be the same as in {entry['parent']}")
+
+    # An alias is another ISO code for the same area, or for a part of it
+    # where the same languages apply, such as FI-01 for Åland (AX).
+    alias_owner: dict[str, str] = {}
+    for kind, entries in (("countries", countries), ("subdivisions", subdivisions)):
+        for idx, entry in enumerate(entries):
+            if not isinstance(entry, dict) or "aliases" not in entry:
+                continue
+            path = f"{kind}[{idx}].aliases"
+            aliases = entry["aliases"]
+            if not isinstance(aliases, list) or not aliases:
+                errors.append(f"{path}: must be a non-empty list")
+                continue
+            for alias in aliases:
+                if not isinstance(alias, str) or not (
+                    COUNTRY_RE.match(alias) or SUBDIVISION_RE.match(alias)
+                ):
+                    errors.append(f"{path}: invalid code {alias!r}")
+                    continue
+                prefix = alias.split("-")[0]
+                known = (
+                    alias in cldr_subdivisions
+                    if "-" not in alias
+                    else alias in cldr_subdivisions.get(prefix, [])
+                )
+                if not known:
+                    errors.append(f"{path}: {alias!r} not in CLDR reference")
+                if alias in defined_countries or alias in defined_subdivisions:
+                    errors.append(f"{path}: {alias!r} has an entry of its own")
+                if alias in alias_owner:
+                    errors.append(
+                        f"{path}: {alias!r} is already an alias of {alias_owner[alias]}"
+                    )
+                alias_owner[alias] = str(entry.get("code"))
 
     # 3. Municipalities
     municipalities = data.get("municipalities", [])

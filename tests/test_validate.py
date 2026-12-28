@@ -221,3 +221,56 @@ def test_accepts_province_with_languages_of_its_parent(data, cldr_ref):
 def test_rejects_province_that_differs_from_its_parent(extra, error, data, cldr_ref):
     data["subdivisions"].append(province(**extra))
     assert validate_dataset(data, cldr_ref) == [error]
+
+
+def aland(aliases, **more):
+    return {
+        "countries": [
+            {
+                "code": "AX",
+                "wikidata_id": "Q5689",
+                "name": "Åland",
+                "languages": ["sv"],
+                "aliases": aliases,
+            },
+            {
+                "code": "FI",
+                "wikidata_id": "Q33",
+                "name": "Finland",
+                "languages": ["fi", "sv"],
+            },
+        ],
+        **more,
+    }
+
+
+def test_accepts_alias(cldr_ref):
+    assert validate_dataset(aland(["FI-01"]), cldr_ref) == []
+
+
+@pytest.mark.parametrize(
+    ("aliases", "more", "error"),
+    [
+        ([], {}, "countries[0].aliases: must be a non-empty list"),
+        (["FI-99"], {}, "countries[0].aliases: 'FI-99' not in CLDR reference"),
+        (["fi-01"], {}, "countries[0].aliases: invalid code 'fi-01'"),
+        (["FI"], {}, "countries[0].aliases: 'FI' has an entry of its own"),
+        (
+            ["FI-01"],
+            {
+                "subdivisions": [
+                    {
+                        "code": "FI-01",
+                        "country": "FI",
+                        "wikidata_id": "Q1",
+                        "name": "Åland",
+                        "languages": ["sv"],
+                    }
+                ]
+            },
+            "countries[0].aliases: 'FI-01' has an entry of its own",
+        ),
+    ],
+)
+def test_rejects_bad_alias(aliases, more, error, cldr_ref):
+    assert error in validate_dataset(aland(aliases, **more), cldr_ref)

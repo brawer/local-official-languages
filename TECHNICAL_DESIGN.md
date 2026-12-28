@@ -145,6 +145,15 @@ In the output, countries and subdivisions are keyed by ISO code, and municipalit
 by Wikidata ID, so consumers can look up entries directly. `lol-compile` sorts all
 entries by key, so the same input always produces the same JSON file.
 
+Some places have more than one ISO code. Åland is a country, AX, and also a
+region of Finland, FI-01; Puerto Rico is PR and US-PR; Guadeloupe is GP, FR-971 and
+FR-GUA. The entry that holds the data lists the other codes in `aliases`, such as
+`aliases: [FI-01]` on AX, so clients can pass either code. An alias names the
+same area, or a part of it where the same languages apply, as NO-21 (Svalbard) is
+part of SJ. It is not for disputed areas, where different laws apply: those get
+separate entries, marked `disputed`, under the Wikidata item for each claimant's
+entity.
+
 `lol-compile` also writes a compact lookup file, `local-official-languages.lookup.json`,
 for clients that only need the answer, such as a web page. It lists each distinct
 list of languages once, most used first. A map from keys to indexes then gives each
