@@ -812,7 +812,7 @@ municipalities:
       language administrative area, as a language stimulation municipality under the
       regulation on the area, so Lule Sámi is official alongside Norwegian. The
       regulation does not name the Sámi language; we assume Lule Sámi, the Sámi language
-      of the area.
+      of the area. See https://github.com/brawer/local-official-languages/issues/54.
 
   - wikidata_id: Q48696
     name: Fauske
