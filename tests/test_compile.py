@@ -101,6 +101,13 @@ def lookup():
         (["Q6459", "NO"], ["nb-NO", "se-NO"]),  # Kautokeino
         (["Q108999", "NO-50", "NO"], ["nb-NO", "nn-NO", "sma-NO"]),  # Røros
         (["Q1", "NO-50", "NO"], ["nb-NO", "nn-NO"]),  # elsewhere in Trøndelag
+        (
+            ["Q493815", "SE-BD", "SE"],
+            ["sv-SE", "fi-SE", "fit-SE", "se-SE", "smj-SE"],
+        ),  # Gällivare
+        (["Q186230", "SE-BD", "SE"], ["sv-SE", "fi-SE", "fit-SE"]),  # Pajala
+        (["Q493855", "SE-BD", "SE"], ["sv-SE", "sje-SE"]),  # Arjeplog
+        (["Q1", "SE-BD", "SE"], ["sv-SE"]),  # elsewhere in Sweden
         (["Q1", "XX"], []),
     ],
 )
