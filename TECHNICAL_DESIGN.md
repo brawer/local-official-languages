@@ -248,13 +248,13 @@ pins and the Python dependencies up to date.
 ### Rust crate
 
 The crate in `rust/` compiles the lookup into the binary. `lol-compile` writes
-`rust/src/data.rs` from the same data as the lookup JSON: Wikidata IDs as
-integers and ISO codes as eight padded bytes, each in a sorted static table
-searched by binary search, and language lists as static slices. A lookup thus
-needs no parsing at startup, allocates nothing and works without the standard
-library; it takes about ten nanoseconds (see `rust/README.md`). A large `match` on strings would have been
-the other obvious choice, but rustc compiles it into comparisons one after
-another, and it slows down compiling.
+`rust/src/data.rs` from the same data as the lookup JSON: Wikidata IDs as integers
+and ISO codes as eight padded bytes, each in a sorted static table searched by
+binary search, and language lists as static slices. A lookup thus needs no parsing
+at startup, allocates nothing and works without the standard library; it takes about
+ten nanoseconds (see `rust/README.md`). A large `match` on strings would have been
+the other obvious choice, but rustc compiles it into comparisons one after another,
+and it slows down compiling.
 
 The generated file is not checked in, so data PRs don't have to regenerate it.
 The lookups in `tests/lookup-cases.txt` run in both the Python and the Rust
