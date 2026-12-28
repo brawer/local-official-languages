@@ -154,6 +154,33 @@ part of SJ. It is not for disputed areas, where different laws apply: those get
 separate entries, marked `disputed`, under the Wikidata item for each claimant's
 entity.
 
+A disputed area is claimed by more than one country, and each may apply its own
+law. This project wants to stay out of geopolitics as much as it can. It records
+what each side's law says, and intentionally leaves the choice of side to the
+clients of the dataset, such as mapping services, which usually have to decide on
+a viewpoint for their maps anyway. Entries for disputed areas are marked
+`disputed`, and the areas that the client passes around a place decide whose law
+applies. There are two cases.
+
+- **Separate Wikidata items.** Wikidata often has one item per regime: Ukraine's
+  Autonomous Republic of Crimea (Q756294) and the Republic of Crimea that Russia
+  set up (Q15966495). Each gets its own entry. The ISO code goes with the entity
+  ISO assigns it to, here UA-43. An entry for an entity without an ISO code has no
+  `code` and no `country`, is keyed by its Wikidata ID, and names the country
+  that runs it in `administered_by`, such as `administered_by: RU`.
+- **One Wikidata item.** Sevastopol is one city, whoever runs it, so Wikidata has
+  one item, Q7525. Its entry gives the languages under the country ISO assigns it
+  to, and `alternatives` the languages under another administration, such as
+  `{administered_by: RU, languages: [ru]}`. In the lookup file, such a place maps
+  to an object, `{"*": …, "RU": …}`, and the lookup uses an administration whose
+  country code appears later in the client's list: `[Q7525, Q15966495, RU]` gives
+  Russian, `[Q7525, Q756294, UA]` Ukrainian.
+
+`administered_by` describes who runs the authorities in fact, not who is entitled
+to the area. The data says nothing about which country a place is in, which also
+keeps the lookup file small: it holds only places whose languages differ from
+their surroundings. Both fields are only allowed on entries marked `disputed`.
+
 `lol-compile` also writes a compact lookup file, `local-official-languages.lookup.json`,
 for clients that only need the answer, such as a web page. It lists each distinct
 list of languages once, most used first. A map from keys to indexes then gives each

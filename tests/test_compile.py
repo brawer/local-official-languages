@@ -117,6 +117,13 @@ def lookup():
         (["Q1", "DE-SH", "DE"], ["de-DE", "nds-DE"]),  # elsewhere in Schleswig-Holstein
         (["Q3214", "DE-BB", "DE"], ["de-DE", "dsb-DE"]),  # Cottbus
         (["Q1", "DE-SN", "DE"], ["de-DE"]),  # elsewhere in Saxony
+        # Disputed areas: the areas passed around a place decide whose law applies.
+        (["Q7525", "Q756294", "UA"], ["uk-UA"]),  # Sevastopol, Ukrainian law
+        (["Q7525", "Q15966495", "RU"], ["ru-RU"]),  # Sevastopol, Russian admin.
+        (["UA-43", "UA"], ["ru-UA", "uk-UA"]),
+        (["Q1", "Q15966495", "RU"], ["ru-RU", "uk-RU", "crh-RU"]),
+        (["Q23681"], ["tr"]),  # Northern Cyprus
+        (["CY"], ["el-CY", "tr-CY"]),
         (["Q1", "XX"], []),
     ],
 )
@@ -156,3 +163,68 @@ def test_lookup_leaves_out_municipalities_with_the_default(data, cldr_ref):
     own, default = out["places"]["CH-GR"]
     assert out["languages"][own] == ["de-CH", "it-CH", "rm-CH"]
     assert out["languages"][default] == ["de-CH"]
+
+
+def sevastopol(**alt):
+    """A disputed city with one Wikidata item and an alternative regime."""
+    return {
+        "countries": [
+            {
+                "code": "RU",
+                "wikidata_id": "Q159",
+                "name": "Russia",
+                "languages": ["ru"],
+            },
+            {
+                "code": "UA",
+                "wikidata_id": "Q212",
+                "name": "Ukraine",
+                "languages": ["uk"],
+            },
+        ],
+        "subdivisions": [
+            {
+                "code": "UA-40",
+                "country": "UA",
+                "wikidata_id": "Q7525",
+                "name": "Sevastopol",
+                "languages": ["uk"],
+                "disputed": True,
+                "alternatives": [{"administered_by": "RU", "languages": ["ru"], **alt}],
+            },
+            {
+                "wikidata_id": "Q15966495",
+                "name": "Republic of Crimea",
+                "languages": ["ru", "uk", "crh"],
+                "disputed": True,
+                "administered_by": "RU",
+            },
+        ],
+    }
+
+
+def test_disputed_area_without_code(cldr_ref):
+    out = compile_runtime_dataset(sevastopol(), cldr_ref, "0.0.0")
+    crimea = out["subdivisions"]["Q15966495"]
+    assert crimea["languages"] == ["ru-RU", "uk-RU", "crh-RU"]
+    assert crimea["administered_by"] == "RU"
+    assert out["subdivisions"]["UA-40"]["alternatives"] == [
+        {"administered_by": "RU", "languages": ["ru-RU"], "child_default": []}
+    ]
+
+
+@pytest.mark.parametrize(
+    ("place", "expected"),
+    [
+        (["Q7525", "Q756294", "UA"], ["uk-UA"]),
+        (["Q7525", "Q15966495", "RU"], ["ru-RU"]),
+        (["Q7525"], ["uk-UA"]),
+        (["UA-40", "UA"], ["uk-UA"]),
+        # A neighbourhood of Sevastopol that the dataset doesn't know.
+        (["Q1", "Q7525", "RU"], ["ru-RU"]),
+        (["Q1", "Q15966495", "RU"], ["ru-RU", "uk-RU", "crh-RU"]),
+    ],
+)
+def test_lookup_of_disputed_place(cldr_ref, place, expected):
+    lookup = compile_lookup(compile_runtime_dataset(sevastopol(), cldr_ref, "0.0.0"))
+    assert _load_example().official_languages(lookup, place) == expected

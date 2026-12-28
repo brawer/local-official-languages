@@ -274,3 +274,72 @@ def test_accepts_alias(cldr_ref):
 )
 def test_rejects_bad_alias(aliases, more, error, cldr_ref):
     assert error in validate_dataset(aland(aliases, **more), cldr_ref)
+
+
+def disputed_city(**extra):
+    return {
+        "countries": [
+            {
+                "code": "RU",
+                "wikidata_id": "Q159",
+                "name": "Russia",
+                "languages": ["ru"],
+            },
+            {
+                "code": "UA",
+                "wikidata_id": "Q212",
+                "name": "Ukraine",
+                "languages": ["uk"],
+            },
+        ],
+        "subdivisions": [
+            {
+                "code": "UA-40",
+                "country": "UA",
+                "wikidata_id": "Q7525",
+                "name": "Sevastopol",
+                "languages": ["uk"],
+                **extra,
+            }
+        ],
+    }
+
+
+def test_accepts_alternatives(cldr_ref):
+    data = disputed_city(
+        disputed=True, alternatives=[{"administered_by": "RU", "languages": ["ru"]}]
+    )
+    assert validate_dataset(data, cldr_ref) == []
+
+
+@pytest.mark.parametrize(
+    ("extra", "error"),
+    [
+        (
+            {"alternatives": [{"administered_by": "RU", "languages": ["ru"]}]},
+            "subdivisions[0].alternatives: only for entries marked disputed",
+        ),
+        (
+            {
+                "disputed": True,
+                "alternatives": [{"administered_by": "UA", "languages": ["uk"]}],
+            },
+            "subdivisions[0].alternatives[0].administered_by: 'UA' is already the "
+            "entry's country",
+        ),
+        (
+            {
+                "disputed": True,
+                "alternatives": [{"administered_by": "XX", "languages": ["ru"]}],
+            },
+            "subdivisions[0].alternatives[0].administered_by: 'XX' must be a "
+            "country code",
+        ),
+        (
+            {"administered_by": "RU"},
+            "subdivisions[0].administered_by: only for entries marked disputed",
+        ),
+    ],
+)
+def test_rejects_bad_alternatives(extra, error, cldr_ref):
+    assert error in validate_dataset(disputed_city(**extra), cldr_ref)

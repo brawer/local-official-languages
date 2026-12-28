@@ -1,0 +1,59 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Crimea and Sevastopol are disputed. They are in this file because ISO 3166
+# lists them under UA; this implies no position on the dispute. See "disputed
+# areas" in TECHNICAL_DESIGN.md.
+---
+
+subdivisions:
+  - code: UA-43
+    country: UA
+    wikidata_id: Q756294
+    name: Autonomous Republic of Crimea
+    languages: [ru, uk]
+    disputed: true
+    note: >-
+      Russia annexed Crimea in 2014; UN General Assembly Resolution 68/262 affirms the
+      territorial integrity of Ukraine. This entry gives Ukrainian law, under the
+      Constitution of the Autonomous Republic of Crimea (1998). Ukrainian is the state
+      language. Under Article 10, Russian, as the language of the majority, is used in
+      all spheres of public life, and under Article 11 official documents are issued in
+      Ukrainian and Russian, and in Crimean Tatar on request. Russian comes first
+      because it is the most widely spoken. For the law of the Republic of Crimea set up
+      by Russia, see Q15966495.
+
+  - code: UA-40
+    country: UA
+    wikidata_id: Q7525
+    name: Sevastopol
+    languages: [uk]
+    disputed: true
+    alternatives:
+      - administered_by: RU
+        languages: [ru]
+        note: >-
+          Under Russian administration, Sevastopol is a federal city. Its charter of
+          2014
+          (https://sevzakon.ru/view/laws/bank/aprel_2014/ustav_goroda_sevastopolya/tekst_zakona/)
+          names no language, so Russian, the state language of the Russian Federation
+          under Article 68 of its constitution, applies.
+    note: >-
+      Russia annexed Sevastopol in 2014; UN General Assembly Resolution 68/262 affirms
+      the territorial integrity of Ukraine. Sevastopol is one city with one Wikidata
+      item, so this entry gives the languages under Ukrainian law, where Ukrainian is
+      the state language, and under Russian administration in alternatives. Clients
+      choose by the areas they pass around the place.
+
+  - wikidata_id: Q15966495
+    name: Republic of Crimea
+    languages: [ru, uk, crh]
+    cldr_disagreements: [crh]
+    disputed: true
+    administered_by: RU
+    note: >-
+      The Republic of Crimea was set up by Russia after it annexed Crimea in 2014; UN
+      General Assembly Resolution 68/262 affirms the territorial integrity of Ukraine.
+      Under Article 10 of its constitution of 2014
+      (https://rk.gov.ru/structure/acf7b684-df3d-4dbb-9662-454a9868eb72), Russian,
+      Ukrainian and Crimean Tatar are its state languages. For Ukrainian law, see UA-43.

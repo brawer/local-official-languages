@@ -1081,6 +1081,16 @@ countries:
     name: Paraguay
     languages: [es, gn]
 
+  - wikidata_id: Q23681
+    name: Northern Cyprus
+    languages: [tr]
+    disputed: true
+    note: >-
+      Northern Cyprus declared independence in 1983 and is recognised only by Turkey;
+      the Republic of Cyprus claims the whole island, see CY. Under Article 2 of its
+      constitution, Turkish is the official language. Northern Cyprus has no ISO code,
+      so the entry is keyed by its Wikidata ID.
+
   - code: QA
     wikidata_id: Q846
     name: Qatar

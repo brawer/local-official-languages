@@ -59,6 +59,32 @@ def _localize(tags: list[str], country: str | None) -> list[str]:
     return [localize_tag(tag, country) for tag in tags]
 
 
+def _key(entry: dict[str, Any]) -> str:
+    """Key an area by its ISO code, or by its Wikidata ID if it has none."""
+    return str(entry.get("code") or entry["wikidata_id"])
+
+
+def _disputed(entry: dict[str, Any]) -> dict[str, Any]:
+    if not entry.get("disputed"):
+        return {}
+    admin = entry.get("administered_by")
+    alternatives = [
+        {
+            "administered_by": alt["administered_by"],
+            "languages": _localize(alt["languages"], alt["administered_by"]),
+            "child_default": _localize(
+                alt.get("child_default", []), alt["administered_by"]
+            ),
+        }
+        for alt in entry.get("alternatives", [])
+    ]
+    return {
+        "disputed": True,
+        **({"administered_by": admin} if admin else {}),
+        **({"alternatives": alternatives} if alternatives else {}),
+    }
+
+
 def compile_runtime_dataset(
     data: dict[str, Any],
     cldr_ref: dict[str, Any],
@@ -69,31 +95,29 @@ def compile_runtime_dataset(
     municipalities_list = data.get("municipalities", [])
 
     countries_by_code: dict[str, dict[str, Any]] = {}
-    for entry in sorted(countries_list, key=lambda e: str(e.get("code", ""))):
-        code = entry["code"]
-        countries_by_code[code] = {
+    for entry in sorted(countries_list, key=_key):
+        region = entry.get("code") or entry.get("administered_by")
+        countries_by_code[_key(entry)] = {
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": _localize(entry["languages"], code),
-            "child_default": _localize(entry.get("child_default", []), code),
+            "languages": _localize(entry["languages"], region),
+            "child_default": _localize(entry.get("child_default", []), region),
             **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
-            **({"disputed": True} if entry.get("disputed") else {}),
+            **_disputed(entry),
         }
 
     subdivisions_by_code: dict[str, dict[str, Any]] = {}
-    for entry in sorted(subdivisions_list, key=lambda e: str(e.get("code", ""))):
-        code = entry["code"]
-        subdivisions_by_code[code] = {
-            "country": entry["country"],
+    for entry in sorted(subdivisions_list, key=_key):
+        region = entry.get("country") or entry.get("administered_by")
+        subdivisions_by_code[_key(entry)] = {
+            "country": entry.get("country"),
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": _localize(entry["languages"], entry["country"]),
-            "child_default": _localize(
-                entry.get("child_default", []), entry["country"]
-            ),
+            "languages": _localize(entry["languages"], region),
+            "child_default": _localize(entry.get("child_default", []), region),
             **({"parent": entry["parent"]} if entry.get("parent") else {}),
             **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
-            **({"disputed": True} if entry.get("disputed") else {}),
+            **_disputed(entry),
         }
 
     municipalities_by_qid: dict[str, dict[str, Any]] = {}
@@ -106,7 +130,7 @@ def compile_runtime_dataset(
             "country": entry.get("country"),
             "subdivision": entry.get("subdivision"),
             "languages": _localize(entry["languages"], entry.get("country")),
-            **({"disputed": True} if entry.get("disputed") else {}),
+            **_disputed(entry),
         }
 
     return {
@@ -134,27 +158,58 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
     [languages, default]. A municipality whose languages are the default of
     its subdivision (or country) is left out, since the lookup finds that
     default anyway.
+
+    A disputed place with alternatives, such as Sevastopol, has an object
+    instead: "*" for the languages under the country ISO assigns it to, and
+    one key per administering country, such as "RU". The lookup uses that key
+    if the country code appears later in the client's list of containing areas.
     """
     countries = runtime["countries"]
     subdivisions = runtime["subdivisions"]
-    places: dict[str, tuple[list[str], list[str]]] = {}
+    Pair = tuple[list[str], list[str]]
+    places: dict[str, tuple[Pair, dict[str, Pair]]] = {}
+
+    def alternatives(place: dict[str, Any], own_is_default: bool) -> dict[str, Pair]:
+        return {
+            alt["administered_by"]: (
+                alt["languages"],
+                alt["languages"] if own_is_default else _default(alt),
+            )
+            for alt in place.get("alternatives", [])
+        }
+
     for code, area in [*countries.items(), *subdivisions.items()]:
-        value = (area["languages"], _default(area))
+        value = ((area["languages"], _default(area)), alternatives(area, False))
         places[code] = places[area["wikidata_id"]] = value
         for alias in area.get("aliases", []):
             places[alias] = value
     for qid, muni in runtime["municipalities"].items():
         parent = subdivisions.get(muni["subdivision"]) or countries.get(muni["country"])
-        if parent is None or muni["languages"] != _default(parent):
-            places[qid] = (muni["languages"], muni["languages"])
+        alts = alternatives(muni, True)
+        if parent is None or alts or muni["languages"] != _default(parent):
+            places[qid] = ((muni["languages"], muni["languages"]), alts)
 
-    usage = Counter(tuple(lang) for value in places.values() for lang in value)
+    usage = Counter(
+        tuple(lang)
+        for base, alts in places.values()
+        for pair in (base, *alts.values())
+        for lang in pair
+    )
     table = sorted(usage, key=lambda lang: (-usage[lang], lang))
     index = {lang: i for i, lang in enumerate(table)}
 
-    def encode(value: tuple[list[str], list[str]]) -> int | list[int]:
-        own, default = (index[tuple(lang)] for lang in value)
+    def encode_pair(pair: Pair) -> int | list[int]:
+        own, default = (index[tuple(lang)] for lang in pair)
         return own if own == default else [own, default]
+
+    def encode(value: tuple[Pair, dict[str, Pair]]) -> Any:
+        base, alts = value
+        if not alts:
+            return encode_pair(base)
+        return {
+            "*": encode_pair(base),
+            **{admin: encode_pair(alts[admin]) for admin in sorted(alts)},
+        }
 
     return {
         "meta": runtime["meta"],
