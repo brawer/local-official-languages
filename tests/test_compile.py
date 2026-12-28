@@ -112,6 +112,11 @@ def lookup():
         (["Q663379", "AT-1", "AT"], ["de-AT", "hr-AT", "hu-AT"]),  # Rotenturm
         (["Q702095", "AT-2", "AT"], ["de-AT", "sl-AT"]),  # Eisenkappel-Vellach
         (["Q1", "AT-2", "AT"], ["de-AT"]),  # elsewhere in Carinthia
+        # A place in Nordfriesland, such as Husum
+        (["Q1", "Q2937", "DE-SH", "DE"], ["de-DE", "nds-DE", "da-DE", "frr-DE"]),
+        (["Q1", "DE-SH", "DE"], ["de-DE", "nds-DE"]),  # elsewhere in Schleswig-Holstein
+        (["Q3214", "DE-BB", "DE"], ["de-DE", "dsb-DE"]),  # Cottbus
+        (["Q1", "DE-SN", "DE"], ["de-DE"]),  # elsewhere in Saxony
         (["Q1", "XX"], []),
     ],
 )

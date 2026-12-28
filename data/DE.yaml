@@ -1,0 +1,727 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: DE-SH
+    country: DE
+    wikidata_id: Q1194
+    name: Schleswig-Holstein
+    languages: [de, nds]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. This applies
+      throughout the state. Danish and North Frisian have the same status in some
+      districts, which we list.
+
+municipalities:
+  - wikidata_id: Q165131
+    name: Bad Muskau
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q14835
+    name: Bautzen
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q544833
+    name: Boxberg/O.L.
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q506926
+    name: Briesen
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q638537
+    name: Burg (Spreewald)
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q574806
+    name: Byhleguhre-Byhlen
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q532803
+    name: Calau
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q3214
+    name: Cottbus
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      city is in the Sorbian/Wendish settlement area, where anyone may use Lower Sorbian
+      before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93223
+    name: Crostwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q574757
+    name: Dissen-Striesow
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q574799
+    name: Drachhausen
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q572518
+    name: Drebkau
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q623925
+    name: Drehnow
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93229
+    name: Elsterheide
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q3798
+    name: Flensburg
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, da]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      Danish in the city of Flensburg. We order the languages by speaker numbers in the
+      state.
+
+  - wikidata_id: Q572545
+    name: Forst (Lausitz)
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q506150
+    name: Gablenz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q502548
+    name: Groß Düben
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93233
+    name: Großdubrau
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q640819
+    name: Guhrow
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93243
+    name: Guttau
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93232
+    name: Göda
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q574750
+    name: Heinersbrück
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q3038
+    name: Helgoland
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, frr]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      North Frisian in Heligoland, and for Frisian also under section 1 of the Frisian
+      Act (Friesisch-Gesetz). We order the languages by speaker numbers in the state.
+
+  - wikidata_id: Q14904
+    name: Hoyerswerda
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q572540
+    name: Jänschwalde
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q1707
+    name: Kiel
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, da]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      Danish in the city of Kiel. We order the languages by speaker numbers in the
+      state.
+
+  - wikidata_id: Q474475
+    name: Kolkwitz
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q502675
+    name: Krauschwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q502498
+    name: Kreba-Neudorf
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q2937
+    name: Kreis Nordfriesland
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, da, frr]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      Danish and North Frisian in the district of Nordfriesland, and for Frisian also
+      under section 1 of the Frisian Act (Friesisch-Gesetz). We order the languages by
+      speaker numbers in the state.
+
+  - wikidata_id: Q2967
+    name: Kreis Rendsburg-Eckernförde
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, da]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      Danish in the district of Rendsburg-Eckernförde. We order the languages by speaker
+      numbers in the state.
+
+  - wikidata_id: Q2941
+    name: Kreis Schleswig-Flensburg
+    country: DE
+    subdivision: DE-SH
+    languages: [de, nds, da]
+    note: >-
+      Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
+      anyone may submit applications and documents to authorities in Low German, and the
+      authority may answer in Low German, but it does not have to. The same applies to
+      Danish in the district of Schleswig-Flensburg. We order the languages by speaker
+      numbers in the state.
+
+  - wikidata_id: Q93253
+    name: Kubschütz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93250
+    name: Königswartha
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93258
+    name: Lohsa
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q584815
+    name: Lübben
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q147895
+    name: Lübbenau/Spreewald
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93260
+    name: Malschwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q703119
+    name: Mücka
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93264
+    name: Nebelschütz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93265
+    name: Neschwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q574761
+    name: Neu Zauche
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q589559
+    name: Neu-Seeland
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q588897
+    name: Neupetershain
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93271
+    name: Obergurig
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93279
+    name: Panschwitz-Kuckau
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q574791
+    name: Peitz
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93283
+    name: Puschwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93286
+    name: Radibor
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93287
+    name: Ralbitz-Rosenthal
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q502512
+    name: Rietschen
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q93285
+    name: Räckelwitz
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q572576
+    name: Schleife
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q584477
+    name: Schlepzig
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q623913
+    name: Schmogrow-Fehrow
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q491754
+    name: Senftenberg
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q93300
+    name: Spreetal
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q581489
+    name: Spreewaldheide
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q572559
+    name: Spremberg
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q572581
+    name: Straupitz (Spreewald)
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q574808
+    name: Tauer
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q637894
+    name: Teichland
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q544870
+    name: Trebendorf
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q636105
+    name: Turnow-Preilack
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q147633
+    name: Vetschau/Spreewald
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q81753
+    name: Weißenberg
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q506128
+    name: Weißkeißel
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q44498
+    name: Weißwasser/O.L.
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
+
+  - wikidata_id: Q572607
+    name: Welzow
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q574768
+    name: Werben
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q638613
+    name: Wiesengrund
+    country: DE
+    languages: [de, dsb]
+    note: >-
+      Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
+      municipality is in the Sorbian/Wendish settlement area, where anyone may use Lower
+      Sorbian before state and municipal authorities with the same effect as German.
+
+  - wikidata_id: Q81760
+    name: Wittichenau
+    country: DE
+    languages: [de, hsb]
+    note: >-
+      Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
+      municipality is in the Sorbian settlement area, where anyone may use Sorbian
+      before state and municipal authorities with the same effect as German. The law
+      names Upper Sorbian in particular.
