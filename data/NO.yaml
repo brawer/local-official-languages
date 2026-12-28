@@ -1,0 +1,3385 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: NO-03
+    country: 'NO'
+    wikidata_id: Q585
+    name: Oslo
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), Oslo is neutral
+      between Bokmål and Nynorsk: it has not chosen a written standard. Neutral
+      municipalities mostly write Bokmål in practice.
+
+  - code: NO-11
+    country: 'NO'
+    wikidata_id: Q50624
+    name: Rogaland
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council is neutral between Bokmål and Nynorsk: it has not chosen a written
+      standard. Neutral municipalities mostly write Bokmål in practice.
+
+  - code: NO-15
+    country: 'NO'
+    wikidata_id: Q50627
+    name: Møre og Romsdal
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council has chosen Nynorsk as its written standard.
+
+  - code: NO-18
+    country: 'NO'
+    wikidata_id: Q50630
+    name: Nordland
+    languages: [nb, nn, se, smj, sma]
+    child_default: [nb, nn]
+    cldr_disagreements: [smj, sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council is neutral between Bokmål and Nynorsk: it has not chosen a written
+      standard. Neutral municipalities mostly write Bokmål in practice. The county
+      belongs to the Sámi language administrative area under the Sámi Act, which covers
+      North Sámi and Lule Sámi and South Sámi here. Municipalities are listed with their
+      own decisions.
+
+  - code: NO-34
+    country: 'NO'
+    wikidata_id: Q56404886
+    name: Innlandet
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council is neutral between Bokmål and Nynorsk: it has not chosen a written
+      standard. Neutral municipalities mostly write Bokmål in practice.
+
+  - code: NO-42
+    country: 'NO'
+    wikidata_id: Q2729021
+    name: Agder
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council is neutral between Bokmål and Nynorsk: it has not chosen a written
+      standard. Neutral municipalities mostly write Bokmål in practice.
+
+  - code: NO-46
+    country: 'NO'
+    wikidata_id: Q56407177
+    name: Vestland
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council has chosen Nynorsk as its written standard.
+
+  - code: NO-50
+    country: 'NO'
+    wikidata_id: Q127676
+    name: Trøndelag
+    languages: [nb, nn, sma]
+    child_default: [nb, nn]
+    cldr_disagreements: [sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the county
+      council is neutral between Bokmål and Nynorsk: it has not chosen a written
+      standard. Neutral municipalities mostly write Bokmål in practice. The county
+      belongs to the Sámi language administrative area under the Sámi Act, which covers
+      South Sámi here. Municipalities are listed with their own decisions.
+
+municipalities:
+  - wikidata_id: Q5245991
+    name: Oslo
+    country: 'NO'
+    subdivision: NO-03
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q483877
+    name: Eigersund
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q25416
+    name: Stavanger
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q109036
+    name: Haugesund
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q27587
+    name: Sandnes
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48858
+    name: Sokndal
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q515536
+    name: Lund
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493308
+    name: Bjerkreim
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q485608
+    name: Hå
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q500223
+    name: Klepp
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q493981
+    name: Time
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q255148
+    name: Gjesdal
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488948
+    name: Sola
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q492115
+    name: Randaberg
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48591
+    name: Strand
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q250055
+    name: Hjelmeland
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48577
+    name: Suldal
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q485297
+    name: Sauda
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q494024
+    name: Kvitsøy
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q489351
+    name: Bokn
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q493977
+    name: Tysvær
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q483902
+    name: Karmøy
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q499485
+    name: Utsira
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q502197
+    name: Vindafjord
+    country: 'NO'
+    subdivision: NO-11
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q109483
+    name: Kristiansund
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q104095
+    name: Molde
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q62266
+    name: Ålesund
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493992
+    name: Vanylven
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q501510
+    name: Sande
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q493762
+    name: Herøy
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q493961
+    name: Ulstein
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q494029
+    name: Hareid
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q156453
+    name: Ørsta
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48501
+    name: Stranda
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48508
+    name: Sykkylven
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q507524
+    name: Sula
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q494670
+    name: Giske
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488060
+    name: Vestnes
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q500205
+    name: Rauma
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q489342
+    name: Aukra
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484111
+    name: Averøy
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493283
+    name: Gjemnes
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488252
+    name: Tingvoll
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48521
+    name: Sunndal
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48545
+    name: Surnadal
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q483899
+    name: Smøla
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q499429
+    name: Aure
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488445
+    name: Volda
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q65230514
+    name: Fjord
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q60777023
+    name: Hustadvika
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q499575
+    name: Haram
+    country: 'NO'
+    subdivision: NO-15
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q221119
+    name: Bodø
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q1215658
+    name: Narvik
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q489362
+    name: Bindal
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48610
+    name: Sømna
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q112855
+    name: Brønnøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488375
+    name: Vega
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q494068
+    name: Vevelstad
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q493932
+    name: Herøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q217808
+    name: Alstahaug
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48870
+    name: Leirfjord
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q503654
+    name: Vefsn
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493758
+    name: Grane
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488384
+    name: Hattfjelldal
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn, sma]
+    cldr_disagreements: [sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so South Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q489347
+    name: Dønna
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q494062
+    name: Nesna
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488776
+    name: Hemnes
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484322
+    name: Rana
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48341
+    name: Lurøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48620
+    name: Træna
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488046
+    name: Rødøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48323
+    name: Meløy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484208
+    name: Gildeskål
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q487524
+    name: Beiarn
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48880
+    name: Saltdal
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, smj]
+    cldr_disagreements: [smj]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language stimulation municipality under the
+      regulation on the area, so Lule Sámi is official alongside Norwegian. The
+      regulation does not name the Sámi language; we assume Lule Sámi, the Sámi language
+      of the area.
+
+  - wikidata_id: Q48696
+    name: Fauske
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484097
+    name: Sørfold
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q494005
+    name: Steigen
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484252
+    name: Lødingen
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48897
+    name: Evenes
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q130048
+    name: Røst
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48629
+    name: Værøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q494680
+    name: Flakstad
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q507201
+    name: Vestvågøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q490246
+    name: Vågan
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484043
+    name: Hadsel
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484012
+    name: Bø
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q308134
+    name: Øksnes
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48844
+    name: Sortland
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q113710
+    name: Andøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q487636
+    name: Moskenes
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q487538
+    name: Hamarøy
+    country: 'NO'
+    subdivision: NO-18
+    languages: [nb, nn, smj]
+    cldr_disagreements: [smj]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so Lule Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q109042
+    name: Halden
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q109021
+    name: Moss
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q108025
+    name: Sarpsborg
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q107135
+    name: Fredrikstad
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488435
+    name: Hvaler
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q483906
+    name: Råde
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q499446
+    name: Våler
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q156420
+    name: Skiptvet
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q42293305
+    name: Indre Østfold
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q483969
+    name: Rakkestad
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q486736
+    name: Marker
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48393
+    name: Aremark
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57076
+    name: Bærum
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q80593157
+    name: Asker
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q60806432
+    name: Lillestrøm
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q45303406
+    name: Nordre Follo
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q57917
+    name: Ullensaker
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57864
+    name: Nesodden
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57083
+    name: Frogn
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57918
+    name: Vestby
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q54062
+    name: Ås
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q57081
+    name: Enebakk
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57860
+    name: Lørenskog
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q57870
+    name: Rælingen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q56915
+    name: Aurskog-Høland
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488026
+    name: Nes
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57084
+    name: Gjerdrum
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57865
+    name: Nittedal
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488398
+    name: Lunner
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q486704
+    name: Jevnaker
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57862
+    name: Nannestad
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57080
+    name: Eidsvoll
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57858
+    name: Hurdal
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q26525
+    name: Drammen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q108988
+    name: Kongsberg
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q110848
+    name: Ringerike
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488622
+    name: Hole
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488607
+    name: Lier
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q110311
+    name: Øvre Eiker
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484001
+    name: Modum
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48886
+    name: Krødsherad
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q93703
+    name: Flå
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q483986
+    name: Nesbyen
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q493301
+    name: Gol
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q497248
+    name: Hemsedal
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q113538
+    name: Ål
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484057
+    name: Hol
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q486726
+    name: Sigdal
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q93633
+    name: Flesberg
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q483911
+    name: Rollag
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48924
+    name: Nore og Uvdal
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q109499
+    name: Kongsvinger
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q104400
+    name: Hamar
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q101341
+    name: Lillehammer
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q108031
+    name: Gjøvik
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q113466
+    name: Ringsaker
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488951
+    name: Løten
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48542
+    name: Stange
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484218
+    name: Nord-Odal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48615
+    name: Sør-Odal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48913
+    name: Eidskog
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488783
+    name: Grue
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48769
+    name: Åsnes
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q501413
+    name: Våler
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q109140
+    name: Elverum
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48529
+    name: Trysil
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q271063
+    name: Åmot
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48526
+    name: Stor-Elvdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488229
+    name: Rendalen
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48909
+    name: Engerdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q507549
+    name: Tolga
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488779
+    name: Tynset
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48723
+    name: Alvdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484064
+    name: Folldal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q507562
+    name: Os
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q486677
+    name: Dovre
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488405
+    name: Lesja
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484116
+    name: Skjåk
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488395
+    name: Lom
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q113438
+    name: Vågå
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488401
+    name: Nord-Fron
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q507499
+    name: Sel
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488054
+    name: Sør-Fron
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48637
+    name: Ringebu
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q316779
+    name: Øyer
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q486713
+    name: Gausdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q308420
+    name: Østre Toten
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48717
+    name: Vestre Toten
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q501518
+    name: Gran
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484093
+    name: Søndre Land
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q486741
+    name: Nordre Land
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48414
+    name: Sør-Aurdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488049
+    name: Etnedal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484074
+    name: Nord-Aurdal
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488439
+    name: Vestre Slidre
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q329894
+    name: Øystre Slidre
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q503637
+    name: Vang
+    country: 'NO'
+    subdivision: NO-34
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q109048
+    name: Horten
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q483871
+    name: Holmestrand
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q107392
+    name: Tønsberg
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q109005
+    name: Sandefjord
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q156125
+    name: Larvik
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q42320251
+    name: Færder
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2290
+    name: Porsgrunn
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q2272
+    name: Skien
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2326
+    name: Notodden
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2308
+    name: Siljan
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484052
+    name: Bamble
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2372
+    name: Kragerø
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2367
+    name: Drangedal
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2375
+    name: Nome
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q56405258
+    name: Midt-Telemark
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2236
+    name: Seljord
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2354
+    name: Hjartdal
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2365
+    name: Tinn
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q2232
+    name: Kviteseid
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2229
+    name: Nissedal
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q1881
+    name: Fyresdal
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2241
+    name: Tokke
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q2245
+    name: Vinje
+    country: 'NO'
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q90595
+    name: Risør
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q90590
+    name: Grimstad
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q57919
+    name: Arendal
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q2415
+    name: Kristiansand
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q80571266
+    name: Lindesnes
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q490462
+    name: Farsund
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q493481
+    name: Flekkefjord
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q88813
+    name: Gjerstad
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q90600
+    name: Vegårshei
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q90597
+    name: Tvedestrand
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q88810
+    name: Froland
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q90593
+    name: Lillesand
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q88802
+    name: Birkenes
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q90601
+    name: Åmli
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q90592
+    name: Iveland
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q88808
+    name: Evje og Hornnes
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q88804
+    name: Bygland
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q90598
+    name: Valle
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q88806
+    name: Bykle
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q500227
+    name: Vennesla
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q271275
+    name: Åseral
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q505952
+    name: Lyngdal
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488962
+    name: Hægebostad
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488747
+    name: Kvinesdal
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q281835
+    name: Sirdal
+    country: 'NO'
+    subdivision: NO-42
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q10428388
+    name: Bergen
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q56405940
+    name: Kinn
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48782
+    name: Etne
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48518
+    name: Sveio
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q113552
+    name: Bømlo
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q485253
+    name: Stord
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q113491
+    name: Fitjar
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48316
+    name: Tysnes
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484070
+    name: Kvinnherad
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q80678654
+    name: Ullensvang
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q483977
+    name: Eidfjord
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q487711
+    name: Ulvik
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q109031
+    name: Voss
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q487529
+    name: Kvam
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488234
+    name: Samnanger
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q60742846
+    name: Bjørnafjorden
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484008
+    name: Austevoll
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q63644915
+    name: Øygarden
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q215374
+    name: Askøy
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48928
+    name: Vaksdal
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q202605
+    name: Modalen
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488067
+    name: Osterøy
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q56404228
+    name: Alver
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484080
+    name: Austrheim
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q484213
+    name: Fedje
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48299
+    name: Masfjorden
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q217793
+    name: Gulen
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q48647
+    name: Solund
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q494037
+    name: Hyllestad
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q113720
+    name: Høyanger
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q303521
+    name: Vik
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q490923
+    name: Sogndal
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q486700
+    name: Aurland
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q488975
+    name: Lærdal
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q271140
+    name: Årdal
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q503612
+    name: Luster
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q504817
+    name: Askvoll
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q499397
+    name: Fjaler
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q56406057
+    name: Sunnfjord
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q499455
+    name: Bremanger
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q61015259
+    name: Stad
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q383492
+    name: Gloppen
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q5223
+    name: Stryn
+    country: 'NO'
+    subdivision: NO-46
+    languages: [nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Nynorsk as its written standard.
+
+  - wikidata_id: Q1324436
+    name: Trondheim
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q110431
+    name: Steinkjer
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q111039
+    name: Namsos
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484119
+    name: Frøya
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q484257
+    name: Osen
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q113595
+    name: Oppdal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488124
+    name: Rennebu
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q108999
+    name: Røros
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn, sma]
+    cldr_disagreements: [sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so South Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q484084
+    name: Holtålen
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q492244
+    name: Midtre Gauldal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488762
+    name: Melhus
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q500186
+    name: Skaun
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493988
+    name: Malvik
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q492209
+    name: Selbu
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q494053
+    name: Tydal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48732
+    name: Meråker
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q217802
+    name: Stjørdal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q489374
+    name: Frosta
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q216430
+    name: Levanger
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q503660
+    name: Verdal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493846
+    name: Snåsa
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn, sma]
+    cldr_disagreements: [sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so South Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q493999
+    name: Lierne
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q484088
+    name: Røyrvik
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn, sma]
+    cldr_disagreements: [sma]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so South Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q493996
+    name: Namsskogan
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q258084
+    name: Grong
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q162144
+    name: Høylandet
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q499761
+    name: Overhalla
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48276
+    name: Flatanger
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q503591
+    name: Leka
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488970
+    name: Inderøy
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q25428806
+    name: Indre Fosen
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48475310
+    name: Heim
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q109025
+    name: Hitra
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q308245
+    name: Ørland
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q270835
+    name: Åfjord
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q41030999
+    name: Orkland
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q52368284
+    name: Nærøysund
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488242
+    name: Rindal
+    country: 'NO'
+    subdivision: NO-50
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q26087
+    name: Tromsø
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q62140
+    name: Harstad
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q649541
+    name: Kvæfjord
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48801
+    name: Tjeldsund
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language revitalisation municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q488258
+    name: Ibestad
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q175704
+    name: Gratangen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q502217
+    name: Lavangen
+    country: 'NO'
+    languages: [nb, nn, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice. The municipality belongs
+      to the Sámi language administrative area, as a language revitalisation
+      municipality under the regulation on the area, so North Sámi is official alongside
+      Norwegian.
+
+  - wikidata_id: Q493315
+    name: Bardu
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q500194
+    name: Salangen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q488955
+    name: Målselv
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48325
+    name: Sørreisa
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q252381
+    name: Dyrøy
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q56249968
+    name: Senja
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q486717
+    name: Balsfjord
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48728
+    name: Karlsøy
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q494018
+    name: Lyngen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48657
+    name: Storfjord
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q493942
+    name: Kåfjord
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language revitalisation municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q128762
+    name: Skjervøy
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q494059
+    name: Nordreisa
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q488959
+    name: Kvænangen
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q6535
+    name: Alta
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q107351
+    name: Hammerfest
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q48827
+    name: Sør-Varanger
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q104379
+    name: Vadsø
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q1825
+    name: Karasjok
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language development municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q6459
+    name: Kautokeino
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language development municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q48848
+    name: Loppa
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q109841
+    name: Hasvik
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q113697
+    name: Måsøy
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q62641
+    name: Nordkapp
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q483885
+    name: Porsanger
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language revitalisation municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q48760
+    name: Lebesby
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q113729
+    name: Gamvik
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q483964
+    name: Tana
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language development municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.
+
+  - wikidata_id: Q109489
+    name: Berlevåg
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q48813
+    name: Båtsfjord
+    country: 'NO'
+    languages: [nb, nn]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      is neutral between Bokmål and Nynorsk: it has not chosen a written standard.
+      Neutral municipalities mostly write Bokmål in practice.
+
+  - wikidata_id: Q108983
+    name: Vardø
+    country: 'NO'
+    languages: [nb]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard.
+
+  - wikidata_id: Q113662
+    name: Nesseby
+    country: 'NO'
+    languages: [nb, se]
+    note: >-
+      Under the language decisions regulation (språkvedtaksforskrifta), the municipality
+      has chosen Bokmål as its written standard. The municipality belongs to the Sámi
+      language administrative area, as a language development municipality under the
+      regulation on the area, so North Sámi is official alongside Norwegian.

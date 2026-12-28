@@ -96,6 +96,11 @@ def lookup():
         (["Q1", "FI-01", "FI"], ["sv-AX"]),  # Åland, by its alias
         (["Q1", "US-PR", "US"], ["es-PR", "en-PR"]),  # Puerto Rico
         (["Q1", "FR-973", "FR"], ["fr-GF"]),  # French Guiana
+        (["Q10428388", "NO-46", "NO"], ["nb-NO", "nn-NO"]),  # Bergen, neutral
+        (["Q1", "NO-46", "NO"], ["nn-NO"]),  # Vestland
+        (["Q6459", "NO"], ["nb-NO", "se-NO"]),  # Kautokeino
+        (["Q108999", "NO-50", "NO"], ["nb-NO", "nn-NO", "sma-NO"]),  # Røros
+        (["Q1", "NO-50", "NO"], ["nb-NO", "nn-NO"]),  # elsewhere in Trøndelag
         (["Q1", "XX"], []),
     ],
 )
