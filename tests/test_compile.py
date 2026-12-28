@@ -86,6 +86,13 @@ def lookup():
         (["Q1", "IT-AO", "IT-23", "IT"], ["it-IT", "fr-IT"]),  # Aosta Valley
         (["IT-32", "IT"], ["it-IT", "de-IT"]),  # Trentino-South Tyrol
         (["Q1", "IT-RM", "IT-62", "IT"], ["it-IT"]),  # e.g. Rome
+        (["Q1", "FI-18", "FI"], ["fi-FI"]),  # e.g. Nurmijärvi in Uusimaa
+        (["FI-18", "FI"], ["fi-FI", "sv-FI"]),  # Uusimaa itself
+        (["FI-12", "FI"], ["sv-FI", "fi-FI"]),  # Ostrobothnia
+        (["Q1757", "FI-18", "FI"], ["fi-FI", "sv-FI"]),  # Helsinki
+        (["Q781249", "FI-12", "FI"], ["sv-FI", "fi-FI"]),  # Närpes
+        (["Q755702", "FI-10", "FI"], ["fi-FI", "se-FI", "smn-FI", "sms-FI"]),  # Inari
+        (["Q1", "FI-10", "FI"], ["fi-FI"]),  # e.g. Rovaniemi
         (["Q1", "XX"], []),
     ],
 )
