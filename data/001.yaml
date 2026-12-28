@@ -345,6 +345,12 @@ countries:
     wikidata_id: Q35
     name: Denmark
     languages: [da]
+    note: >-
+      Denmark has no law naming an official language; Danish is the language of the
+      state, and section 149 of the Administration of Justice Act makes it the language
+      of the courts. The German minority in North Schleswig has its own schools and
+      other support under the Bonn-Copenhagen Declarations of 1955, but German is not
+      official anywhere in Denmark.
 
   - code: DM
     wikidata_id: Q784
@@ -436,6 +442,10 @@ countries:
     name: Faroe Islands
     languages: [fo, da]
     cldr_disagreements: [da]
+    note: >-
+      Section 11 of the Home Rule Act (137/1948) recognises Faroese as the principal
+      language, but Danish must be learned well, and Danish may be used in public
+      affairs as well as Faroese.
 
   - code: FR
     wikidata_id: Q142
@@ -487,6 +497,9 @@ countries:
     wikidata_id: Q223
     name: Greenland
     languages: [kl]
+    note: >-
+      Section 20 of the Self-Government Act (473/2009) makes Greenlandic the official
+      language of Greenland. Danish is widely used, but it is not official.
 
   - code: GM
     wikidata_id: Q1005
