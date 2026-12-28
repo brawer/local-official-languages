@@ -29,7 +29,15 @@ subdivisions:
     name: Sevastopol
     languages: [uk]
     disputed: true
-    alternatives: [{administered_by: RU, languages: [ru], note: 'Under Russian administration, Sevastopol is a federal city. Its charter of 2014 (https://sevzakon.ru/view/laws/bank/aprel_2014/ustav_goroda_sevastopolya/tekst_zakona/) names no language, so Russian, the state language of the Russian Federation under Article 68 of its constitution, applies.'}]
+    alternatives:
+      - administered_by: RU
+        languages: [ru]
+        note: >-
+          Under Russian administration, Sevastopol is a federal city. Its charter of
+          2014
+          (https://sevzakon.ru/view/laws/bank/aprel_2014/ustav_goroda_sevastopolya/tekst_zakona/)
+          names no language, so Russian, the state language of the Russian Federation
+          under Article 68 of its constitution, applies.
     note: >-
       Russia annexed Sevastopol in 2014; UN General Assembly Resolution 68/262 affirms
       the territorial integrity of Ukraine. Sevastopol is one city with one Wikidata

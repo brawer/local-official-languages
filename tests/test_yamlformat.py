@@ -44,3 +44,18 @@ def test_unformatted_names_files(tmp_path):
     (tmp_path / "LI.yaml").write_text(FORMATTED, encoding="utf-8")
     (tmp_path / "XX.yaml").write_text(FORMATTED.replace("[de]", "\n      - de"))
     assert unformatted(tmp_path) == ["XX.yaml"]
+
+
+def test_formats_nested_list_of_mappings_as_block():
+    source = (
+        "subdivisions:\n"
+        "  - code: UA-40\n"
+        "    alternatives: [{administered_by: RU, languages: [ru]}]\n"
+    )
+    assert format_source(source) == (
+        "subdivisions:\n"
+        "  - code: UA-40\n"
+        "    alternatives:\n"
+        "      - administered_by: RU\n"
+        "        languages: [ru]\n"
+    )

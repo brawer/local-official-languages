@@ -35,37 +35,54 @@ def _scalar(value: str) -> str:
     return dumped.strip()[1:-1]
 
 
-def _wrap(value: str) -> list[str]:
+def _wrap(value: str, indent: int) -> list[str]:
     return textwrap.wrap(
-        value, width=LINE_WIDTH - 6, break_long_words=False, break_on_hyphens=False
+        value,
+        width=LINE_WIDTH - indent - 2,
+        break_long_words=False,
+        break_on_hyphens=False,
     )
 
 
-def _needs_folding(key: str, value: Any) -> bool:
+def _needs_folding(key: str, value: Any, indent: int) -> bool:
     """Whether to fold a value; only plain one-line text folds back unchanged."""
-    if not isinstance(value, str) or len(f"    {key}: {_scalar(value)}") <= LINE_WIDTH:
+    if not isinstance(value, str):
+        return False
+    if len(f"{' ' * indent}{key}: {_scalar(value)}") <= LINE_WIDTH:
         return False
     plain = value == value.strip() and "  " not in value and value.isprintable()
-    return plain and " ".join(_wrap(value)) == value
+    return plain and " ".join(_wrap(value, indent)) == value
+
+
+def _format_entry(entry: dict[str, Any], indent: int) -> str:
+    """Format one entry as a block list item whose keys start at `indent`."""
+    lines = []
+    for key, value in entry.items():
+        if (
+            isinstance(value, list)
+            and value
+            and all(isinstance(v, dict) for v in value)
+        ):
+            # A list of mappings, such as alternatives: one block item each.
+            items = (_format_entry(v, indent + 4) for v in value)
+            text = "".join(f"\n{' ' * (indent + 2)}- {item}" for item in items)
+        elif isinstance(value, list):
+            text = " [" + ", ".join(_scalar(v) for v in value) + "]"
+        elif isinstance(value, bool):
+            text = " " + str(value).lower()
+        elif _needs_folding(key, value, indent):
+            pad = "\n" + " " * (indent + 2)
+            text = " >-" + "".join(pad + line for line in _wrap(value, indent))
+        else:
+            text = " " + _scalar(value)
+        lines.append(f"{key}:{text}")
+    return ("\n" + " " * indent).join(lines)
 
 
 def format_section(section: str, entries: list[dict[str, Any]]) -> str:
     if not entries:
         return f"{section}: []\n"
-    blocks = []
-    for entry in entries:
-        lines = []
-        for key, value in entry.items():
-            if isinstance(value, list):
-                text = "[" + ", ".join(_scalar(v) for v in value) + "]"
-            elif isinstance(value, bool):
-                text = str(value).lower()
-            elif _needs_folding(key, value):
-                text = ">-" + "".join(f"\n      {line}" for line in _wrap(value))
-            else:
-                text = _scalar(value)
-            lines.append(f"{key}: {text}")
-        blocks.append("  - " + "\n    ".join(lines) + "\n")
+    blocks = ["  - " + _format_entry(entry, 4) + "\n" for entry in entries]
     return f"{section}:\n" + "\n".join(blocks)
 
 
