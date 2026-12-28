@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+# Releases are made by release-please. On every push to main, it updates a
+# release PR with the next version and the changelog, computed from the
+# Conventional Commits since the last release. Merging that PR tags the
+# release; the publish job then builds the dataset at the tag, signs it with
+# Sigstore, and attaches it to the GitHub release.
+#
+# Actions are pinned by commit SHA, since this workflow handles the private
+# key of the release-please GitHub App.
+
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    runs-on: ubuntu-slim
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+      version: ${{ steps.release.outputs.version }}
+    steps:
+      # A token of the GitHub App, not GITHUB_TOKEN: pull requests and releases
+      # made with GITHUB_TOKEN don't trigger other workflows, such as the
+      # checks on the release PR.
+      - name: Get a token of the release-please GitHub App
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ secrets.RELEASE_PLEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_PLEASE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-issues: write
+          permission-pull-requests: write
+
+      - name: Update the release PR, or tag a release
+        id: release
+        uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+  publish:
+    needs: release-please
+    if: ${{ needs.release-please.outputs.release_created == 'true' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # to attach the files to the release
+      id-token: write # to sign with Sigstore
+      attestations: write # to store the attestation on GitHub
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.release-please.outputs.tag_name }}
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Validate the data
+        run: |
+          uv run --locked lol-validate \
+            --data data \
+            --cldr-ref vendor/cldr-reference.json
+
+      # The commit time makes the build reproducible: building the same tag
+      # again gives the same bytes, so anyone can check the release.
+      - name: Compile the dataset and its BOM
+        env:
+          VERSION: ${{ needs.release-please.outputs.version }}
+        run: |
+          uv run --locked lol-compile \
+            --dataset-version "$VERSION" \
+            --source-date-epoch "$(git log -1 --format=%ct)"
+
+      - name: Sign the files with Sigstore
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            dist/local-official-languages.json
+            dist/local-official-languages.lookup.json
+            dist/local-official-languages.cdx.json
+
+      - name: Attach the files to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        run: |
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" \
+            dist/local-official-languages.json \
+            dist/local-official-languages.lookup.json \
+            dist/local-official-languages.cdx.json

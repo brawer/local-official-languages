@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import importlib.metadata
 import json
 import os
 import sys
@@ -442,8 +443,9 @@ def main() -> None:
     )
     parser.add_argument(
         "--dataset-version",
-        default="0.1.0",
-        help="Dataset release version embedded in metadata and BOM.",
+        default=importlib.metadata.version("local-official-languages"),
+        help="Dataset release version embedded in metadata and BOM; "
+        "defaults to the version in pyproject.toml.",
     )
     parser.add_argument(
         "--source-date-epoch",
