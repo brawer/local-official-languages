@@ -33,17 +33,16 @@ about ten nanoseconds, allocates nothing, and needs no standard library.
 
 ## Performance
 
-Measured with `cargo bench` on a MacBook with an Apple M5 (4 performance and
-6 efficiency cores, 16 GB of memory), running on battery with Low Power Mode
-off, with Rust 1.100. macOS doesn't report the clock rate, and it varies with
-load; benchmarks like this one run on a performance core at or near its top
-speed.
+Measured with `cargo bench` on a MacBook Air with an Apple M5 (4 performance
+and 6 efficiency cores, 16 GB of memory), running on battery with Low Power
+Mode off, with Rust 1.100. During the benchmark, `powermetrics` showed the
+benchmark thread on a performance core at 4.46 GHz, the core's top frequency.
 
-| Benchmark | Time per lookup |
-|---|---|
-| The same chain again and again, place known | 3.8 ns |
-| The same chain again and again, two unknown places first | 9.9 ns |
-| 4,096 different chains in random order | 10.6 ns |
+| Benchmark | Time per lookup | CPU cycles |
+|---|---|---|
+| The same chain again and again, place known | 3.8 ns | 17 |
+| The same chain again and again, two unknown places first | 10.1 ns | 45 |
+| 4,096 different chains in random order | 10.7 ns | 48 |
 
 The varied chains are closest to real use, such as an indexing pipeline: half
 of them start with a municipality that the dataset knows, and half with two
