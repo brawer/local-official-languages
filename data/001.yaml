@@ -409,6 +409,7 @@ countries:
     wikidata_id: Q33
     name: Finland
     languages: [fi, sv]
+    child_default: [fi]
 
   - code: FJ
     wikidata_id: Q712

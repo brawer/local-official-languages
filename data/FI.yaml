@@ -1,0 +1,521 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+subdivisions:
+  - code: FI-02
+    country: FI
+    wikidata_id: Q5691
+    name: South Karelia
+    languages: [fi]
+
+  - code: FI-03
+    country: FI
+    wikidata_id: Q5692
+    name: South Ostrobothnia
+    languages: [fi]
+
+  - code: FI-04
+    country: FI
+    wikidata_id: Q5693
+    name: South Savo
+    languages: [fi]
+
+  - code: FI-05
+    country: FI
+    wikidata_id: Q5694
+    name: Kainuu
+    languages: [fi]
+
+  - code: FI-06
+    country: FI
+    wikidata_id: Q5695
+    name: Kanta-Häme
+    languages: [fi]
+
+  - code: FI-07
+    country: FI
+    wikidata_id: Q5696
+    name: Central Ostrobothnia
+    languages: [fi, sv]
+    child_default: [fi]
+    note: >-
+      Under section 6 of the Language Act, the regional council is bilingual, because
+      the region contains bilingual municipalities. In 2025, 86.1 % of residents were
+      registered as Finnish-speaking and 8.6 % as Swedish-speaking. Unilingual Finnish
+      municipalities, which are not listed, use Finnish.
+
+  - code: FI-08
+    country: FI
+    wikidata_id: Q5697
+    name: Central Finland
+    languages: [fi]
+
+  - code: FI-09
+    country: FI
+    wikidata_id: Q5698
+    name: Kymenlaakso
+    languages: [fi, sv]
+    child_default: [fi]
+    note: >-
+      Under section 6 of the Language Act, the regional council is bilingual, because
+      the region contains bilingual municipalities. In 2025, 91.0 % of residents were
+      registered as Finnish-speaking and 0.7 % as Swedish-speaking. Unilingual Finnish
+      municipalities, which are not listed, use Finnish.
+
+  - code: FI-10
+    country: FI
+    wikidata_id: Q5700
+    name: Lapland
+    languages: [fi]
+    note: >-
+      Finnish is the language of the region. Sámi is official in the Sámi homeland, the
+      municipalities of Enontekiö, Inari and Utsjoki and the north of Sodankylä, which
+      we list.
+
+  - code: FI-11
+    country: FI
+    wikidata_id: Q5701
+    name: Pirkanmaa
+    languages: [fi]
+
+  - code: FI-12
+    country: FI
+    wikidata_id: Q5702
+    name: Ostrobothnia
+    languages: [sv, fi]
+    child_default: [fi]
+    note: >-
+      Under section 6 of the Language Act, the regional council is bilingual, because
+      the region contains bilingual municipalities. In 2025, 39.4 % of residents were
+      registered as Finnish-speaking and 49.1 % as Swedish-speaking. Unilingual Finnish
+      municipalities, which are not listed, use Finnish.
+
+  - code: FI-13
+    country: FI
+    wikidata_id: Q5703
+    name: North Karelia
+    languages: [fi]
+
+  - code: FI-14
+    country: FI
+    wikidata_id: Q5704
+    name: North Ostrobothnia
+    languages: [fi]
+
+  - code: FI-15
+    country: FI
+    wikidata_id: Q5706
+    name: North Savo
+    languages: [fi]
+
+  - code: FI-16
+    country: FI
+    wikidata_id: Q5708
+    name: Päijät-Häme
+    languages: [fi]
+
+  - code: FI-17
+    country: FI
+    wikidata_id: Q5709
+    name: Satakunta
+    languages: [fi]
+
+  - code: FI-18
+    country: FI
+    wikidata_id: Q5711
+    name: Uusimaa
+    languages: [fi, sv]
+    child_default: [fi]
+    note: >-
+      Under section 6 of the Language Act, the regional council is bilingual, because
+      the region contains bilingual municipalities. In 2025, 73.1 % of residents were
+      registered as Finnish-speaking and 7.1 % as Swedish-speaking. Unilingual Finnish
+      municipalities, which are not listed, use Finnish.
+
+  - code: FI-19
+    country: FI
+    wikidata_id: Q5712
+    name: Southwest Finland
+    languages: [fi, sv]
+    child_default: [fi]
+    note: >-
+      Under section 6 of the Language Act, the regional council is bilingual, because
+      the region contains bilingual municipalities. In 2025, 82.7 % of residents were
+      registered as Finnish-speaking and 5.5 % as Swedish-speaking. Unilingual Finnish
+      municipalities, which are not listed, use Finnish.
+
+municipalities:
+  - wikidata_id: Q47034
+    name: Espoo
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 68.0 % of residents were registered as
+      Finnish-speaking and 6.2 % as Swedish-speaking.
+
+  - wikidata_id: Q216790
+    name: Hanko
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 52.0 % of residents were registered as
+      Finnish-speaking and 41.2 % as Swedish-speaking.
+
+  - wikidata_id: Q1757
+    name: Helsinki
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 73.4 % of residents were registered as
+      Finnish-speaking and 5.4 % as Swedish-speaking.
+
+  - wikidata_id: Q208287
+    name: Kauniainen
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 58.7 % of residents were registered as
+      Finnish-speaking and 30.2 % as Swedish-speaking.
+
+  - wikidata_id: Q748092
+    name: Kirkkonummi
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 72.2 % of residents were registered as
+      Finnish-speaking and 14.4 % as Swedish-speaking.
+
+  - wikidata_id: Q647849
+    name: Lapinjärvi
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 63.6 % of residents were registered as
+      Finnish-speaking and 28.6 % as Swedish-speaking.
+
+  - wikidata_id: Q214777
+    name: Lohja
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 89.4 % of residents were registered as
+      Finnish-speaking and 3.4 % as Swedish-speaking.
+
+  - wikidata_id: Q748513
+    name: Loviisa
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 55.3 % of residents were registered as
+      Finnish-speaking and 38.7 % as Swedish-speaking.
+
+  - wikidata_id: Q999226
+    name: Myrskylä
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 86.7 % of residents were registered as
+      Finnish-speaking and 9.2 % as Swedish-speaking.
+
+  - wikidata_id: Q193367
+    name: Porvoo
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 63.1 % of residents were registered as
+      Finnish-speaking and 27.2 % as Swedish-speaking.
+
+  - wikidata_id: Q986320
+    name: Sipoo
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 65.3 % of residents were registered as
+      Finnish-speaking and 26.8 % as Swedish-speaking.
+
+  - wikidata_id: Q984931
+    name: Siuntio
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 65.2 % of residents were registered as
+      Finnish-speaking and 26.0 % as Swedish-speaking.
+
+  - wikidata_id: Q127623
+    name: Vantaa
+    country: FI
+    subdivision: FI-18
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 68.0 % of residents were registered as
+      Finnish-speaking and 2.1 % as Swedish-speaking.
+
+  - wikidata_id: Q986331
+    name: Ingå
+    country: FI
+    subdivision: FI-18
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 43.9 % of residents were registered as
+      Finnish-speaking and 50.8 % as Swedish-speaking.
+
+  - wikidata_id: Q633371
+    name: Raseborg
+    country: FI
+    subdivision: FI-18
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 30.3 % of residents were registered as
+      Finnish-speaking and 63.3 % as Swedish-speaking.
+
+  - wikidata_id: Q38511
+    name: Turku
+    country: FI
+    subdivision: FI-19
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 76.7 % of residents were registered as
+      Finnish-speaking and 5.4 % as Swedish-speaking.
+
+  - wikidata_id: Q596607
+    name: Kimitoön
+    country: FI
+    subdivision: FI-19
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 30.0 % of residents were registered as
+      Finnish-speaking and 65.3 % as Swedish-speaking.
+
+  - wikidata_id: Q1010550
+    name: Pargas
+    country: FI
+    subdivision: FI-19
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 41.8 % of residents were registered as
+      Finnish-speaking and 53.5 % as Swedish-speaking.
+
+  - wikidata_id: Q990557
+    name: Pyhtää
+    country: FI
+    subdivision: FI-09
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 88.4 % of residents were registered as
+      Finnish-speaking and 6.5 % as Swedish-speaking.
+
+  - wikidata_id: Q1735037
+    name: Kaskinen
+    country: FI
+    subdivision: FI-12
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 53.7 % of residents were registered as
+      Finnish-speaking and 27.0 % as Swedish-speaking.
+
+  - wikidata_id: Q125080
+    name: Vaasa
+    country: FI
+    subdivision: FI-12
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 62.2 % of residents were registered as
+      Finnish-speaking and 22.8 % as Swedish-speaking.
+
+  - wikidata_id: Q1498986
+    name: Korsnäs
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 3.7 % of residents were registered as
+      Finnish-speaking and 83.0 % as Swedish-speaking.
+
+  - wikidata_id: Q659642
+    name: Kristinestad
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 39.5 % of residents were registered as
+      Finnish-speaking and 51.9 % as Swedish-speaking.
+
+  - wikidata_id: Q1789963
+    name: Kronoby
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 19.3 % of residents were registered as
+      Finnish-speaking and 75.4 % as Swedish-speaking.
+
+  - wikidata_id: Q259863
+    name: Larsmo
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 4.9 % of residents were registered as
+      Finnish-speaking and 91.6 % as Swedish-speaking.
+
+  - wikidata_id: Q1886842
+    name: Malax
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 9.2 % of residents were registered as
+      Finnish-speaking and 84.4 % as Swedish-speaking.
+
+  - wikidata_id: Q1784789
+    name: Korsholm
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 28.5 % of residents were registered as
+      Finnish-speaking and 67.9 % as Swedish-speaking.
+
+  - wikidata_id: Q781249
+    name: Närpes
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 4.8 % of residents were registered as
+      Finnish-speaking and 72.6 % as Swedish-speaking.
+
+  - wikidata_id: Q385194
+    name: Pedersöre
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 7.9 % of residents were registered as
+      Finnish-speaking and 88.4 % as Swedish-speaking.
+
+  - wikidata_id: Q1679567
+    name: Jakobstad
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 29.7 % of residents were registered as
+      Finnish-speaking and 53.1 % as Swedish-speaking.
+
+  - wikidata_id: Q664599
+    name: Nykarleby
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 6.2 % of residents were registered as
+      Finnish-speaking and 83.7 % as Swedish-speaking.
+
+  - wikidata_id: Q2156306
+    name: Vörå
+    country: FI
+    subdivision: FI-12
+    languages: [sv, fi]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Swedish
+      majority for 2023–2032. In 2025, 11.7 % of residents were registered as
+      Finnish-speaking and 81.3 % as Swedish-speaking.
+
+  - wikidata_id: Q207891
+    name: Kokkola
+    country: FI
+    subdivision: FI-07
+    languages: [fi, sv]
+    note: >-
+      Government Decree 1385/2022 makes this a bilingual municipality with a Finnish
+      majority for 2023–2032. In 2025, 82.1 % of residents were registered as
+      Finnish-speaking and 11.7 % as Swedish-speaking.
+
+  - wikidata_id: Q984861
+    name: Enontekiö
+    country: FI
+    subdivision: FI-10
+    languages: [fi, se]
+    note: >-
+      Under the Sámi Language Act, Sámi is official in the Sámi homeland, where North
+      Sámi is the Sámi language used. In 2025, 85.0 % of residents were registered as
+      Finnish-speaking and 10.2 % as Sámi-speaking.
+
+  - wikidata_id: Q755702
+    name: Inari
+    country: FI
+    subdivision: FI-10
+    languages: [fi, se, smn, sms]
+    note: >-
+      Under the Sámi Language Act, Sámi is official in the Sámi homeland. Inari uses
+      three Sámi languages: North Sámi, with about 700 speakers, and Inari Sámi and
+      Skolt Sámi, with about 400 each, according to estimates. In 2025, 86.4 % of
+      residents were registered as Finnish-speaking and 7.1 % as Sámi-speaking; the
+      register does not tell the Sámi languages apart. We list Inari Sámi before Skolt
+      Sámi as the language of the municipality's name.
+
+  - wikidata_id: Q581920
+    name: Utsjoki
+    country: FI
+    subdivision: FI-10
+    languages: [fi, se]
+    note: >-
+      Under the Sámi Language Act, Sámi is official in the Sámi homeland, where North
+      Sámi is the Sámi language used. In 2025, 53.7 % of residents were registered as
+      Finnish-speaking and 41.2 % as Sámi-speaking.
+
+  - wikidata_id: Q502175
+    name: Sodankylä
+    country: FI
+    subdivision: FI-10
+    languages: [fi, se]
+    note: >-
+      Under the Sámi Language Act, Sámi is official in the Sámi homeland, where North
+      Sámi is the Sámi language used. In 2025, 95.1 % of residents were registered as
+      Finnish-speaking and 1.6 % as Sámi-speaking. Only the north of the municipality,
+      the area of the Lappi reindeer herding cooperative, belongs to the Sámi homeland.
