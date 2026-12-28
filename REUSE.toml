@@ -6,6 +6,7 @@ path = [
   "uv.lock",
   "release-please-config.json",
   ".release-please-manifest.json",
+  "rust/Cargo.lock",
 ]
 SPDX-FileCopyrightText = "2026 Sascha Brawer <sascha@brawer.ch>"
 SPDX-License-Identifier = "MIT"

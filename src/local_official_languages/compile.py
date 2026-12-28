@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any
 
 from local_official_languages.dataset import DATA_DIR, merge_sources, read_sources
+from local_official_languages.rustgen import rust_source
 from local_official_languages.validate import localize_tag
 
 CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
@@ -436,6 +437,12 @@ def main() -> None:
         help="Output path for the compact lookup JSON.",
     )
     parser.add_argument(
+        "--out-rust",
+        type=Path,
+        default=Path("rust/src/data.rs"),
+        help="Output path for the data tables of the Rust crate.",
+    )
+    parser.add_argument(
         "--out-bom",
         type=Path,
         default=Path("dist/local-official-languages.cdx.json"),
@@ -474,6 +481,8 @@ def main() -> None:
     ).encode("utf-8")
     args.out_lookup.parent.mkdir(parents=True, exist_ok=True)
     args.out_lookup.write_bytes(lookup_bytes)
+    args.out_rust.parent.mkdir(parents=True, exist_ok=True)
+    args.out_rust.write_text(rust_source(lookup_obj), encoding="utf-8")
 
     bom_obj = build_cyclonedx_bom(
         sources,
@@ -490,7 +499,7 @@ def main() -> None:
 
     print(
         f"Wrote {args.out_json} ({len(runtime_bytes)} bytes), "
-        f"{args.out_lookup} ({len(lookup_bytes)} bytes) and "
+        f"{args.out_lookup} ({len(lookup_bytes)} bytes), {args.out_rust} and "
         f"{args.out_bom} ({len(bom_bytes)} bytes)."
     )
 

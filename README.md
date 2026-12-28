@@ -99,6 +99,17 @@ usually means Spanish as used in Spain. Libraries such as
 [ICU](https://icu.unicode.org/) follow the CLDR parent locales for you.
 
 
+### Rust
+
+The [`local-official-languages`](rust/) crate has the data compiled in, for
+lookups of a few nanoseconds that allocate nothing:
+
+```rust
+// Biel/Bienne (Q1034), a municipality in the canton of Bern, is bilingual.
+official_languages(&[Place::Wikidata(1034), CH_BE, CH]) // ["de-CH", "fr-CH"]
+```
+
+
 ### Verifying a download
 
 Each release on GitHub carries the three files, signed with
