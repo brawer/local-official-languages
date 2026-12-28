@@ -33,7 +33,11 @@ about ten nanoseconds, allocates nothing, and needs no standard library.
 
 ## Performance
 
-Measured with `cargo bench` on an Apple M5, with Rust 1.100:
+Measured with `cargo bench` on a MacBook with an Apple M5 (4 performance and
+6 efficiency cores, 16 GB of memory), running on battery with Low Power Mode
+off, with Rust 1.100. macOS doesn't report the clock rate, and it varies with
+load; benchmarks like this one run on a performance core at or near its top
+speed.
 
 | Benchmark | Time per lookup |
 |---|---|

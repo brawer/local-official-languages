@@ -102,7 +102,7 @@ usually means Spanish as used in Spain. Libraries such as
 ### Rust
 
 The [`local-official-languages`](rust/) crate has the data compiled in, for
-lookups of a few nanoseconds that allocate nothing:
+lookups of about ten nanoseconds that allocate nothing:
 
 ```rust
 // Biel/Bienne (Q1034), a municipality in the canton of Bern, is bilingual.

@@ -252,7 +252,7 @@ The crate in `rust/` compiles the lookup into the binary. `lol-compile` writes
 integers and ISO codes as eight padded bytes, each in a sorted static table
 searched by binary search, and language lists as static slices. A lookup thus
 needs no parsing at startup, allocates nothing and works without the standard
-library; it takes a few nanoseconds. A large `match` on strings would have been
+library; it takes about ten nanoseconds (see `rust/README.md`). A large `match` on strings would have been
 the other obvious choice, but rustc compiles it into comparisons one after
 another, and it slows down compiling.
 
