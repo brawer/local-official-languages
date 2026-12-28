@@ -79,6 +79,12 @@ regions (`BE-WAL`) and provinces (`BE-WLG` for Liège), and Spain has autonomous
 communities (`ES-CT`) and provinces (`ES-B` for Barcelona). A province has the
 same languages as its region, and names it in `parent`.
 
+A few areas are disputed, such as Crimea. There, the dataset takes no side: the
+areas you pass decide whose law applies. `["Q7525", "Q15966495", "RU"]` asks
+about Sevastopol in the Republic of Crimea that Russia set up, and
+`["Q7525", "Q756294", "UA"]` about Sevastopol in Ukraine's Autonomous Republic
+of Crimea. Entries for disputed areas are marked `disputed` in the full JSON file.
+
 As always when working with language tags, don't compare them as strings. Use a
 matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),
 so that, for example, a filter for `pt` also finds `pt-BR`.

@@ -219,6 +219,96 @@ def _validate_disputed(entry: dict[str, Any], path: str, errors: list[str]) -> b
     return disputed
 
 
+def _validate_administered_by(
+    entry: dict[str, Any],
+    disputed: bool,
+    path: str,
+    cldr_subdivisions: dict[str, list[str]],
+    errors: list[str],
+) -> str | None:
+    """Return the country that administers a disputed area, if any."""
+    if "administered_by" not in entry:
+        return None
+    value = entry["administered_by"]
+    if not disputed:
+        errors.append(f"{path}.administered_by: only for entries marked disputed")
+    if not isinstance(value, str) or value not in cldr_subdivisions:
+        errors.append(f"{path}.administered_by: {value!r} must be a country code")
+        return None
+    return value
+
+
+def _validate_alternatives(
+    entry: dict[str, Any],
+    disputed: bool,
+    path: str,
+    cldr_subdivisions: dict[str, list[str]],
+    known_locales: set[str],
+    scripts: frozenset[str],
+    errors: list[str],
+) -> None:
+    """Check the languages that apply where another country administers a place.
+
+    Some disputed places have a single Wikidata item, such as Sevastopol. The
+    entry gives the languages under the country that ISO assigns it to, and
+    each alternative those under a country that administers it in fact.
+    """
+    if "alternatives" not in entry:
+        return
+    path = f"{path}.alternatives"
+    alternatives = entry["alternatives"]
+    if not disputed:
+        errors.append(f"{path}: only for entries marked disputed")
+    if not isinstance(alternatives, list) or not alternatives:
+        errors.append(f"{path}: must be a non-empty list")
+        return
+    seen: set[str] = set()
+    for idx, alt in enumerate(alternatives):
+        alt_path = f"{path}[{idx}]"
+        if not isinstance(alt, dict):
+            errors.append(f"{alt_path}: must be a mapping")
+            continue
+        _check_extra_keys(
+            alt,
+            {
+                "administered_by",
+                "languages",
+                "child_default",
+                "cldr_disagreements",
+                "note",
+            },
+            alt_path,
+            errors,
+        )
+        admin = alt.get("administered_by")
+        if not isinstance(admin, str) or admin not in cldr_subdivisions:
+            errors.append(
+                f"{alt_path}.administered_by: {admin!r} must be a country code"
+            )
+            admin = None
+        elif admin in seen:
+            errors.append(f"{alt_path}.administered_by: duplicate {admin!r}")
+        elif admin in (entry.get("country"), entry.get("code")):
+            errors.append(
+                f"{alt_path}.administered_by: {admin!r} is already the entry's country"
+            )
+        if admin:
+            seen.add(admin)
+        _validate_lang_list(
+            alt.get("languages"), f"{alt_path}.languages", errors, scripts=scripts
+        )
+        if "child_default" in alt:
+            _validate_lang_list(
+                alt["child_default"],
+                f"{alt_path}.child_default",
+                errors,
+                allow_empty=True,
+                scripts=scripts,
+            )
+        _validate_locales(alt, admin, alt_path, known_locales, errors)
+        _validate_note(alt, alt_path, errors)
+
+
 def _check_extra_keys(
     entry: dict[str, Any], allowed: set[str], path: str, errors: list[str]
 ) -> None:
@@ -281,6 +371,8 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "child_default",
                 "cldr_disagreements",
                 "aliases",
+                "administered_by",
+                "alternatives",
                 "disputed",
                 "note",
             },
@@ -288,6 +380,9 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
+        _validate_alternatives(
+            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
+        )
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
@@ -305,7 +400,10 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             )
 
         code = entry.get("code")
-        _validate_locales(entry, code, path, known_locales, errors)
+        admin = _validate_administered_by(
+            entry, disputed, path, cldr_subdivisions, errors
+        )
+        _validate_locales(entry, code or admin, path, known_locales, errors)
         if code is None and disputed:
             continue
         if not isinstance(code, str) or not COUNTRY_RE.match(code):
@@ -341,6 +439,8 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "cldr_disagreements",
                 "parent",
                 "aliases",
+                "administered_by",
+                "alternatives",
                 "disputed",
                 "note",
             },
@@ -348,6 +448,9 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
+        _validate_alternatives(
+            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
+        )
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
@@ -366,7 +469,10 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
 
         country = entry.get("country")
         code = entry.get("code")
-        _validate_locales(entry, country, path, known_locales, errors)
+        admin = _validate_administered_by(
+            entry, disputed, path, cldr_subdivisions, errors
+        )
+        _validate_locales(entry, country or admin, path, known_locales, errors)
         if country is None and code is None and disputed:
             continue
 
@@ -468,6 +574,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "subdivision",
                 "languages",
                 "cldr_disagreements",
+                "alternatives",
                 "disputed",
                 "note",
             },
@@ -475,6 +582,9 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
+        _validate_alternatives(
+            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
+        )
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
