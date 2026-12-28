@@ -261,6 +261,11 @@ The lookups in `tests/lookup-cases.txt` run in both the Python and the Rust
 tests, so the two implementations agree. release-please gives the crate the
 version of the dataset, so a data fix is also a new crate version.
 
+The release workflow publishes the crate to crates.io with
+[Trusted Publishing](https://crates.io/docs/trusted-publishing): crates.io accepts
+a short-lived token only from the `publish-crate` job of `release.yml`, running in
+the GitHub environment `release`, so the repository stores no crates.io token.
+
 ### Python tooling
 
 `uv` provides reproducible environments, and `ruff` lints and formats the code. The

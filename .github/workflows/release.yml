@@ -6,7 +6,8 @@
 # Conventional Commits since the last release. Merging that PR tags the
 # release and creates it as a draft; the publish job then builds the dataset
 # at the tag, signs it with Sigstore, attaches it to the draft, and publishes
-# the release. The release must stay a draft until then, because the
+# the release. Finally, the publish-crate job publishes the Rust crate to
+# crates.io. The release must stay a draft until then, because the
 # repository has immutable releases: a published release takes no more files.
 #
 # Actions are pinned by commit SHA, since this workflow handles the private
@@ -107,3 +108,40 @@ jobs:
             dist/local-official-languages.lookup.json \
             dist/local-official-languages.cdx.json
           gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false
+
+  publish-crate:
+    needs: [release-please, publish]
+    if: ${{ needs.release-please.outputs.release_created == 'true' }}
+    runs-on: ubuntu-latest
+    # crates.io accepts tokens only from this workflow and this environment;
+    # see "Trusted Publishing" in TECHNICAL_DESIGN.md.
+    environment: release
+    permissions:
+      contents: read
+      id-token: write # to get a short-lived token from crates.io
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.release-please.outputs.tag_name }}
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Generate the data tables of the crate
+        env:
+          VERSION: ${{ needs.release-please.outputs.version }}
+        run: |
+          uv run --locked lol-compile \
+            --dataset-version "$VERSION" \
+            --source-date-epoch "$(git log -1 --format=%ct)"
+
+      - name: Get a token from crates.io
+        id: auth
+        uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+
+      - name: Publish the crate
+        working-directory: rust
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+        run: cargo publish --locked
