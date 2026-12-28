@@ -155,9 +155,12 @@ separate entries, marked `disputed`, under the Wikidata item for each claimant's
 entity.
 
 A disputed area is claimed by more than one country, and each may apply its own
-law. Its entries are marked `disputed`, and the dataset takes no side: the areas
-that the client passes around a place decide whose law applies. There are two
-cases.
+law. This project wants to stay out of geopolitics as much as it can. It records
+what each side's law says, and intentionally leaves the choice of side to the
+clients of the dataset, such as mapping services, which usually have to decide on
+a viewpoint for their maps anyway. Entries for disputed areas are marked
+`disputed`, and the areas that the client passes around a place decide whose law
+applies. There are two cases.
 
 - **Separate Wikidata items.** Wikidata often has one item per regime: Ukraine's
   Autonomous Republic of Crimea (Q756294) and the Republic of Crimea that Russia
