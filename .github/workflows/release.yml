@@ -4,8 +4,10 @@
 # Releases are made by release-please. On every push to main, it updates a
 # release PR with the next version and the changelog, computed from the
 # Conventional Commits since the last release. Merging that PR tags the
-# release; the publish job then builds the dataset at the tag, signs it with
-# Sigstore, and attaches it to the GitHub release.
+# release and creates it as a draft; the publish job then builds the dataset
+# at the tag, signs it with Sigstore, attaches it to the draft, and publishes
+# the release. The release must stay a draft until then, because the
+# repository has immutable releases: a published release takes no more files.
 #
 # Actions are pinned by commit SHA, since this workflow handles the private
 # key of the release-please GitHub App.
@@ -95,7 +97,7 @@ jobs:
             dist/local-official-languages.lookup.json
             dist/local-official-languages.cdx.json
 
-      - name: Attach the files to the release
+      - name: Attach the files to the draft release, and publish it
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.release-please.outputs.tag_name }}
@@ -104,3 +106,4 @@ jobs:
             dist/local-official-languages.json \
             dist/local-official-languages.lookup.json \
             dist/local-official-languages.cdx.json
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false
