@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/brawer/local-official-languages/compare/v0.1.0...v0.1.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **ci:** attach the files to a draft release before publishing it ([#68](https://github.com/brawer/local-official-languages/issues/68)) ([07c0996](https://github.com/brawer/local-official-languages/commit/07c09967f946a8f383782a36afc14e28399db3ee85b28071e0cc6de14cf11844))
+* **ci:** tell release-please where the last release was ([#70](https://github.com/brawer/local-official-languages/issues/70)) ([b2c7f0a](https://github.com/brawer/local-official-languages/commit/b2c7f0afcf0c1d0729c1db8ba90fd1ed5260bb3645a1b6c9337a7593b994e863))
+
 ## 0.1.0 (2026-12-28)
 
 
