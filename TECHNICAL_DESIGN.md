@@ -231,9 +231,10 @@ the release, such as `v0.1.0`. The version lives in `pyproject.toml`, which
 release-please updates together with `uv.lock` and `CHANGELOG.md`, and
 `lol-compile` reads it from there.
 
-The release workflow then builds the dataset at the tag, signs the three files
-with Sigstore through GitHub's artifact attestations, and attaches them to the
-GitHub release. The build uses the commit time as `SOURCE_DATE_EPOCH`, so
+release-please creates the GitHub release as a draft. The release workflow then
+builds the dataset at the tag, signs the three files with Sigstore through GitHub's
+artifact attestations, attaches them to the draft, and publishes it. The repository
+has immutable releases, so a published release can't take more files. The build uses the commit time as `SOURCE_DATE_EPOCH`, so
 building the same tag again gives the same bytes. Consumers can check where a file
 came from with `gh attestation verify`, without having to trust a separate BOM
 file.

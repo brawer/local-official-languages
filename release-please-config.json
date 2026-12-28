@@ -3,6 +3,9 @@
   "release-type": "python",
   "bump-minor-pre-major": true,
   "include-v-in-tag": true,
+  "include-component-in-tag": false,
+  "draft": true,
+  "force-tag-creation": true,
   "pull-request-title-pattern": "chore: release ${version}",
   "packages": {
     ".": {
