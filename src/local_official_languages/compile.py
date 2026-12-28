@@ -76,6 +76,7 @@ def compile_runtime_dataset(
             "name": entry["name"],
             "languages": _localize(entry["languages"], code),
             "child_default": _localize(entry.get("child_default", []), code),
+            **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
@@ -91,6 +92,7 @@ def compile_runtime_dataset(
                 entry.get("child_default", []), entry["country"]
             ),
             **({"parent": entry["parent"]} if entry.get("parent") else {}),
+            **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
             **({"disputed": True} if entry.get("disputed") else {}),
         }
 
@@ -125,9 +127,10 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
     """Return the compact file for looking up places, as examples/lookup.py does.
 
     Every place is a key, under its Wikidata ID and, for countries and
-    subdivisions, also under its ISO code. Its value indexes `languages`, a
-    table of distinct language lists, most used first. An area whose default
-    for the places within it differs from its own languages has a pair:
+    subdivisions, also under its ISO code and any aliases. Its value indexes
+    `languages`, a table of distinct language lists, most used first. An area
+    whose default for the places within it differs from its own languages has a
+    pair:
     [languages, default]. A municipality whose languages are the default of
     its subdivision (or country) is left out, since the lookup finds that
     default anyway.
@@ -138,6 +141,8 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
     for code, area in [*countries.items(), *subdivisions.items()]:
         value = (area["languages"], _default(area))
         places[code] = places[area["wikidata_id"]] = value
+        for alias in area.get("aliases", []):
+            places[alias] = value
     for qid, muni in runtime["municipalities"].items():
         parent = subdivisions.get(muni["subdivision"]) or countries.get(muni["country"])
         if parent is None or muni["languages"] != _default(parent):
