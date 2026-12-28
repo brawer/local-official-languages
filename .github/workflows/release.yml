@@ -39,7 +39,8 @@ jobs:
         id: app-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
-          client-id: ${{ secrets.RELEASE_PLEASE_APP_CLIENT_ID }}
+          # The client ID isn't secret, so it's a repository variable.
+          client-id: ${{ vars.RELEASE_PLEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_PLEASE_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-issues: write
