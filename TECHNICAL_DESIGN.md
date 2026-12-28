@@ -219,13 +219,30 @@ The bill of materials (BOM) records what is in a release and how it was built:
 The BOM contains a timestamp. For reproducible builds, set `SOURCE_DATE_EPOCH` or
 pass `--source-date-epoch` to `lol-compile`.
 
-### Signed releases (planned)
+### Releases
 
-*Not implemented yet.*
+Releases are made by [release-please](https://github.com/googleapis/release-please).
+On every push to `main`, it keeps a release PR up to date with the next version and
+the changelog, computed from the
+[Conventional Commits](https://www.conventionalcommits.org/) since the last
+release: `feat` raises the minor version and `fix` the patch version, and before
+1.0 a breaking change raises only the minor version. Merging the release PR tags
+the release, such as `v0.1.0`. The version lives in `pyproject.toml`, which
+release-please updates together with `uv.lock` and `CHANGELOG.md`, and
+`lol-compile` reads it from there.
 
-A release workflow will sign the compiled JSON with Sigstore, using GitHub's
-`actions/attest`. Consumers can then verify where the data came from, without having
-to trust a separate BOM file.
+The release workflow then builds the dataset at the tag, signs the three files
+with Sigstore through GitHub's artifact attestations, and attaches them to the
+GitHub release. The build uses the commit time as `SOURCE_DATE_EPOCH`, so
+building the same tag again gives the same bytes. Consumers can check where a file
+came from with `gh attestation verify`, without having to trust a separate BOM
+file.
+
+release-please runs with a token of a GitHub App, because pull requests and
+releases made with the workflow's own `GITHUB_TOKEN` don't trigger other
+workflows, such as the checks on the release PR. The workflow pins its actions by
+commit SHA, since it handles the App's private key, and Dependabot keeps those
+pins and the Python dependencies up to date.
 
 ### Python tooling
 

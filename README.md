@@ -99,6 +99,17 @@ usually means Spanish as used in Spain. Libraries such as
 [ICU](https://icu.unicode.org/) follow the CLDR parent locales for you.
 
 
+### Verifying a download
+
+Each release on GitHub carries the three files, signed with
+[Sigstore](https://www.sigstore.dev/) by the workflow that built them. To check
+that a file is unchanged and comes from this repository:
+
+```sh
+gh attestation verify local-official-languages.lookup.json --repo brawer/local-official-languages
+```
+
+
 ## How languages are modelled
 
 - **Order:** Languages are listed with the most widely used first, so you can walk
