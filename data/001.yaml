@@ -960,6 +960,7 @@ countries:
     wikidata_id: Q20
     name: Norway
     languages: [nb, nn]
+    child_default: [nb, nn]
 
   - code: NP
     wikidata_id: Q837
