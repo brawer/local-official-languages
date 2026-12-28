@@ -28,8 +28,24 @@ responsibility to pass the containment chain according to whichever side you
 pick; the dataset records what each side's law says, but takes no side. See
 the crate documentation for an example.
 
-The data is compiled into the crate as sorted static tables. A lookup takes a
-few nanoseconds, allocates nothing, and needs no standard library.
+The data is compiled into the crate as sorted static tables. A lookup takes
+about ten nanoseconds, allocates nothing, and needs no standard library.
+
+## Performance
+
+Measured with `cargo bench` on an Apple M5, with Rust 1.100:
+
+| Benchmark | Time per lookup |
+|---|---|
+| The same chain again and again, place known | 3.8 ns |
+| The same chain again and again, two unknown places first | 9.9 ns |
+| 4,096 different chains in random order | 10.6 ns |
+
+The varied chains are closest to real use, such as an indexing pipeline: half
+of them start with a municipality that the dataset knows, and half with two
+places that it doesn't know, followed by a subdivision and its country. The
+tables take up about 40 KB, so they stay in the CPU cache. At these speeds, a
+cache in front of the lookup is unlikely to pay off.
 
 ## Building from the repository
 

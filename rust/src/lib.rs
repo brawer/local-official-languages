@@ -33,7 +33,9 @@
 //!
 //! The lookup allocates nothing: the result points into static data that is
 //! compiled into the crate. The crate has no dependencies and works without
-//! the standard library.
+//! the standard library. A lookup takes about ten nanoseconds; see the
+//! [README](https://github.com/brawer/local-official-languages/tree/main/rust#performance)
+//! for measurements.
 //!
 //! # Disputed areas
 //!
