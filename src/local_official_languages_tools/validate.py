@@ -219,7 +219,7 @@ def _validate_disputed(entry: dict[str, Any], path: str, errors: list[str]) -> b
     return disputed
 
 
-def _validate_administered_by(
+def _validate_under_law_of(
     entry: dict[str, Any],
     disputed: bool,
     path: str,
@@ -227,13 +227,13 @@ def _validate_administered_by(
     errors: list[str],
 ) -> str | None:
     """Return the country that administers a disputed area, if any."""
-    if "administered_by" not in entry:
+    if "under_law_of" not in entry:
         return None
-    value = entry["administered_by"]
+    value = entry["under_law_of"]
     if not disputed:
-        errors.append(f"{path}.administered_by: only for entries marked disputed")
+        errors.append(f"{path}.under_law_of: only for entries marked disputed")
     if not isinstance(value, str) or value not in cldr_subdivisions:
-        errors.append(f"{path}.administered_by: {value!r} must be a country code")
+        errors.append(f"{path}.under_law_of: {value!r} must be a country code")
         return None
     return value
 
@@ -271,7 +271,7 @@ def _validate_alternatives(
         _check_extra_keys(
             alt,
             {
-                "administered_by",
+                "under_law_of",
                 "languages",
                 "child_default",
                 "cldr_disagreements",
@@ -280,17 +280,15 @@ def _validate_alternatives(
             alt_path,
             errors,
         )
-        admin = alt.get("administered_by")
+        admin = alt.get("under_law_of")
         if not isinstance(admin, str) or admin not in cldr_subdivisions:
-            errors.append(
-                f"{alt_path}.administered_by: {admin!r} must be a country code"
-            )
+            errors.append(f"{alt_path}.under_law_of: {admin!r} must be a country code")
             admin = None
         elif admin in seen:
-            errors.append(f"{alt_path}.administered_by: duplicate {admin!r}")
+            errors.append(f"{alt_path}.under_law_of: duplicate {admin!r}")
         elif admin in (entry.get("country"), entry.get("code")):
             errors.append(
-                f"{alt_path}.administered_by: {admin!r} is already the entry's country"
+                f"{alt_path}.under_law_of: {admin!r} is already the entry's country"
             )
         if admin:
             seen.add(admin)
@@ -371,7 +369,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "child_default",
                 "cldr_disagreements",
                 "aliases",
-                "administered_by",
+                "under_law_of",
                 "alternatives",
                 "disputed",
                 "note",
@@ -400,9 +398,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             )
 
         code = entry.get("code")
-        admin = _validate_administered_by(
-            entry, disputed, path, cldr_subdivisions, errors
-        )
+        admin = _validate_under_law_of(entry, disputed, path, cldr_subdivisions, errors)
         _validate_locales(entry, code or admin, path, known_locales, errors)
         if code is None and disputed:
             continue
@@ -439,7 +435,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "cldr_disagreements",
                 "parent",
                 "aliases",
-                "administered_by",
+                "under_law_of",
                 "alternatives",
                 "disputed",
                 "note",
@@ -469,9 +465,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
 
         country = entry.get("country")
         code = entry.get("code")
-        admin = _validate_administered_by(
-            entry, disputed, path, cldr_subdivisions, errors
-        )
+        admin = _validate_under_law_of(entry, disputed, path, cldr_subdivisions, errors)
         _validate_locales(entry, country or admin, path, known_locales, errors)
         if country is None and code is None and disputed:
             continue

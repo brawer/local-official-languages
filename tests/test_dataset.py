@@ -63,7 +63,7 @@ def test_accepts_disputed_area_without_country():
     name: Republic of Crimea
     languages: [ru]
     disputed: true
-    administered_by: RU
+    under_law_of: RU
 """
     _, errors, _ = merge_sources({"001.yaml": WORLD, "UA.yaml": ua})
     assert errors == []

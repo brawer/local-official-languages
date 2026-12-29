@@ -167,17 +167,29 @@ applies. There are two cases.
   set up (Q15966495). Each gets its own entry. The ISO code goes with the entity
   ISO assigns it to, here UA-43. An entry for an entity without an ISO code has no
   `code` and no `country`, is keyed by its Wikidata ID, and names the country
-  that runs it in `administered_by`, such as `administered_by: RU`.
+  whose law set it up in `under_law_of`, such as `under_law_of: RU`. A
+  self-declared state, such as Northern Cyprus, has no such field.
 - **One Wikidata item.** Sevastopol is one city, whoever runs it, so Wikidata has
   one item, Q7525. Its entry gives the languages under the country ISO assigns it
-  to, and `alternatives` the languages under another administration, such as
-  `{administered_by: RU, languages: [ru]}`. In the lookup file, such a place maps
-  to an object, `{"*": …, "RU": …}`, and the lookup uses an administration whose
+  to, and `alternatives` the languages under another country's law, such as
+  `{under_law_of: RU, languages: [ru]}`. In the lookup file, such a place maps
+  to an object, `{"*": …, "RU": …}`, and the lookup uses an alternative whose
   country code appears later in the client's list: `[Q7525, Q15966495, RU]` gives
-  Russian, `[Q7525, Q756294, UA]` Ukrainian.
+  Russian, `[Q7525, Q756294, UA]` Ukrainian. Places in Kosovo work the same way:
+  Prizren has the languages under Kosovo's law, and an alternative under Serbia's,
+  which `[Prizren, RS-KM, RS]` selects.
 
-`administered_by` describes who runs the authorities in fact, not who is entitled
-to the area. The data says nothing about which country a place is in, which also
+`under_law_of` names whose law gives the languages. It says nothing about who
+runs the authorities in fact, or who is entitled to the area.
+
+Kosovo has no code in ISO 3166-1. The dataset uses `XK`, a code that ISO leaves
+for user assignment, because the Unicode Consortium uses it in
+[CLDR](https://cldr.unicode.org/), and with it [ICU](https://icu.unicode.org/)
+and the many libraries built on CLDR data; the European Commission and others use
+it too. ISO 3166-2 lists the area under Serbia as `RS-KM`, which gives Serbia's
+law. Serbia's rule for minority languages depends on its latest census, which has
+not covered Kosovo since 2002, so the dataset applies it to Kosovo's census of
+2024, and says so in the notes. The data says nothing about which country a place is in, which also
 keeps the lookup file small: it holds only places whose languages differ from
 their surroundings. Both fields are only allowed on entries marked `disputed`.
 

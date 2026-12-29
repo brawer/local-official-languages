@@ -86,5 +86,15 @@ Q40811 Q31354462 -> ru ab  # Sukhumi, Abkhaz law
 Q79863 GE-SK GE -> ka-GE  # Tskhinvali, Georgian law
 Q79863 Q23427 -> os ru  # Tskhinvali, South Ossetian law
 Q1 GE-AJ GE -> ka-GE  # a village in Adjara
+Q2507200 XK -> sq-XK bs-XK tr-XK sr-XK  # Prizren, Kosovo's law
+Q2507200 RS-KM RS -> sq-RS sr-RS  # Prizren, Serbia's law
+Q794116 XK -> tr-XK sq-XK sr-XK  # Mamusha, Kosovo's law
+Q794116 RS-KM RS -> tr-RS sr-RS  # Mamusha, Serbia's law
+Q2048354 XK -> sr-XK sq-XK  # Leposavić, Kosovo's law
+Q2048354 RS-KM RS -> sr-RS  # Leposavić, Serbia's law
+Q2500688 RS-KM RS -> sr-RS sq-RS  # Zubin Potok, the same under both
+Q3625575 XK -> sq-XK sr-XK  # Prishtina, Kosovo's law
+Q3625575 RS-KM RS -> sq-RS sr-RS  # Prishtina, Serbia's law
+Q1 RS-VO RS -> sr-RS  # Vojvodina is not covered yet
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->
