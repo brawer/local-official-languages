@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from local_official_languages.yamlformat import format_source, unformatted
+from local_official_languages_tools.yamlformat import format_source, unformatted
 
 ROOT = Path(__file__).resolve().parent.parent
 

@@ -3,7 +3,7 @@
 
 from __future__ import annotations
 
-from local_official_languages.dataset import locate, merge_sources
+from local_official_languages_tools.dataset import locate, merge_sources
 
 WORLD = b"""countries:
   - code: CH

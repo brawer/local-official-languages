@@ -30,7 +30,7 @@ wheels = [
 ]
 
 [[package]]
-name = "local-official-languages"
+name = "local-official-languages-tools"
 version = "0.2.0"
 source = { editable = "." }
 dependencies = [

@@ -7,8 +7,8 @@ from pathlib import Path
 
 import pytest
 
-from local_official_languages.dataset import load_dataset
-from local_official_languages.validate import (
+from local_official_languages_tools.dataset import load_dataset
+from local_official_languages_tools.validate import (
     _minimize_tag,
     localize_tag,
     validate_dataset,

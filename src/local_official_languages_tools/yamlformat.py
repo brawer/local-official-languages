@@ -19,7 +19,7 @@ from typing import Any
 
 import yaml
 
-from local_official_languages.dataset import DATA_DIR, SECTIONS
+from local_official_languages_tools.dataset import DATA_DIR, SECTIONS
 
 # Longer text gets written in YAML's folded block style, wrapped to this width.
 LINE_WIDTH = 88

@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: MIT
 
 [project]
-name = "local-official-languages"
+name = "local-official-languages-tools"
 version = "0.2.0"
-description = "Add your description here"
+description = "Tools to validate and compile the local-official-languages dataset"
 readme = "README.md"
 authors = [
     { name = "Sascha Brawer", email = "sascha@brawer.ch" }
@@ -16,11 +16,11 @@ dependencies = [
 ]
 
 [project.scripts]
-lol-compile = "local_official_languages.compile:main"
-lol-format = "local_official_languages.yamlformat:main"
-lol-seed = "local_official_languages.seed:main"
-lol-validate = "local_official_languages.validate:main"
-lol-vendor-cldr = "local_official_languages.vendor_cldr:main"
+lol-compile = "local_official_languages_tools.compile:main"
+lol-format = "local_official_languages_tools.yamlformat:main"
+lol-seed = "local_official_languages_tools.seed:main"
+lol-validate = "local_official_languages_tools.validate:main"
+lol-vendor-cldr = "local_official_languages_tools.vendor_cldr:main"
 
 [dependency-groups]
 dev = [
