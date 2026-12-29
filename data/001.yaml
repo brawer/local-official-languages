@@ -794,6 +794,11 @@ countries:
     wikidata_id: Q217
     name: Moldova
     languages: [ro]
+    note: >-
+      Under Article 13 of the constitution, the state language is Romanian, written in
+      the Latin script; Law No. 52/2023 replaced "Moldovan" with "Romanian" throughout
+      Moldovan legislation. For Gagauzia and the left bank of the Dniester, see MD-GA
+      and MD-SN.
 
   - code: ME
     wikidata_id: Q236
@@ -1090,6 +1095,20 @@ countries:
       the Republic of Cyprus claims the whole island, see CY. Under Article 2 of its
       constitution, Turkish is the official language. Northern Cyprus has no ISO code,
       so the entry is keyed by its Wikidata ID.
+
+  - wikidata_id: Q907112
+    name: Transnistria
+    languages: [ru, ro-Cyrl, uk]
+    disputed: true
+    note: >-
+      The Pridnestrovian Moldavian Republic declared independence from Moldova in 1990
+      and is not recognised by any member state of the United Nations; Moldova considers
+      it part of its territory, see MD-SN. Under Article 12 of its constitution
+      (https://vspmr.org/about/constitution/), Moldovan, Russian and Ukrainian are
+      official languages on an equal footing, and under Article 6 of its law on
+      languages, Moldovan is written in the Cyrillic script. Russian comes first because
+      it is the most widely used; the order of Moldovan and Ukrainian is uncertain, and
+      issues are welcome at https://github.com/brawer/local-official-languages/issues.
 
   - code: QA
     wikidata_id: Q846

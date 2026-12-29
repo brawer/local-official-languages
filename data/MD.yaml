@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Transnistria is disputed. MD-SN gives the law of Moldova, which ISO 3166
+# follows; this implies no position on the dispute. For the law of the
+# self-declared Pridnestrovian Moldavian Republic, see Q907112 in 001.yaml, and
+# "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+subdivisions:
+  - code: MD-GA
+    country: MD
+    wikidata_id: Q164819
+    name: Gagauzia
+    languages: [ru, gag, ro]
+    note: >-
+      Under Article 3 of Law No. 344/1994 on the special legal status of Gagauzia
+      (https://www.legis.md/cautare/getResults?doc_id=155592&lang=ro), the official
+      languages of Gagauzia are Romanian, Gagauz and Russian. The law names Romanian
+      first; here Russian comes first because it is the most widely used language in
+      Gagauzia. If you know better data on the order, please file an issue at
+      https://github.com/brawer/local-official-languages/issues.
+
+  - code: MD-SN
+    country: MD
+    wikidata_id: Q648767
+    name: Administrative-Territorial Units of the Left Bank of the Dniester
+    languages: [ru, ro, uk]
+    disputed: true
+    note: >-
+      This entry gives Moldovan law. Under Article 6 of Law No. 173/2005 on the special
+      legal status of the localities on the left bank of the Dniester
+      (https://www.legis.md/cautare/getResults?doc_id=142463&lang=ro), the official
+      languages are Romanian in the Latin script, Ukrainian and Russian. Russian comes
+      first because it is the most widely used; the order of Romanian and Ukrainian is
+      uncertain, and issues are welcome at
+      https://github.com/brawer/local-official-languages/issues. The area is controlled
+      by the self-declared Pridnestrovian Moldavian Republic, whose law differs in the
+      script of Moldovan; see Q907112.

@@ -75,5 +75,11 @@ Q23681 -> tr  # Northern Cyprus
 CY -> el-CY tr-CY
 Q206760 Q23681 -> tr  # Kyrenia, Turkish Cypriot administration
 Q206760 CY-06 CY -> el-CY tr-CY  # Kyrenia, Republic of Cyprus
+Q132572 MD-SN MD -> ru-MD ro-MD uk-MD  # Tiraspol, Moldovan law
+Q132572 Q907112 -> ru ro-Cyrl uk  # Tiraspol, Transnistrian law
+Q192176 MD-BD MD -> ro-MD  # Bender, Moldovan law
+Q192176 Q907112 -> ru ro-Cyrl uk  # Bender, Transnistrian law
+Q241122 MD-GA MD -> ru-MD gag-MD ro-MD  # Comrat, Gagauzia
+Q1 MD-CU MD -> ro-MD  # a village elsewhere in Moldova
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->
