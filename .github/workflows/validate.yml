@@ -23,8 +23,8 @@ jobs:
 
       - name: Lint and check formatting
         run: |
-          uv run --locked --group dev ruff check src/ tests/
-          uv run --locked --group dev ruff format --check src/ tests/
+          uv run --locked --group dev ruff check src/ tests/ python/
+          uv run --locked --group dev ruff format --check src/ tests/ python/
 
       - name: Run unit tests
         run: uv run --locked --group dev pytest
@@ -89,3 +89,29 @@ jobs:
       - name: Build with the minimum supported Rust version
         working-directory: rust
         run: cargo +1.85 build --locked
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Generate the lookup inside the package
+        run: uv run --locked lol-compile
+
+      - name: Run tests
+        working-directory: python
+        run: uv run --isolated --python ${{ matrix.python }} --with pytest pytest
+
+      - name: Check types
+        working-directory: python
+        run: uvx mypy --strict --python-version 3.10 src
+
+      - name: Build the package
+        working-directory: python
+        run: uv build --out-dir dist

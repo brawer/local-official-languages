@@ -8,3 +8,5 @@ __pycache__
 /.pytest_cache/
 /rust/src/data.rs
 /rust/target/
+/python/src/local_official_languages/lookup.json
+/python/dist/
