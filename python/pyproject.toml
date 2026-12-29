@@ -3,7 +3,7 @@
 
 [project]
 name = "local-official-languages"
-version = "0.3.0"
+version = "0.4.0"
 description = "Official languages of countries, subdivisions and municipalities"
 readme = "README.md"
 authors = [
