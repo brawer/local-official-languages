@@ -18,9 +18,9 @@ municipalities where a regional language applies only locally, and so is Belgium
 Austria, Canada, Finland, Germany, Italy, Norway and Sweden are covered down to
 the municipalities with their own language rules. Moldova has its own entries for
 Gagauzia and Transnistria, Georgia for Abkhazia and South Ossetia, Kosovo for its
-municipalities with other official languages, and Western Sahara for the Sahrawi
-Republic, under the law of both sides. The subdivisions and municipalities of
-other countries are still missing.
+municipalities with other official languages, Western Sahara for the Sahrawi
+Republic, and Somalia for Somaliland, under the law of both sides. The
+subdivisions and municipalities of other countries are still missing.
 
 
 ## Usage
