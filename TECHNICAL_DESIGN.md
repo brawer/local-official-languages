@@ -261,10 +261,22 @@ The lookups in `tests/lookup-cases.txt` run in both the Python and the Rust
 tests, so the two implementations agree. release-please gives the crate the
 version of the dataset, so a data fix is also a new crate version.
 
-The release workflow publishes the crate to crates.io with
-[Trusted Publishing](https://crates.io/docs/trusted-publishing): crates.io accepts
-a short-lived token only from the `publish-crate` job of `release.yml`, running in
-the GitHub environment `release`, so the repository stores no crates.io token.
+The release workflow publishes the crate to crates.io and the Python package to
+PyPI with Trusted Publishing ([crates.io](https://crates.io/docs/trusted-publishing),
+[PyPI](https://docs.pypi.org/trusted-publishers/)): each registry accepts a
+short-lived token only from its job in `release.yml`, running in the GitHub
+environment `release`, which only runs on `main` may use. The repository stores no
+token for either registry. PyPI also gets a Sigstore attestation for each file.
+
+### Python package
+
+The package in `python/` contains the lookup JSON, which `lol-compile` copies
+into it, and loads it into two dictionaries on import, in about a millisecond.
+Wikidata IDs become integers, so `"Q1034"` and `1034` find the same place. A
+lookup takes 250–500 ns, depending on the Python version, and allocates no new
+lists: the result is a tuple shared by all calls. The package has no
+dependencies and supports Python 3.10 and later, which CI tests; the tooling
+itself needs a newer Python, but is never published.
 
 ### Python tooling
 

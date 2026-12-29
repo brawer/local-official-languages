@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from sparql import row
 
-from local_official_languages.world import load_countries, seed_world
+from local_official_languages_tools.world import load_countries, seed_world
 
 CLDR = {
     "subdivisions": {"AT": [], "CA": [], "GR": [], "WS": []},
@@ -102,8 +102,8 @@ def test_seed_world_writes_only_where_wikidata_and_cldr_agree(capsys):
 
 
 def test_queries_leave_out_sign_languages():
-    from local_official_languages.seed import COUNTRIES, build_queries
-    from local_official_languages.world import QUERY
+    from local_official_languages_tools.seed import COUNTRIES, build_queries
+    from local_official_languages_tools.world import QUERY
 
     sign = "?language wdt:P31/wdt:P279* wd:Q34228."
     assert sign in QUERY
@@ -169,7 +169,7 @@ def test_seed_world_keeps_refined_tags():
 
 
 def test_pick_tag():
-    from local_official_languages.world import pick_tag
+    from local_official_languages_tools.world import pick_tag
 
     # Greek has the IETF tag of the Hellenic family, but the ISO 639-1 code el.
     assert pick_tag({"grk"}, "el", "GR") == "el"
@@ -199,6 +199,6 @@ def test_seed_world_keeps_note():
 
 
 def test_query_leaves_out_claims_for_part_of_a_country():
-    from local_official_languages.world import QUERY
+    from local_official_languages_tools.world import QUERY
 
     assert "FILTER NOT EXISTS { ?claim pq:P518 ?part. }" in QUERY

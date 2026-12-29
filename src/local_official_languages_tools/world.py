@@ -20,7 +20,7 @@ from typing import Any
 
 import langcodes
 
-from local_official_languages.validate import _minimize_tag
+from local_official_languages_tools.validate import _minimize_tag
 
 ENTITY_PREFIX = "http://www.wikidata.org/entity/"
 

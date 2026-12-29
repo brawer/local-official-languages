@@ -16,8 +16,8 @@ from typing import Any
 
 import langcodes
 
-from local_official_languages.dataset import DATA_DIR, load_dataset, locate
-from local_official_languages.yamlformat import unformatted
+from local_official_languages_tools.dataset import DATA_DIR, load_dataset, locate
+from local_official_languages_tools.yamlformat import unformatted
 
 QID_RE = re.compile(r"^Q[1-9][0-9]*$")
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")

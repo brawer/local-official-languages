@@ -17,9 +17,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from local_official_languages.dataset import DATA_DIR, merge_sources, read_sources
-from local_official_languages.rustgen import rust_source
-from local_official_languages.validate import localize_tag
+from local_official_languages_tools.dataset import DATA_DIR, merge_sources, read_sources
+from local_official_languages_tools.rustgen import rust_source
+from local_official_languages_tools.validate import localize_tag
 
 CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 
@@ -437,6 +437,12 @@ def main() -> None:
         help="Output path for the compact lookup JSON.",
     )
     parser.add_argument(
+        "--out-python",
+        type=Path,
+        default=Path("python/src/local_official_languages/lookup.json"),
+        help="Output path for the lookup inside the Python package.",
+    )
+    parser.add_argument(
         "--out-rust",
         type=Path,
         default=Path("rust/src/data.rs"),
@@ -450,7 +456,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--dataset-version",
-        default=importlib.metadata.version("local-official-languages"),
+        default=importlib.metadata.version("local-official-languages-tools"),
         help="Dataset release version embedded in metadata and BOM; "
         "defaults to the version in pyproject.toml.",
     )
@@ -481,6 +487,8 @@ def main() -> None:
     ).encode("utf-8")
     args.out_lookup.parent.mkdir(parents=True, exist_ok=True)
     args.out_lookup.write_bytes(lookup_bytes)
+    args.out_python.parent.mkdir(parents=True, exist_ok=True)
+    args.out_python.write_bytes(lookup_bytes)
     args.out_rust.parent.mkdir(parents=True, exist_ok=True)
     args.out_rust.write_text(rust_source(lookup_obj), encoding="utf-8")
 
@@ -499,7 +507,8 @@ def main() -> None:
 
     print(
         f"Wrote {args.out_json} ({len(runtime_bytes)} bytes), "
-        f"{args.out_lookup} ({len(lookup_bytes)} bytes), {args.out_rust} and "
+        f"{args.out_lookup} ({len(lookup_bytes)} bytes), {args.out_python}, "
+        f"{args.out_rust} and "
         f"{args.out_bom} ({len(bom_bytes)} bytes)."
     )
 

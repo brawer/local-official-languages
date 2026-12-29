@@ -27,9 +27,9 @@ from typing import Any
 
 import yaml
 
-from local_official_languages import world
-from local_official_languages.dataset import WORLD
-from local_official_languages.yamlformat import format_section
+from local_official_languages_tools import world
+from local_official_languages_tools.dataset import WORLD
+from local_official_languages_tools.yamlformat import format_section
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 REPO_URL = "https://github.com/brawer/local-official-languages"

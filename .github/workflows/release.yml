@@ -6,8 +6,8 @@
 # Conventional Commits since the last release. Merging that PR tags the
 # release and creates it as a draft; the publish job then builds the dataset
 # at the tag, signs it with Sigstore, attaches it to the draft, and publishes
-# the release. Finally, the publish-crate job publishes the Rust crate to
-# crates.io. The release must stay a draft until then, because the
+# the release. Finally, the publish-crate and publish-pypi jobs publish the
+# Rust crate to crates.io and the Python package to PyPI. The release must stay a draft until then, because the
 # repository has immutable releases: a published release takes no more files.
 #
 # Actions are pinned by commit SHA, since this workflow handles the private
@@ -145,3 +145,40 @@ jobs:
         env:
           CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
         run: cargo publish --locked
+
+  publish-pypi:
+    needs: [release-please, publish]
+    if: ${{ needs.release-please.outputs.release_created == 'true' }}
+    runs-on: ubuntu-latest
+    # PyPI accepts uploads only from this workflow and this environment;
+    # see "Trusted Publishing" in TECHNICAL_DESIGN.md.
+    environment: release
+    permissions:
+      contents: read
+      id-token: write # to get a short-lived token from PyPI, and to sign
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.release-please.outputs.tag_name }}
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Generate the lookup inside the package
+        env:
+          VERSION: ${{ needs.release-please.outputs.version }}
+        run: |
+          uv run --locked lol-compile \
+            --dataset-version "$VERSION" \
+            --source-date-epoch "$(git log -1 --format=%ct)"
+
+      - name: Build the package
+        working-directory: python
+        run: uv build --out-dir dist
+
+      # Uploads with PEP 740 attestations, signed with Sigstore.
+      - name: Publish the package to PyPI
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: python/dist

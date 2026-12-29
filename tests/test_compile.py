@@ -11,9 +11,12 @@ from pathlib import Path
 
 import pytest
 
-from local_official_languages.compile import compile_lookup, compile_runtime_dataset
-from local_official_languages.dataset import load_dataset
-from local_official_languages.rustgen import rust_source
+from local_official_languages_tools.compile import (
+    compile_lookup,
+    compile_runtime_dataset,
+)
+from local_official_languages_tools.dataset import load_dataset
+from local_official_languages_tools.rustgen import rust_source
 
 ROOT = Path(__file__).resolve().parent.parent
 

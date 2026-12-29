@@ -99,6 +99,18 @@ usually means Spanish as used in Spain. Libraries such as
 [ICU](https://icu.unicode.org/) follow the CLDR parent locales for you.
 
 
+### Python
+
+The [`local-official-languages`](python/) package on PyPI has the data
+built in, and no dependencies:
+
+```python
+from local_official_languages import official_languages
+
+# Biel/Bienne (Q1034), a municipality in the canton of Bern, is bilingual.
+official_languages(["Q1034", "CH-BE", "CH"])  # ('de-CH', 'fr-CH')
+```
+
 ### Rust
 
 The [`local-official-languages`](rust/) crate has the data compiled in, for

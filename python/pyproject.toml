@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: MIT
+
+[project]
+name = "local-official-languages"
+version = "0.2.0"
+description = "Official languages of countries, subdivisions and municipalities"
+readme = "README.md"
+authors = [
+    { name = "Sascha Brawer", email = "sascha@brawer.ch" }
+]
+license = "MIT AND CC0-1.0"
+license-files = ["LICENSES/*.txt"]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["language", "locale", "i18n", "wikidata", "geography"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Internationalization",
+    "Topic :: Software Development :: Localization",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/brawer/local-official-languages"
+Issues = "https://github.com/brawer/local-official-languages/issues"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.15.0"]
+build-backend = "uv_build"
