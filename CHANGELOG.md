@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.4.0](https://github.com/brawer/local-official-languages/compare/v0.3.0...v0.4.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* model Kosovo under the law of both sides, renaming administered_by to under_law_of ([#82](https://github.com/brawer/local-official-languages/issues/82))
+
+### Features
+
+* **data:** add Abkhazia and South Ossetia under the law of both sides ([#81](https://github.com/brawer/local-official-languages/issues/81)) ([0a22564](https://github.com/brawer/local-official-languages/commit/0a22564127020ebd2e727f36c152a9f367f9ea4898d327ac95a63d77ffb8845f))
+* **data:** add Gagauzia, and Transnistria under the law of both sides ([#80](https://github.com/brawer/local-official-languages/issues/80)) ([0b78fe7](https://github.com/brawer/local-official-languages/commit/0b78fe7f19e96d5c21d9dfa0d09e8779f3e117f33e0c9bbcf834b4bf25767c95))
+* **data:** add the Sahrawi Republic, and Western Sahara under Moroccan law ([#83](https://github.com/brawer/local-official-languages/issues/83)) ([88ab2f4](https://github.com/brawer/local-official-languages/commit/88ab2f40fcc91bf97252997cb984d975ab62fe31062c51dcebb1909863a5b85f))
+* model Kosovo under the law of both sides, renaming administered_by to under_law_of ([#82](https://github.com/brawer/local-official-languages/issues/82)) ([e655c84](https://github.com/brawer/local-official-languages/commit/e655c845a69bdc7915b3f678ab3785956e4027be7c71dee5acafbf017efc4cde))
+
+
+### Documentation
+
+* point to the packages on PyPI and crates.io ([#78](https://github.com/brawer/local-official-languages/issues/78)) ([44d85d0](https://github.com/brawer/local-official-languages/commit/44d85d02b81548f6e1444e48cf7f2ff353554c7607bbe70af7801fd38c2ceb76))
+
 ## [0.3.0](https://github.com/brawer/local-official-languages/compare/v0.2.0...v0.3.0) (2026-12-29)
 
 
