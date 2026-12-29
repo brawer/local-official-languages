@@ -1151,6 +1151,19 @@ countries:
       official websites no longer offer it. Russian comes first because it is the most
       widely used language in Abkhazia.
 
+  - wikidata_id: Q34754
+    name: Somaliland
+    languages: [so, ar]
+    disputed: true
+    note: >-
+      Somaliland declared independence from Somalia in 1991; few states recognise it,
+      and Somalia considers it part of its territory, see SO. Under Article 6 of the
+      constitution of 2001 (http://www.somalilandlaw.com/somaliland_constitution.htm),
+      "the official language of the Republic of Somaliland is Somali and the second
+      language is Arabic"; as for Somalia, this dataset counts the second language as
+      official. English is widely used in government and education, but the constitution
+      only says that other languages shall be used when necessary.
+
   - wikidata_id: Q40362
     name: Sahrawi Arab Democratic Republic
     languages: [ar]
@@ -1287,6 +1300,13 @@ countries:
     wikidata_id: Q1045
     name: Somalia
     languages: [so, ar]
+    note: >-
+      Under Article 5 of the provisional constitution of 2012
+      (https://www.constituteproject.org/constitution/Somalia_2012), "the official
+      language of the Federal Republic of Somalia is Somali (Maay and Maxaa-tiri), and
+      Arabic is the second language"; this dataset counts the second language as
+      official. Somalia considers Somaliland, see Q34754, part of its regions such as
+      SO-WO and SO-AW; its law gives the same languages there.
 
   - code: SR
     wikidata_id: Q730

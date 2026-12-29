@@ -100,5 +100,7 @@ Q47837 MA-11 MA -> ar-MA zgh-MA  # Laayoune, Moroccan law
 Q47837 EH -> ar-EH  # Laayoune, in Western Sahara
 Q47837 EH MA -> ar-MA zgh-MA  # Laayoune, in Western Sahara under Moroccan law
 Q2360337 Q40362 -> ar  # Tifariti, Sahrawi law
+Q1 Q34754 -> so ar  # a place in Somaliland, its own law
+Q1 SO-WO SO -> so-SO ar-SO  # the same place, Somalia's law
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->
