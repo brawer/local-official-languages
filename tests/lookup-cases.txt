@@ -81,5 +81,10 @@ Q192176 MD-BD MD -> ro-MD  # Bender, Moldovan law
 Q192176 Q907112 -> ru ro-Cyrl uk  # Bender, Transnistrian law
 Q241122 MD-GA MD -> ru-MD gag-MD ro-MD  # Comrat, Gagauzia
 Q1 MD-CU MD -> ro-MD  # a village elsewhere in Moldova
+Q40811 GE-AB GE -> ab-GE ka-GE  # Sukhumi, Georgian law
+Q40811 Q31354462 -> ru ab  # Sukhumi, Abkhaz law
+Q79863 GE-SK GE -> ka-GE  # Tskhinvali, Georgian law
+Q79863 Q23427 -> os ru  # Tskhinvali, South Ossetian law
+Q1 GE-AJ GE -> ka-GE  # a village in Adjara
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->

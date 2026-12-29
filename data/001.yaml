@@ -471,6 +471,12 @@ countries:
     wikidata_id: Q230
     name: Georgia
     languages: [ka]
+    note: >-
+      Under Article 2 of the constitution, the official language is Georgian, and in the
+      Autonomous Republic of Abkhazia also Abkhaz; see GE-AB. Georgia has no subdivision
+      for South Ossetia, whose former autonomous region it abolished in 1990, so places
+      there get Georgian; for the law of the self-declared Republic of South Ossetia,
+      see Q23427.
 
   - code: GF
     wikidata_id: Q3769
@@ -1086,6 +1092,23 @@ countries:
     name: Paraguay
     languages: [es, gn]
 
+  - wikidata_id: Q23427
+    name: South Ossetia
+    languages: [os, ru]
+    disputed: true
+    note: >-
+      The Republic of South Ossetia declared independence from Georgia; it is recognised
+      by Russia and a few other states, while Georgia and most countries consider it
+      part of Georgia, where it falls into several regions such as GE-SK. Under Article
+      4 of its constitution
+      (https://presidentruo.org/konstitucziya-osnovnoj-zakon-respubliki-yuzhnaya-osetiya/),
+      Ossetian and Russian are state languages, and Georgian is also official in places
+      where citizens of Georgian nationality live compactly, mainly the Akhalgori
+      district; the constitution does not name those places, so they are not listed
+      here. Ossetian comes first because most people speak it, but Russian is known
+      almost universally; if you know better data on the order, please file an issue at
+      https://github.com/brawer/local-official-languages/issues.
+
   - wikidata_id: Q23681
     name: Northern Cyprus
     languages: [tr]
@@ -1095,6 +1118,19 @@ countries:
       the Republic of Cyprus claims the whole island, see CY. Under Article 2 of its
       constitution, Turkish is the official language. Northern Cyprus has no ISO code,
       so the entry is keyed by its Wikidata ID.
+
+  - wikidata_id: Q31354462
+    name: Republic of Abkhazia
+    languages: [ru, ab]
+    disputed: true
+    note: >-
+      The Republic of Abkhazia declared independence from Georgia; it is recognised by
+      Russia and a few other states, while Georgia and most countries consider it part
+      of Georgia, see GE-AB. Under Article 6 of its constitution of 1994, Abkhaz is the
+      state language, and Russian, along with Abkhaz, is recognised as a language of
+      state and other institutions. We found the text only in secondary sources, as the
+      official websites no longer offer it. Russian comes first because it is the most
+      widely used language in Abkhazia.
 
   - wikidata_id: Q907112
     name: Transnistria

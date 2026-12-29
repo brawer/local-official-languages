@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Abkhazia and South Ossetia are disputed. GE-AB gives the law of Georgia,
+# which ISO 3166 follows; this implies no position on the dispute. For the law
+# of the self-declared Republic of Abkhazia and Republic of South Ossetia, see
+# Q31354462 and Q23427 in 001.yaml, and "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+subdivisions:
+  - code: GE-AB
+    country: GE
+    wikidata_id: Q2914461
+    name: Autonomous Republic of Abkhazia
+    languages: [ab, ka]
+    disputed: true
+    note: >-
+      This entry gives Georgian law. Under Article 2 of the Constitution of Georgia
+      (https://matsne.gov.ge/en/document/view/30346), the official language is Georgian,
+      and in the Autonomous Republic of Abkhazia also Abkhaz; Article 1 of the
+      Constitution of the Autonomous Republic of Abkhazia
+      (https://matsne.gov.ge/en/document/view/4716521) says the same. Abkhaz comes first
+      because it has more speakers in Abkhazia. The area is controlled by the
+      self-declared Republic of Abkhazia; see Q31354462.
