@@ -307,7 +307,7 @@ def disputed_city(**extra):
 
 def test_accepts_alternatives(cldr_ref):
     data = disputed_city(
-        disputed=True, alternatives=[{"administered_by": "RU", "languages": ["ru"]}]
+        disputed=True, alternatives=[{"under_law_of": "RU", "languages": ["ru"]}]
     )
     assert validate_dataset(data, cldr_ref) == []
 
@@ -316,28 +316,27 @@ def test_accepts_alternatives(cldr_ref):
     ("extra", "error"),
     [
         (
-            {"alternatives": [{"administered_by": "RU", "languages": ["ru"]}]},
+            {"alternatives": [{"under_law_of": "RU", "languages": ["ru"]}]},
             "subdivisions[0].alternatives: only for entries marked disputed",
         ),
         (
             {
                 "disputed": True,
-                "alternatives": [{"administered_by": "UA", "languages": ["uk"]}],
+                "alternatives": [{"under_law_of": "UA", "languages": ["uk"]}],
             },
-            "subdivisions[0].alternatives[0].administered_by: 'UA' is already the "
+            "subdivisions[0].alternatives[0].under_law_of: 'UA' is already the "
             "entry's country",
         ),
         (
             {
                 "disputed": True,
-                "alternatives": [{"administered_by": "XX", "languages": ["ru"]}],
+                "alternatives": [{"under_law_of": "XX", "languages": ["ru"]}],
             },
-            "subdivisions[0].alternatives[0].administered_by: 'XX' must be a "
-            "country code",
+            "subdivisions[0].alternatives[0].under_law_of: 'XX' must be a country code",
         ),
         (
-            {"administered_by": "RU"},
-            "subdivisions[0].administered_by: only for entries marked disputed",
+            {"under_law_of": "RU"},
+            "subdivisions[0].under_law_of: only for entries marked disputed",
         ),
     ],
 )

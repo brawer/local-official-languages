@@ -127,14 +127,14 @@ def sevastopol(**alt):
                 "name": "Sevastopol",
                 "languages": ["uk"],
                 "disputed": True,
-                "alternatives": [{"administered_by": "RU", "languages": ["ru"], **alt}],
+                "alternatives": [{"under_law_of": "RU", "languages": ["ru"], **alt}],
             },
             {
                 "wikidata_id": "Q15966495",
                 "name": "Republic of Crimea",
                 "languages": ["ru", "uk", "crh"],
                 "disputed": True,
-                "administered_by": "RU",
+                "under_law_of": "RU",
             },
         ],
     }
@@ -144,9 +144,9 @@ def test_disputed_area_without_code(cldr_ref):
     out = compile_runtime_dataset(sevastopol(), cldr_ref, "0.0.0")
     crimea = out["subdivisions"]["Q15966495"]
     assert crimea["languages"] == ["ru-RU", "uk-RU", "crh-RU"]
-    assert crimea["administered_by"] == "RU"
+    assert crimea["under_law_of"] == "RU"
     assert out["subdivisions"]["UA-40"]["alternatives"] == [
-        {"administered_by": "RU", "languages": ["ru-RU"], "child_default": []}
+        {"under_law_of": "RU", "languages": ["ru-RU"], "child_default": []}
     ]
 
 

@@ -50,12 +50,12 @@ def test_formats_nested_list_of_mappings_as_block():
     source = (
         "subdivisions:\n"
         "  - code: UA-40\n"
-        "    alternatives: [{administered_by: RU, languages: [ru]}]\n"
+        "    alternatives: [{under_law_of: RU, languages: [ru]}]\n"
     )
     assert format_source(source) == (
         "subdivisions:\n"
         "  - code: UA-40\n"
         "    alternatives:\n"
-        "      - administered_by: RU\n"
+        "      - under_law_of: RU\n"
         "        languages: [ru]\n"
     )

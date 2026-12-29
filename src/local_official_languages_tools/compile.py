@@ -69,20 +69,20 @@ def _key(entry: dict[str, Any]) -> str:
 def _disputed(entry: dict[str, Any]) -> dict[str, Any]:
     if not entry.get("disputed"):
         return {}
-    admin = entry.get("administered_by")
+    admin = entry.get("under_law_of")
     alternatives = [
         {
-            "administered_by": alt["administered_by"],
-            "languages": _localize(alt["languages"], alt["administered_by"]),
+            "under_law_of": alt["under_law_of"],
+            "languages": _localize(alt["languages"], alt["under_law_of"]),
             "child_default": _localize(
-                alt.get("child_default", []), alt["administered_by"]
+                alt.get("child_default", []), alt["under_law_of"]
             ),
         }
         for alt in entry.get("alternatives", [])
     ]
     return {
         "disputed": True,
-        **({"administered_by": admin} if admin else {}),
+        **({"under_law_of": admin} if admin else {}),
         **({"alternatives": alternatives} if alternatives else {}),
     }
 
@@ -98,7 +98,7 @@ def compile_runtime_dataset(
 
     countries_by_code: dict[str, dict[str, Any]] = {}
     for entry in sorted(countries_list, key=_key):
-        region = entry.get("code") or entry.get("administered_by")
+        region = entry.get("code") or entry.get("under_law_of")
         countries_by_code[_key(entry)] = {
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
@@ -110,7 +110,7 @@ def compile_runtime_dataset(
 
     subdivisions_by_code: dict[str, dict[str, Any]] = {}
     for entry in sorted(subdivisions_list, key=_key):
-        region = entry.get("country") or entry.get("administered_by")
+        region = entry.get("country") or entry.get("under_law_of")
         subdivisions_by_code[_key(entry)] = {
             "country": entry.get("country"),
             "wikidata_id": entry["wikidata_id"],
@@ -173,7 +173,7 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
 
     def alternatives(place: dict[str, Any], own_is_default: bool) -> dict[str, Pair]:
         return {
-            alt["administered_by"]: (
+            alt["under_law_of"]: (
                 alt["languages"],
                 alt["languages"] if own_is_default else _default(alt),
             )

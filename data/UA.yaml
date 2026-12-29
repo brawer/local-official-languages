@@ -30,7 +30,7 @@ subdivisions:
     languages: [uk]
     disputed: true
     alternatives:
-      - administered_by: RU
+      - under_law_of: RU
         languages: [ru]
         note: >-
           Under Russian administration, Sevastopol is a federal city. Its charter of
@@ -50,7 +50,7 @@ subdivisions:
     languages: [ru, uk, crh]
     cldr_disagreements: [crh]
     disputed: true
-    administered_by: RU
+    under_law_of: RU
     note: >-
       The Republic of Crimea was set up by Russia after it annexed Crimea in 2014; UN
       General Assembly Resolution 68/262 affirms the territorial integrity of Ukraine.
