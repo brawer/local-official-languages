@@ -73,14 +73,12 @@ def test_example_lookup(lookup, place, expected):
 def test_readme_matches_example(lookup):
     """The calls shown in README.md give the answers it shows."""
     readme = (ROOT / "README.md").read_text("utf-8")
-    calls = re.findall(
-        r"^official_languages\(lookup, (\[.*?\])\)\s*# .*?: (.*)$", readme, re.M
-    )
+    calls = re.findall(r"^official_languages\((\[.*?\])\)\s*# .*?: (.*)$", readme, re.M)
     assert calls, "README shows no lookup"
     example = _load_example()
     for place, expected in calls:
         got = example.official_languages(lookup, ast.literal_eval(place))
-        assert repr(got) == expected
+        assert repr(tuple(got)) == expected
 
 
 def test_lookup_leaves_out_municipalities_with_the_default(data, cldr_ref):

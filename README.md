@@ -21,33 +21,53 @@ subdivisions and municipalities of other countries are still missing.
 
 ## Usage
 
-Build the dataset with [uv](https://docs.astral.sh/uv/):
+Install the package for your language. Each one has the data built in, so you
+don't need to build anything:
 
-```sh
-uv run lol-compile
-```
+- **Python:** [`local-official-languages` on PyPI](https://pypi.org/project/local-official-languages/),
+  for Python 3.10 and later, with no dependencies:
+  `pip install local-official-languages` or `uv add local-official-languages`.
+- **Rust:** [`local-official-languages` on crates.io](https://crates.io/crates/local-official-languages),
+  with no dependencies and no standard library needed, for lookups of about ten
+  nanoseconds that allocate nothing: `cargo add local-official-languages`.
+  See the [documentation on docs.rs](https://docs.rs/local-official-languages).
+- **Other languages:** download the data files from the
+  [latest release](https://github.com/brawer/local-official-languages/releases/latest).
+  `local-official-languages.lookup.json` is a compact file for looking up
+  places, about 30 KB, and [examples/lookup.py](examples/lookup.py) shows in a
+  few lines how to use it. `local-official-languages.json` has the complete
+  data, with names and Wikidata IDs, and `local-official-languages.cdx.json` is
+  a bill of materials.
 
-This writes three files to `dist/`:
-
-- `local-official-languages.json`: the complete data, with names and Wikidata IDs.
-- `local-official-languages.lookup.json`: a compact file for looking up places.
-- `local-official-languages.cdx.json`: a bill of materials.
+All of them have the same version as the dataset, and come from the same
+release workflow.
 
 To find the official languages of a place, pass it together with the areas that
-contain it, from the finest to the coarsest, as Wikidata IDs or ISO 3166 codes.
-Clients with OpenStreetMap data can take them from the `wikidata` and
-`ISO3166-2` tags of the boundaries around a point:
+contain it, from the innermost to the outermost, as Wikidata IDs or ISO 3166
+codes. Clients with OpenStreetMap data can take them from the `wikidata` and
+`ISO3166-2` tags of the boundaries around a point. In Python:
 
 ```python
-official_languages(lookup, ["Q1034", "CH-BE", "CH"])  # Biel/Bienne: ['de-CH', 'fr-CH']
-official_languages(lookup, ["Q67849", "CH-BE", "CH"])  # Pieterlen: ['de-CH']
-official_languages(lookup, ["Q67016", "CH-BE", "CH"])  # Orvin: ['fr-CH']
+from local_official_languages import official_languages
+
+official_languages(["Q1034", "CH-BE", "CH"])  # Biel/Bienne: ('de-CH', 'fr-CH')
+official_languages(["Q67849", "CH-BE", "CH"])  # Pieterlen: ('de-CH',)
+official_languages(["Q67016", "CH-BE", "CH"])  # Orvin: ('fr-CH',)
+```
+
+And in Rust:
+
+```rust
+use local_official_languages::{official_languages, IsoCode, Place};
+
+const CH_BE: Place = Place::Iso(IsoCode::parse("CH-BE").unwrap());
+const CH: Place = Place::Iso(IsoCode::parse("CH").unwrap());
+
+official_languages(&[Place::Wikidata(1034), CH_BE, CH]) // Biel/Bienne: ["de-CH", "fr-CH"]
 ```
 
 These three are neighbours in the canton of Bern. Biel/Bienne is bilingual,
 Pieterlen uses German like most of the canton, and Orvin uses French.
-[examples/lookup.py](examples/lookup.py) implements the lookup in a few lines,
-with comments that explain the lookup file.
 
 Municipalities are only listed if their languages differ from the default. The
 default for a subdivision or country is its `child_default` or, if that is empty,
@@ -99,29 +119,6 @@ usually means Spanish as used in Spain. Libraries such as
 [ICU](https://icu.unicode.org/) follow the CLDR parent locales for you.
 
 
-### Python
-
-The [`local-official-languages`](python/) package on PyPI has the data
-built in, and no dependencies:
-
-```python
-from local_official_languages import official_languages
-
-# Biel/Bienne (Q1034), a municipality in the canton of Bern, is bilingual.
-official_languages(["Q1034", "CH-BE", "CH"])  # ('de-CH', 'fr-CH')
-```
-
-### Rust
-
-The [`local-official-languages`](rust/) crate has the data compiled in, for
-lookups of about ten nanoseconds that allocate nothing:
-
-```rust
-// Biel/Bienne (Q1034), a municipality in the canton of Bern, is bilingual.
-official_languages(&[Place::Wikidata(1034), CH_BE, CH]) // ["de-CH", "fr-CH"]
-```
-
-
 ### Verifying a download
 
 Each release on GitHub carries the three files, signed with
@@ -131,6 +128,24 @@ that a file is unchanged and comes from this repository:
 ```sh
 gh attestation verify local-official-languages.lookup.json --repo brawer/local-official-languages
 ```
+
+The packages on PyPI and crates.io are published by the same workflow, with
+[Trusted Publishing](https://docs.pypi.org/trusted-publishers/), so no
+long-lived token can publish them. PyPI shows the Sigstore attestation of each
+file on the package page.
+
+### Building from source
+
+Contributors who change the data or the code build everything with
+[uv](https://docs.astral.sh/uv/):
+
+```sh
+uv run lol-compile
+```
+
+This writes the three data files to `dist/`, and the data inside the Python
+package (`python/`) and the Rust crate (`rust/`). See
+[TECHNICAL_DESIGN.md](TECHNICAL_DESIGN.md) for how the pieces fit together.
 
 
 ## How languages are modelled
