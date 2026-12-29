@@ -95,7 +95,12 @@ Q2048354 RS-KM RS -> sr-RS  # Leposavić, Serbia's law
 Q2500688 RS-KM RS -> sr-RS sq-RS  # Zubin Potok, the same under both
 Q3625575 XK -> sq-XK sr-XK  # Prishtina, Kosovo's law
 Q3625575 RS-KM RS -> sq-RS sr-RS  # Prishtina, Serbia's law
-Q1 RS-VO RS -> sr-RS  # Vojvodina is not covered yet
+RS-VO RS -> sr-RS hu-RS sk-RS hr-RS ro-RS rue-RS  # Vojvodina's provincial bodies
+Q1 RS-VO RS -> sr-RS  # an unknown municipality in Vojvodina
+Q1041949 RS-VO RS -> sr-RS hu-RS hr-RS  # Subotica
+Q924735 RS-VO RS -> sk-RS sr-RS  # Bački Petrovac: Slovak first
+Q1811772 RS-VO RS -> hu-RS sr-RS sr-ME  # Mali Iđoš: Montenegrin as sr-ME
+Q1041943 RS-VO RS -> sr-RS  # Pančevo: other languages only in some villages
 Q47837 MA-11 MA -> ar-MA zgh-MA  # Laayoune, Moroccan law
 Q47837 EH -> ar-EH  # Laayoune, in Western Sahara
 Q47837 EH MA -> ar-MA zgh-MA  # Laayoune, in Western Sahara under Moroccan law

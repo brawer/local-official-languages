@@ -28,3 +28,580 @@ subdivisions:
       an alternative for RS. This is our reading of the rule, not a decision of Serbian
       authorities; issues are welcome at
       https://github.com/brawer/local-official-languages/issues.
+
+  - code: RS-VO
+    country: RS
+    wikidata_id: Q44749
+    name: Vojvodina
+    languages: [sr, hu, sk, hr, ro, rue]
+    child_default: [sr]
+    cldr_disagreements: [rue]
+    note: >-
+      Under Article 24 of the Statute of Vojvodina
+      (https://www.skupstinavojvodine.gov.rs/Strana.aspx?s=statut&j=SRL), Hungarian,
+      Slovak, Croatian, Romanian and Rusyn are in equal official use with Serbian in the
+      bodies of the province. Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 68.4% Serbs, 10.5%
+      Hungarians, 2.3% Slovaks, 1.9% Croats, 1.1% Romanians, 0.6% Rusyns. In the
+      municipalities, Serbian is official everywhere, and their statutes add other
+      languages; see the municipalities below.
+
+municipalities:
+  - wikidata_id: Q482146
+    name: Ada
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 18.3% Serbs, 72.7%
+      Hungarians.
+
+  - wikidata_id: Q590106
+    name: Alibunar
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, ro, sk]
+    note: >-
+      Under the statute of the municipality, Slovak and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 58.5% Serbs, 3.9%
+      Slovaks, 23.3% Romanians.
+
+  - wikidata_id: Q773371
+    name: Apatin
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the municipality
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Hungarian in
+      Kupusina and Svilojevo; Croatian in Sonta. This dataset has no level below the
+      municipality, so they are not listed.
+
+  - wikidata_id: Q852570
+    name: Bač
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, sk, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian and Slovak are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 45.6% Serbs, 5.5%
+      Hungarians, 19.8% Slovaks. In addition, some languages are in official use only in
+      certain settlements: Croatian in Bođani and Plavna; Romani in Vajska. This dataset
+      has no level below the municipality, so they are not listed.
+
+  - wikidata_id: Q855709
+    name: Bačka Palanka
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, sk]
+    note: >-
+      Under the statute of the municipality, Slovak is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 78.8% Serbs, 8.3%
+      Slovaks.
+
+  - wikidata_id: Q2661603
+    name: Bačka Topola
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr, rue, sk]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Hungarian, Slovak and Rusyn are in official
+      use throughout its territory besides Serbian, according to the provincial report
+      of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 31.2% Serbs, 55.7%
+      Hungarians, 0.3% Slovaks, 0.5% Rusyns.
+
+  - wikidata_id: Q924735
+    name: Bački Petrovac
+    country: RS
+    subdivision: RS-VO
+    languages: [sk, sr]
+    note: >-
+      Under the statute of the municipality, Slovak is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 28.0% Serbs, 60.6%
+      Slovaks.
+
+  - wikidata_id: Q914484
+    name: Bela Crkva
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, ro, hu, cs]
+    cldr_disagreements: [cs]
+    note: >-
+      Under the statute of the municipality, Hungarian, Romanian and Czech are in
+      official use throughout its territory besides Serbian, according to the provincial
+      report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 75.2% Serbs, 1.9%
+      Hungarians, 4.0% Romanians. The census does not count Czechs separately, so Czech
+      comes last.
+
+  - wikidata_id: Q792224
+    name: Beočin
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the municipality
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Slovak in Lug.
+      This dataset has no level below the municipality, so they are not listed.
+
+  - wikidata_id: Q855695
+    name: Bečej
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 42.4% Serbs, 40.7%
+      Hungarians.
+
+  - wikidata_id: Q876197
+    name: Čoka
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 40.6% Serbs, 44.8%
+      Hungarians.
+
+  - wikidata_id: Q740472
+    name: Inđija
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the municipality
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Hungarian in
+      Maradik; Slovak in Slankamenački Vinogradi; Croatian in Stari Slankamen. This
+      dataset has no level below the municipality, so they are not listed.
+
+  - wikidata_id: Q2041648
+    name: Irig
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the municipality
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Hungarian in
+      Dobrodol and Šatrinci. This dataset has no level below the municipality, so they
+      are not listed.
+
+  - wikidata_id: Q614614
+    name: Kanjiža
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 7.2% Serbs, 83.1%
+      Hungarians.
+
+  - wikidata_id: Q914430
+    name: Kikinda
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the city
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Hungarian in
+      Banatska Topola, Kikinda, Rusko Selo and Sajan. This dataset has no level below
+      the municipality, so they are not listed.
+
+  - wikidata_id: Q613179
+    name: Kovačica
+    country: RS
+    subdivision: RS-VO
+    languages: [sk, sr, hu, ro]
+    note: >-
+      Under the statute of the municipality, Hungarian, Slovak and Romanian are in
+      official use throughout its territory besides Serbian, according to the provincial
+      report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 34.2% Serbs, 7.5%
+      Hungarians, 41.0% Slovaks, 5.7% Romanians.
+
+  - wikidata_id: Q1041926
+    name: Kovin
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, ro]
+    note: >-
+      Under the statute of the municipality, Hungarian and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 76.9% Serbs, 6.3%
+      Hungarians, 2.8% Romanians.
+
+  - wikidata_id: Q2985970
+    name: Kula
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, rue, hu]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Hungarian and Rusyn are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 62.4% Serbs, 7.5%
+      Hungarians, 10.1% Rusyns.
+
+  - wikidata_id: Q1811772
+    name: Mali Iđoš
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr, sr-ME]
+    note: >-
+      Under the statute of the municipality, Hungarian and Montenegrin are in official
+      use throughout its territory besides Serbian, according to the provincial report
+      of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 23.2% Serbs, 51.8%
+      Hungarians, 12.3% Montenegrins. CLDR treats Montenegrin as Serbian as used in
+      Montenegro, so it is given as sr-ME rather than cnr.
+
+  - wikidata_id: Q914410
+    name: Nova Crnja
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 67.3% Serbs, 15.3%
+      Hungarians.
+
+  - wikidata_id: Q914463
+    name: Novi Bečej
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 68.4% Serbs, 14.7%
+      Hungarians.
+
+  - wikidata_id: Q914451
+    name: Novi Kneževac
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 58.0% Serbs, 22.7%
+      Hungarians.
+
+  - wikidata_id: Q16084152
+    name: Novi Sad
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, sk, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the city, Hungarian, Slovak and Rusyn are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 78.4% Serbs, 2.7%
+      Hungarians, 1.5% Slovaks, 0.5% Rusyns.
+
+  - wikidata_id: Q657427
+    name: Odžaci
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, sk]
+    note: >-
+      Under the statute of the municipality, Hungarian and Slovak are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 82.5% Serbs, 3.1%
+      Hungarians, 2.7% Slovaks.
+
+  - wikidata_id: Q1041943
+    name: Pančevo
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the city
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Hungarian in
+      Vojlovica and Ivanovo; Romanian in Banatsko Novo Selo; Macedonian in Jabuka and
+      Kačarevo; Bulgarian in Ivanovo. This dataset has no level below the municipality,
+      so they are not listed.
+
+  - wikidata_id: Q917286
+    name: Plandište
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, mk, ro, sk]
+    cldr_disagreements: [mk]
+    note: >-
+      Under the statute of the municipality, Hungarian, Slovak, Romanian and Macedonian
+      are in official use throughout its territory besides Serbian, according to the
+      provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 58.0% Serbs, 10.2%
+      Hungarians, 4.8% Slovaks, 6.5% Romanians, 7.7% Macedonians.
+
+  - wikidata_id: Q917716
+    name: Senta
+    country: RS
+    subdivision: RS-VO
+    languages: [hu, sr]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 11.7% Serbs, 75.7%
+      Hungarians.
+
+  - wikidata_id: Q915045
+    name: Sečanj
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, ro]
+    note: >-
+      Under the statute of the municipality, Hungarian and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 68.8% Serbs, 10.8%
+      Hungarians, 3.8% Romanians.
+
+  - wikidata_id: Q1030629
+    name: Sombor
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the city, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 63.7% Serbs, 9.2%
+      Hungarians. In addition, some languages are in official use only in certain
+      settlements: Croatian in Bački Breg, Bački Monoštor and Svetozar Miletić. This
+      dataset has no level below the municipality, so they are not listed.
+
+  - wikidata_id: Q432320
+    name: Srbobran
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 67.7% Serbs, 18.2%
+      Hungarians.
+
+  - wikidata_id: Q647005
+    name: Sremska Mitrovica
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the city
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Slovak in Stara
+      Bingula; Rusyn in Stara Bingula; Croatian in Stara Bingula. This dataset has no
+      level below the municipality, so they are not listed.
+
+  - wikidata_id: Q1345447
+    name: Stara Pazova
+    country: RS
+    subdivision: RS-VO
+    languages: [sr]
+    note: >-
+      Only Serbian is in official use throughout the municipality
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
+      some languages are in official use only in certain settlements: Slovak in Stara
+      Pazova. This dataset has no level below the municipality, so they are not listed.
+
+  - wikidata_id: Q1041949
+    name: Subotica
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, hr]
+    note: >-
+      Under the statute of the city, Hungarian and Croatian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 30.8% Serbs, 30.0%
+      Hungarians, 8.4% Croats. Bunjevac is also in official use since 2021, although
+      Bunjevci are 7.3% of the population; it has no language code, so it is not listed.
+
+  - wikidata_id: Q919619
+    name: Šid
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, sk, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Slovak and Rusyn are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 79.4% Serbs, 5.4%
+      Slovaks, 3.0% Rusyns. In addition, some languages are in official use only in
+      certain settlements: Croatian in Sot, Ljuba and Batrovci. This dataset has no
+      level below the municipality, so they are not listed.
+
+  - wikidata_id: Q855670
+    name: Temerin
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 69.8% Serbs, 21.7%
+      Hungarians.
+
+  - wikidata_id: Q855640
+    name: Titel
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 85.7% Serbs, 4.4%
+      Hungarians.
+
+  - wikidata_id: Q855687
+    name: Vrbas
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, rue, hu]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Hungarian and Rusyn are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 62.1% Serbs, 5.3%
+      Hungarians, 7.7% Rusyns.
+
+  - wikidata_id: Q917740
+    name: Vršac
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, ro, hu]
+    note: >-
+      Under the statute of the city, Hungarian and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 72.1% Serbs, 3.5%
+      Hungarians, 9.2% Romanians.
+
+  - wikidata_id: Q655019
+    name: Zrenjanin
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, ro, sk]
+    note: >-
+      Under the statute of the city, Hungarian, Slovak and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 76.7% Serbs, 7.7%
+      Hungarians, 1.4% Slovaks, 1.6% Romanians.
+
+  - wikidata_id: Q897234
+    name: Žabalj
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Rusyn is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 82.6% Serbs, 4.1%
+      Rusyns.
+
+  - wikidata_id: Q250352
+    name: Žitište
+    country: RS
+    subdivision: RS-VO
+    languages: [sr, hu, ro]
+    note: >-
+      Under the statute of the municipality, Hungarian and Romanian are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 62.7% Serbs, 17.0%
+      Hungarians, 8.2% Romanians.
