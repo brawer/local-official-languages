@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/brawer/local-official-languages/compare/v0.1.1...v0.2.0) (2026-12-29)
+
+
+### Features
+
+* add a Rust crate with the data compiled in ([#72](https://github.com/brawer/local-official-languages/issues/72)) ([c84dd7e](https://github.com/brawer/local-official-languages/commit/c84dd7e7bd926afba216ed7f8afee2caef282d07b4b598b9605f0fcd129954c2))
+
 ## [0.1.1](https://github.com/brawer/local-official-languages/compare/v0.1.0...v0.1.1) (2026-12-28)
 
 
