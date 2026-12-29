@@ -400,6 +400,23 @@ countries:
     wikidata_id: Q6250
     name: Western Sahara
     languages: [ar]
+    disputed: true
+    alternatives:
+      - under_law_of: MA
+        languages: [ar, zgh]
+        note: >-
+          Under Article 5 of the Moroccan constitution of 2011, Arabic and Amazigh are
+          the official languages. Morocco considers Western Sahara part of its southern
+          regions, such as MA-11 and MA-12.
+    note: >-
+      The United Nations lists Western Sahara as a non-self-governing territory. Morocco
+      administers most of it and considers it part of Morocco; the Sahrawi Arab
+      Democratic Republic, see Q40362, claims all of it and controls the area east of
+      the Moroccan sand wall. Arabic is official under the law of both sides, so this
+      entry gives Arabic, and an alternative gives Moroccan law, which also makes
+      Amazigh official. Spanish and Hassaniya Arabic are widely used, but official under
+      neither side's law; Morocco's constitution protects Hassaniya as part of Moroccan
+      culture.
 
   - code: ER
     wikidata_id: Q986
@@ -790,6 +807,8 @@ countries:
     note: >-
       Article 5 of the constitution of 2011 makes Arabic and Amazigh the official
       languages. Amazigh is given in its standard form, Standard Moroccan Tamazight.
+      Morocco considers Western Sahara part of its southern regions, such as MA-11 and
+      MA-12; see EH.
 
   - code: MC
     wikidata_id: Q235
@@ -1131,6 +1150,19 @@ countries:
       state and other institutions. We found the text only in secondary sources, as the
       official websites no longer offer it. Russian comes first because it is the most
       widely used language in Abkhazia.
+
+  - wikidata_id: Q40362
+    name: Sahrawi Arab Democratic Republic
+    languages: [ar]
+    disputed: true
+    note: >-
+      The Sahrawi Arab Democratic Republic, proclaimed by the Polisario Front in 1976,
+      claims Western Sahara, see EH, and is recognised by a number of states and the
+      African Union. Under Article 3 of its constitution, Arabic is the official
+      national language; the text cited here is the version of 1999
+      (https://aceproject.org/ero-en/regions/africa/EH/sahara-occidental-constitution-de-la-republique-1/at_download/file),
+      and later versions keep the article. Spanish is widely used, but the constitution
+      does not mention it.
 
   - wikidata_id: Q907112
     name: Transnistria

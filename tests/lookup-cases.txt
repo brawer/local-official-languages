@@ -96,5 +96,9 @@ Q2500688 RS-KM RS -> sr-RS sq-RS  # Zubin Potok, the same under both
 Q3625575 XK -> sq-XK sr-XK  # Prishtina, Kosovo's law
 Q3625575 RS-KM RS -> sq-RS sr-RS  # Prishtina, Serbia's law
 Q1 RS-VO RS -> sr-RS  # Vojvodina is not covered yet
+Q47837 MA-11 MA -> ar-MA zgh-MA  # Laayoune, Moroccan law
+Q47837 EH -> ar-EH  # Laayoune, in Western Sahara
+Q47837 EH MA -> ar-MA zgh-MA  # Laayoune, in Western Sahara under Moroccan law
+Q2360337 Q40362 -> ar  # Tifariti, Sahrawi law
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->
