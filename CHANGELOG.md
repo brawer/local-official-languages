@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/brawer/local-official-languages/compare/v0.2.0...v0.3.0) (2026-12-29)
+
+
+### Features
+
+* add a Python package with the data built in ([#76](https://github.com/brawer/local-official-languages/issues/76)) ([662322d](https://github.com/brawer/local-official-languages/commit/662322d1676be12d8fc7adae3e7618586bd5c305797b4aa8297c64c831f47988))
+
 ## [0.2.0](https://github.com/brawer/local-official-languages/compare/v0.1.1...v0.2.0) (2026-12-29)
 
 

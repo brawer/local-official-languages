@@ -3,7 +3,7 @@
 
 [project]
 name = "local-official-languages-tools"
-version = "0.2.0"
+version = "0.3.0"
 description = "Tools to validate and compile the local-official-languages dataset"
 readme = "README.md"
 authors = [
