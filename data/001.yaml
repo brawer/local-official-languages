@@ -1299,14 +1299,18 @@ countries:
   - code: SO
     wikidata_id: Q1045
     name: Somalia
-    languages: [so, ar]
+    languages: [so, ymm, ar]
+    cldr_disagreements: [ymm]
     note: >-
       Under Article 5 of the provisional constitution of 2012
       (https://www.constituteproject.org/constitution/Somalia_2012), "the official
       language of the Federal Republic of Somalia is Somali (Maay and Maxaa-tiri), and
       Arabic is the second language"; this dataset counts the second language as
-      official. Somalia considers Somaliland, see Q34754, part of its regions such as
-      SO-WO and SO-AW; its law gives the same languages there.
+      official. Maxaa-tiri is Standard Somali, so; Maay has its own code, ymm. The order
+      follows the number of speakers, which issues are welcome to correct at
+      https://github.com/brawer/local-official-languages/issues. Somalia considers
+      Somaliland, see Q34754, part of its regions such as SO-WO and SO-AW; its law gives
+      the same languages there.
 
   - code: SR
     wikidata_id: Q730
