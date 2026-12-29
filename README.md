@@ -17,9 +17,9 @@ to the municipalities, with sources in Wikidata, and Spain down to the
 municipalities where a regional language applies only locally, and so is Belgium.
 Austria, Canada, Finland, Germany, Italy, Norway and Sweden are covered down to
 the municipalities with their own language rules. Moldova has its own entries for
-Gagauzia and Transnistria, and Georgia for Abkhazia and South Ossetia, under the
-law of both sides. The subdivisions and municipalities of other countries are
-still missing.
+Gagauzia and Transnistria, Georgia for Abkhazia and South Ossetia, and Kosovo for
+its municipalities with other official languages, under the law of both sides. The
+subdivisions and municipalities of other countries are still missing.
 
 
 ## Usage

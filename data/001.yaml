@@ -1467,10 +1467,16 @@ countries:
     wikidata_id: Q1246
     name: Kosovo
     languages: [sq, sr]
+    disputed: true
     note: >-
-      XK is a user-assigned code, not part of ISO 3166-1, which CLDR and others use for
-      Kosovo. Albanian and Serbian are the official languages under Article 5 of
-      Kosovo's constitution.
+      Kosovo declared independence from Serbia in 2008; it is recognised by many states,
+      while Serbia considers it its Autonomous Province of Kosovo and Metohija, see
+      RS-KM. ISO 3166 has no code for Kosovo. XK is a user-assigned code that the
+      Unicode Consortium uses in CLDR, and with it ICU and the many libraries built on
+      CLDR data, as do the European Commission and others; this dataset follows CLDR.
+      Under Article 5 of the Constitution of Kosovo, Albanian and Serbian are official
+      languages, and Turkish, Bosnian and Romani are official at the municipal level as
+      the law provides; see the municipalities in XK.yaml.
 
   - code: YE
     wikidata_id: Q805

@@ -180,7 +180,16 @@ applies. There are two cases.
   which `[Prizren, RS-KM, RS]` selects.
 
 `under_law_of` names whose law gives the languages. It says nothing about who
-runs the authorities in fact, or who is entitled to the area. The data says nothing about which country a place is in, which also
+runs the authorities in fact, or who is entitled to the area.
+
+Kosovo has no code in ISO 3166-1. The dataset uses `XK`, a code that ISO leaves
+for user assignment, because the Unicode Consortium uses it in
+[CLDR](https://cldr.unicode.org/), and with it [ICU](https://icu.unicode.org/)
+and the many libraries built on CLDR data; the European Commission and others use
+it too. ISO 3166-2 lists the area under Serbia as `RS-KM`, which gives Serbia's
+law. Serbia's rule for minority languages depends on its latest census, which has
+not covered Kosovo since 2002, so the dataset applies it to Kosovo's census of
+2024, and says so in the notes. The data says nothing about which country a place is in, which also
 keeps the lookup file small: it holds only places whose languages differ from
 their surroundings. Both fields are only allowed on entries marked `disputed`.
 
