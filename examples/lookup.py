@@ -3,8 +3,11 @@
 
 """Look up the official languages of a place.
 
-Run `uv run lol-compile` first; it writes the file this example reads,
-dist/local-official-languages.lookup.json. Then try:
+This shows how to use the lookup file from languages that have no package of
+their own; Python and Rust users can install the `local-official-languages`
+package or crate instead. Download local-official-languages.lookup.json from
+https://github.com/brawer/local-official-languages/releases/latest into dist/,
+or run `uv run lol-compile` in a checkout of the repository. Then try:
 
     uv run python examples/lookup.py
 
