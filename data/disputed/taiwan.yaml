@@ -1,0 +1,1651 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Taiwan is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+countries:
+  - code: TW
+    wikidata_id: Q865
+    name: Taiwan
+    languages: [zh-Hant]
+    disputed: true
+    note: >-
+      Taiwan is governed by the Republic of China; the People's Republic of China claims
+      it as its Taiwan Province, see CN-71. No statute of Taiwan names an official
+      language. The National Languages Development Act of 2019
+      (https://web.archive.org/web/20251224021421/https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143)
+      makes the natural languages of Taiwan's ethnic groups and Taiwan Sign Language
+      national languages (Article 3), lets citizens use any of them before the
+      authorities, with interpreters where needed (Article 11), and lets cities and
+      counties designate regional languages (Article 12). Mandarin in Traditional
+      characters is the working language of government, so this dataset lists it here,
+      and adds Hakka and the Indigenous languages in the places where they are regional
+      languages: Hakka under Article 4 of the Hakka Basic Act
+      (https://law.hakka.gov.tw/LawContent.aspx?id=FL052022), in the districts announced
+      by the Hakka Affairs Council in 2019
+      (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031);
+      the Indigenous languages in the Indigenous areas announced by the Council of
+      Indigenous Peoples in 2017
+      (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+      Where Hakka is the main regional language, it comes first; elsewhere Mandarin
+      comes first. Taiwanese Hokkien, Matsu Min and Taiwan Sign Language are national
+      languages but regional nowhere so far.
+
+subdivisions:
+  - code: CN-71
+    country: CN
+    wikidata_id: Q57251
+    name: Taiwan
+    languages: [zh-Hans]
+    disputed: true
+    note: >-
+      This entry gives the law of the People's Republic of China, which claims Taiwan as
+      its Taiwan Province. Under Article 2 of the Law on the Standard Spoken and Written
+      Chinese Language
+      (https://www.sdcourt.gov.cn/lcsxfy/resource/cms/article/375958/44569505/2026042310535438449.pdf),
+      as revised in 2025, Putonghua and standardized characters (simplified Chinese) are
+      the language and script in common use throughout the country; the law makes no
+      exception for Taiwan. ISO 3166-2 now codes the province CN-TW; CLDR still uses the
+      older code CN-71, which this dataset follows.
+
+  - code: TW-HSQ
+    country: TW
+    wikidata_id: Q74054
+    name: Hsinchu County
+    disputed: true
+    laws:
+      - under_law_of: CN
+        child_default: [zh-Hans]
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        child_default: [hak-Hant, zh-Hant]
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Under Article 4 of the Hakka Basic Act
+          (https://law.hakka.gov.tw/LawContent.aspx?id=FL052022), Hakka is the main
+          regional language in Hsinchu County as a whole, as Hakka are at least half of
+          its population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          The places listed below add Indigenous languages.
+
+  - code: TW-MIA
+    country: TW
+    wikidata_id: Q63706
+    name: Miaoli County
+    disputed: true
+    laws:
+      - under_law_of: CN
+        child_default: [zh-Hans]
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        child_default: [hak-Hant, zh-Hant]
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Under Article 4 of the Hakka Basic Act
+          (https://law.hakka.gov.tw/LawContent.aspx?id=FL052022), Hakka is the main
+          regional language in Miaoli County as a whole, as Hakka are at least half of
+          its population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          The places listed below add Indigenous languages.
+
+places:
+  - wikidata_id: Q709917
+    name: Alishan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tsu]
+        cldr_disagreements: [tsu]
+        note: >-
+          Tsou is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713721
+    name: Guanxi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-HSQ
+        languages: [hak-Hant, zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Hakka is the main regional language throughout Hsinchu County, see TW-HSQ.
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713047
+    name: Jianshi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-HSQ
+        languages: [hak-Hant, zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Hakka is the main regional language throughout Hsinchu County, see TW-HSQ.
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713602
+    name: Wufeng Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-HSQ
+        languages: [hak-Hant, zh-Hant, tay, xsy]
+        cldr_disagreements: [tay, xsy]
+        note: >-
+          Hakka is the main regional language throughout Hsinchu County, see TW-HSQ.
+          Atayal and Saisiyat are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q700818
+    name: East District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q707798
+    name: Xiangshan District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708109
+    name: Fengbin Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami, ckv]
+        cldr_disagreements: [ami, ckv]
+        note: >-
+          Amis and Kavalan are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713748
+    name: Fenglin Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707992
+    name: Fuli Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708010
+    name: Guangfu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713310
+    name: Hualien City
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant, ami, trv, szy]
+        cldr_disagreements: [ami, szy]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis, Truku and Sakizaya are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q706505
+    name: Ji'an Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant, ami, trv]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis and Truku are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712950
+    name: Ruisui Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707988
+    name: Shoufeng Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707754
+    name: Wanrong Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, trv, bnn]
+        cldr_disagreements: [bnn]
+        note: >-
+          Truku and Bunun are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712969
+    name: Xincheng Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami, trv]
+        cldr_disagreements: [ami]
+        note: >-
+          Amis and Truku are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708004
+    name: Xiulin Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, trv]
+        note: >-
+          Truku is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q709009
+    name: Yuli Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708017
+    name: Zhuoxi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn]
+        cldr_disagreements: [bnn]
+        note: >-
+          Bunun is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q706556
+    name: Datong Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q701665
+    name: Nan'ao Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q715951
+    name: Jiasian District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q712920
+    name: Liouguei District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708142
+    name: Maolin District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, dru]
+        cldr_disagreements: [dru]
+        note: >-
+          Rukai is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q706754
+    name: Meinong District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708115
+    name: Namasia District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn, xnb]
+        cldr_disagreements: [bnn, xnb]
+        note: >-
+          Bunun and Kanakanavu are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707749
+    name: Shanlin District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708252
+    name: Taoyuan District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn, sxr]
+        cldr_disagreements: [bnn, sxr]
+        note: >-
+          Bunun and Saaroa are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713592
+    name: Nanzhuang Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-MIA
+        languages: [hak-Hant, zh-Hant, xsy]
+        cldr_disagreements: [xsy]
+        note: >-
+          Hakka is the main regional language throughout Miaoli County, see TW-MIA.
+          Saisiyat is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713736
+    name: Shitan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-MIA
+        languages: [hak-Hant, zh-Hant, xsy]
+        cldr_disagreements: [xsy]
+        note: >-
+          Hakka is the main regional language throughout Miaoli County, see TW-MIA.
+          Saisiyat is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713762
+    name: Tai-an Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW-MIA
+        languages: [hak-Hant, zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Hakka is the main regional language throughout Miaoli County, see TW-MIA.
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708664
+    name: Guosing Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708418
+    name: Ren-ai Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, trv, tay, bnn]
+        cldr_disagreements: [tay, bnn]
+        note: >-
+          Seediq, Atayal and Bunun are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708650
+    name: Shueili Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q44581
+    name: Sinyi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn]
+        cldr_disagreements: [bnn]
+        note: >-
+          Bunun is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708696
+    name: Yuchih Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ssf]
+        cldr_disagreements: [ssf]
+        note: >-
+          Thao is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q32728
+    name: Wulai District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707733
+    name: Changjhih Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708243
+    name: Chunrih Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708090
+    name: Gaoshu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q707761
+    name: Jhutian Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708094
+    name: Jiadong Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708098
+    name: Laiyi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708120
+    name: Linluo Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q707766
+    name: Majia Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708020
+    name: Manjhou township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707867
+    name: Mudan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713755
+    name: Neipu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q713031
+    name: Sandimen Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn, dru]
+        cldr_disagreements: [pwn, dru]
+        note: >-
+          Paiwan and Rukai are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q707741
+    name: Shizi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q710042
+    name: Sinpi Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708132
+    name: Taiwu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708086
+    name: Wanluan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q708137
+    name: Wutai Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, dru]
+        cldr_disagreements: [dru]
+        note: >-
+          Rukai is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q706455
+    name: Daxi District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q718384
+    name: Dayuan District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q718377
+    name: Fuxing District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712931
+    name: Guanyin District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q713346
+    name: Longtan
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q713336
+    name: Pingzhen District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q715876
+    name: Xinwu District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q211505
+    name: Yangmei District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q172146
+    name: Zhongli District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q712831
+    name: Beinan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pyu, ami, dru]
+        cldr_disagreements: [pyu, ami, dru]
+        note: >-
+          Puyuma, Amis and Rukai are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712769
+    name: Changbin Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708626
+    name: Chenggong Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q1135297
+    name: Chihshang Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713771
+    name: Daren Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712988
+    name: Dawu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712778
+    name: Donghe Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q708996
+    name: Guanshan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713033
+    name: Haiduan Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn]
+        cldr_disagreements: [bnn]
+        note: >-
+          Bunun is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712982
+    name: Jinfeng Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn]
+        cldr_disagreements: [pwn]
+        note: >-
+          Paiwan is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q30965326
+    name: Lanyu Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, tao]
+        cldr_disagreements: [tao]
+        note: >-
+          Yami is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712915
+    name: Luye
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, ami]
+        cldr_disagreements: [ami]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Amis is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712972
+    name: Taimali Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, pwn, ami]
+        cldr_disagreements: [pwn, ami]
+        note: >-
+          Paiwan and Amis are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q713381
+    name: Taitung City
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, ami, pyu, pwn]
+        cldr_disagreements: [ami, pyu, pwn]
+        note: >-
+          Amis, Puyuma and Paiwan are the local languages of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q712965
+    name: Yanping Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, bnn]
+        cldr_disagreements: [bnn]
+        note: >-
+          Bunun is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q138820
+    name: Dongshi District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q569604
+    name: Fengyuan District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q569695
+    name: Heping District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant, tay]
+        cldr_disagreements: [tay]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+          Atayal is the local language of this Indigenous area
+          (https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023196/ch02/type3/gov13/num1/Eg.pdf).
+
+  - wikidata_id: Q569714
+    name: Shigang District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q569814
+    name: Xinshe District
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [hak-Hant, zh-Hant]
+        note: >-
+          Hakka is the main regional language, as Hakka are at least half of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).
+
+  - wikidata_id: Q710242
+    name: Lunbei Township
+    disputed: true
+    laws:
+      - under_law_of: CN
+        part_of: CN-71
+        languages: [zh-Hans]
+        note: >-
+          This law gives the view of the People's Republic of China, under which Taiwan
+          is part of its Taiwan Province; see CN-71.
+      - under_law_of: TW
+        part_of: TW
+        languages: [zh-Hant, hak-Hant]
+        note: >-
+          Hakka is one of the regional languages, as Hakka are at least a third of the
+          population
+          (https://web.archive.org/web/20220824152201/https://www.hakka.gov.tw/Content/Content?NodeID=63&PageID=42031).

@@ -117,3 +117,13 @@ Q1 Q34754 -> so ar  # a place in Somaliland, its own law
 Q1 SO-WO SO -> so-SO ymm-SO ar-SO  # the same place, Somalia's law
 QA -> ar-QA  # Qatar: an ISO code that starts with Q
 Q1 XX ->
+TW -> zh-Hant-TW  # Taiwan, under its own law
+CN-71 CN -> zh-Hans-CN  # Taiwan, under the law of the People's Republic of China
+Q1 TW -> zh-Hant-TW  # a district without a regional language
+Q713310 TW -> zh-Hant-TW hak-Hant-TW ami-TW trv-TW szy-TW  # Hualien City
+Q713310 CN-71 CN -> zh-Hans-CN  # Hualien City, under PRC law
+Q172146 TW -> hak-Hant-TW zh-Hant-TW  # Zhongli: Hakka is the main regional language
+TW-HSQ TW -> hak-Hant-TW zh-Hant-TW  # Hsinchu County: Hakka throughout
+Q1 TW-HSQ TW -> hak-Hant-TW zh-Hant-TW  # a township of Hsinchu County
+Q713047 TW-HSQ TW -> hak-Hant-TW zh-Hant-TW tay-TW  # Jianshi: Hakka and Atayal
+Q713047 TW-HSQ CN-71 CN -> zh-Hans-CN  # Jianshi, under PRC law

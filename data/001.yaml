@@ -1317,16 +1317,6 @@ countries:
     name: Tuvalu
     languages: [tvl, en]
 
-  - code: TW
-    wikidata_id: Q865
-    name: Taiwan
-    languages: [zh-Hant]
-    note: >-
-      The National Languages Development Act of 2019 makes the natural languages of
-      Taiwan's groups national languages. Mandarin, written in Traditional characters,
-      is the common language of government; we store Hakka and the Indigenous languages
-      with the places where they are statutory languages.
-
   - code: TZ
     wikidata_id: Q924
     name: Tanzania
