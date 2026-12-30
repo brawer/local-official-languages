@@ -243,18 +243,18 @@ def find_subdivisions(
     return set()
 
 
-def format_municipalities(entries: list[dict[str, Any]]) -> str:
-    return format_section("municipalities", entries)
+def format_places(entries: list[dict[str, Any]]) -> str:
+    return format_section("places", entries)
 
 
-def replace_municipalities(source: str, entries: list[dict[str, Any]]) -> str:
+def replace_places(source: str, entries: list[dict[str, Any]]) -> str:
     """Replace the last section of the file, keeping everything else as it is."""
-    head, separator, tail = source.partition("\nmunicipalities:")
+    head, separator, tail = source.partition("\nplaces:")
     if not separator:
-        return source.rstrip("\n") + "\n\n" + format_municipalities(entries)
+        return source.rstrip("\n") + "\n\n" + format_places(entries)
     if any(line and line[0] not in " #-" for line in tail.splitlines()[1:]):
-        raise ValueError("municipalities must be the last section of the file")
-    return head + "\n" + format_municipalities(entries)
+        raise ValueError("places must be the last section of the file")
+    return head + "\n" + format_places(entries)
 
 
 def seed(
@@ -264,7 +264,11 @@ def seed(
     results: dict[str, list[dict[str, Any]]],
     run: Callable[[str, str], list[dict[str, Any]]],
 ) -> list[dict[str, Any]]:
-    """Return the new list of municipalities, and print a report."""
+    """Return the new list of places, and print a report.
+
+    The places that the seed replaces are the municipalities directly in a
+    subdivision of the country. Places within those, such as villages, stay.
+    """
     subdivisions = {
         s["wikidata_id"]: s
         for s in data.get("subdivisions") or []
@@ -308,8 +312,7 @@ def seed(
             {
                 "wikidata_id": muni.qid,
                 "name": name_of(muni, ordered),
-                "country": country,
-                "subdivision": code,
+                "part_of": code,
                 "languages": ordered,
             }
         )
@@ -336,15 +339,11 @@ def seed(
         ):
             print(f"  {muni.qid} {name}{' (dissolved)' if muni.dissolved else ''}")
 
-    kept = [m for m in data.get("municipalities") or [] if m.get("country") != country]
+    seeded = {country} | {s["code"] for s in subdivisions.values()}
+    kept = [m for m in data.get("places") or [] if m.get("part_of") not in seeded]
     return sorted(
         kept + entries,
-        key=lambda m: (
-            m.get("country") or "",
-            m.get("subdivision") or "",
-            m["name"],
-            m["wikidata_id"],
-        ),
+        key=lambda m: (m.get("part_of") or "", m["name"], m["wikidata_id"]),
     )
 
 
@@ -424,8 +423,8 @@ def main() -> None:
         )
 
     entries = seed(args.region, config, data, results, run)
-    path.write_text(replace_municipalities(source, entries), encoding="utf-8")
-    print(f"\nWrote {len(entries)} municipalities to {path}.")
+    path.write_text(replace_places(source, entries), encoding="utf-8")
+    print(f"\nWrote {len(entries)} places to {path}.")
 
 
 if __name__ == "__main__":

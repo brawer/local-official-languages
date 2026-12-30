@@ -1,34 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: CC0-1.0
 #
-# Kosovo is disputed. RS-KM gives the law of Serbia, under which ISO 3166 lists
-# it; this implies no position on the dispute. For the law of Kosovo, see XK in
-# 001.yaml and XK.yaml, and "disputed areas" in TECHNICAL_DESIGN.md.
+# Kosovo is disputed; for Kosovo and Metohija (RS-KM), see disputed/kosovo.yaml.
 ---
 
 subdivisions:
-  - code: RS-KM
-    country: RS
-    wikidata_id: Q1255
-    name: Kosovo and Metohija
-    languages: [sq, sr]
-    disputed: true
-    note: >-
-      This entry gives Serbian law. Under Article 10 of the Constitution of Serbia
-      (https://www.paragraf.rs/propisi/ustav_republike_srbije.html), Serbian in the
-      Cyrillic script is in official use, and under Article 11 of the Law on the
-      Official Use of Languages and Scripts
-      (https://www.paragraf.rs/propisi/zakon_o_sluzbenoj_upotrebi_jezika_i_pisama.html),
-      a municipality must make a minority language official if the minority reaches 15%
-      of the population in the latest census. Serbian censuses have not covered Kosovo
-      since 2002, so this dataset applies the rule to the 2024 census of Kosovo
-      (https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__1_Demographic_Characteristics/census2024_63.px).
-      By that census, Albanians are 90.8% of the population and above 15% in most
-      municipalities, so Albanian comes first; the exceptions are listed under XK with
-      an alternative for RS. This is our reading of the rule, not a decision of Serbian
-      authorities; issues are welcome at
-      https://github.com/brawer/local-official-languages/issues.
-
   - code: RS-VO
     country: RS
     wikidata_id: Q44749
@@ -46,11 +22,10 @@ subdivisions:
       municipalities, Serbian is official everywhere, and their statutes add other
       languages; see the municipalities below.
 
-municipalities:
+places:
   - wikidata_id: Q482146
     name: Ada
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -62,8 +37,7 @@ municipalities:
 
   - wikidata_id: Q590106
     name: Alibunar
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, ro, sk]
     note: >-
       Under the statute of the municipality, Slovak and Romanian are in official use
@@ -76,8 +50,7 @@ municipalities:
 
   - wikidata_id: Q773371
     name: Apatin
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the municipality
@@ -88,8 +61,7 @@ municipalities:
 
   - wikidata_id: Q852570
     name: Bač
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, sk, hu]
     note: >-
       Under the statute of the municipality, Hungarian and Slovak are in official use
@@ -104,8 +76,7 @@ municipalities:
 
   - wikidata_id: Q855709
     name: Bačka Palanka
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, sk]
     note: >-
       Under the statute of the municipality, Slovak is in official use throughout its
@@ -117,8 +88,7 @@ municipalities:
 
   - wikidata_id: Q2661603
     name: Bačka Topola
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr, rue, sk]
     cldr_disagreements: [rue]
     note: >-
@@ -132,8 +102,7 @@ municipalities:
 
   - wikidata_id: Q924735
     name: Bački Petrovac
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sk, sr]
     note: >-
       Under the statute of the municipality, Slovak is in official use throughout its
@@ -145,8 +114,7 @@ municipalities:
 
   - wikidata_id: Q914484
     name: Bela Crkva
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, ro, hu, cs]
     cldr_disagreements: [cs]
     note: >-
@@ -161,8 +129,7 @@ municipalities:
 
   - wikidata_id: Q792224
     name: Beočin
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the municipality
@@ -172,8 +139,7 @@ municipalities:
 
   - wikidata_id: Q855695
     name: Bečej
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -185,8 +151,7 @@ municipalities:
 
   - wikidata_id: Q876197
     name: Čoka
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -198,8 +163,7 @@ municipalities:
 
   - wikidata_id: Q740472
     name: Inđija
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the municipality
@@ -210,8 +174,7 @@ municipalities:
 
   - wikidata_id: Q2041648
     name: Irig
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the municipality
@@ -222,8 +185,7 @@ municipalities:
 
   - wikidata_id: Q614614
     name: Kanjiža
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -235,8 +197,7 @@ municipalities:
 
   - wikidata_id: Q914430
     name: Kikinda
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the city
@@ -247,8 +208,7 @@ municipalities:
 
   - wikidata_id: Q613179
     name: Kovačica
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sk, sr, hu, ro]
     note: >-
       Under the statute of the municipality, Hungarian, Slovak and Romanian are in
@@ -261,8 +221,7 @@ municipalities:
 
   - wikidata_id: Q1041926
     name: Kovin
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, ro]
     note: >-
       Under the statute of the municipality, Hungarian and Romanian are in official use
@@ -275,8 +234,7 @@ municipalities:
 
   - wikidata_id: Q2985970
     name: Kula
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, rue, hu]
     cldr_disagreements: [rue]
     note: >-
@@ -290,8 +248,7 @@ municipalities:
 
   - wikidata_id: Q1811772
     name: Mali Iđoš
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr, sr-ME]
     note: >-
       Under the statute of the municipality, Hungarian and Montenegrin are in official
@@ -305,8 +262,7 @@ municipalities:
 
   - wikidata_id: Q914410
     name: Nova Crnja
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -318,8 +274,7 @@ municipalities:
 
   - wikidata_id: Q914463
     name: Novi Bečej
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -331,8 +286,7 @@ municipalities:
 
   - wikidata_id: Q914451
     name: Novi Kneževac
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -344,8 +298,7 @@ municipalities:
 
   - wikidata_id: Q16084152
     name: Novi Sad
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, sk, rue]
     cldr_disagreements: [rue]
     note: >-
@@ -359,8 +312,7 @@ municipalities:
 
   - wikidata_id: Q657427
     name: Odžaci
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, sk]
     note: >-
       Under the statute of the municipality, Hungarian and Slovak are in official use
@@ -373,8 +325,7 @@ municipalities:
 
   - wikidata_id: Q1041943
     name: Pančevo
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the city
@@ -386,8 +337,7 @@ municipalities:
 
   - wikidata_id: Q917286
     name: Plandište
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, mk, ro, sk]
     cldr_disagreements: [mk]
     note: >-
@@ -401,8 +351,7 @@ municipalities:
 
   - wikidata_id: Q917716
     name: Senta
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [hu, sr]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -414,8 +363,7 @@ municipalities:
 
   - wikidata_id: Q915045
     name: Sečanj
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, ro]
     note: >-
       Under the statute of the municipality, Hungarian and Romanian are in official use
@@ -428,8 +376,7 @@ municipalities:
 
   - wikidata_id: Q1030629
     name: Sombor
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the city, Hungarian is in official use throughout its
@@ -443,8 +390,7 @@ municipalities:
 
   - wikidata_id: Q432320
     name: Srbobran
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -456,8 +402,7 @@ municipalities:
 
   - wikidata_id: Q647005
     name: Sremska Mitrovica
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the city
@@ -468,8 +413,7 @@ municipalities:
 
   - wikidata_id: Q1345447
     name: Stara Pazova
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr]
     note: >-
       Only Serbian is in official use throughout the municipality
@@ -479,8 +423,7 @@ municipalities:
 
   - wikidata_id: Q1041949
     name: Subotica
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, hr]
     note: >-
       Under the statute of the city, Hungarian and Croatian are in official use
@@ -494,8 +437,7 @@ municipalities:
 
   - wikidata_id: Q919619
     name: Šid
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, sk, rue]
     cldr_disagreements: [rue]
     note: >-
@@ -511,8 +453,7 @@ municipalities:
 
   - wikidata_id: Q855670
     name: Temerin
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -524,8 +465,7 @@ municipalities:
 
   - wikidata_id: Q855640
     name: Titel
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu]
     note: >-
       Under the statute of the municipality, Hungarian is in official use throughout its
@@ -537,8 +477,7 @@ municipalities:
 
   - wikidata_id: Q855687
     name: Vrbas
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, rue, hu]
     cldr_disagreements: [rue]
     note: >-
@@ -552,8 +491,7 @@ municipalities:
 
   - wikidata_id: Q917740
     name: Vršac
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, ro, hu]
     note: >-
       Under the statute of the city, Hungarian and Romanian are in official use
@@ -566,8 +504,7 @@ municipalities:
 
   - wikidata_id: Q655019
     name: Zrenjanin
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, ro, sk]
     note: >-
       Under the statute of the city, Hungarian, Slovak and Romanian are in official use
@@ -580,8 +517,7 @@ municipalities:
 
   - wikidata_id: Q897234
     name: Žabalj
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, rue]
     cldr_disagreements: [rue]
     note: >-
@@ -594,8 +530,7 @@ municipalities:
 
   - wikidata_id: Q250352
     name: Žitište
-    country: RS
-    subdivision: RS-VO
+    part_of: RS-VO
     languages: [sr, hu, ro]
     note: >-
       Under the statute of the municipality, Hungarian and Romanian are in official use

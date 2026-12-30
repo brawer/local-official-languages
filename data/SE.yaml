@@ -2,10 +2,10 @@
 # SPDX-License-Identifier: CC0-1.0
 ---
 
-municipalities:
+places:
   - wikidata_id: Q493855
     name: Arjeplog Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sje]
     cldr_disagreements: [sje]
     note: >-
@@ -15,7 +15,7 @@ municipalities:
 
   - wikidata_id: Q499404
     name: Arvidsjaur Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sje]
     cldr_disagreements: [sje]
     note: >-
@@ -25,7 +25,7 @@ municipalities:
 
   - wikidata_id: Q845930
     name: Berg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -34,7 +34,7 @@ municipalities:
 
   - wikidata_id: Q503209
     name: Borlänge Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -42,7 +42,7 @@ municipalities:
 
   - wikidata_id: Q894327
     name: Borås Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -50,7 +50,7 @@ municipalities:
 
   - wikidata_id: Q113718
     name: Botkyrka Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -58,7 +58,7 @@ municipalities:
 
   - wikidata_id: Q509469
     name: Degerfors Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -66,7 +66,7 @@ municipalities:
 
   - wikidata_id: Q132334
     name: Dorotea Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       The municipality joined the administrative area for Sámi on application, as listed
@@ -75,7 +75,7 @@ municipalities:
 
   - wikidata_id: Q509568
     name: Enköping Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -83,7 +83,7 @@ municipalities:
 
   - wikidata_id: Q503144
     name: Eskilstuna Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -91,7 +91,7 @@ municipalities:
 
   - wikidata_id: Q47018
     name: Fagersta Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -99,7 +99,7 @@ municipalities:
 
   - wikidata_id: Q503180
     name: Finspång Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -107,7 +107,7 @@ municipalities:
 
   - wikidata_id: Q505259
     name: Gislaved Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -115,7 +115,7 @@ municipalities:
 
   - wikidata_id: Q52502
     name: Gothenburg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -123,7 +123,7 @@ municipalities:
 
   - wikidata_id: Q493815
     name: Gällivare Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit, se, smj]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -136,7 +136,7 @@ municipalities:
 
   - wikidata_id: Q510010
     name: Gävle Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -144,7 +144,7 @@ municipalities:
 
   - wikidata_id: Q47019
     name: Hallstahammar Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -152,7 +152,7 @@ municipalities:
 
   - wikidata_id: Q113692
     name: Haninge Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -160,7 +160,7 @@ municipalities:
 
   - wikidata_id: Q510310
     name: Haparanda Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -171,7 +171,7 @@ municipalities:
 
   - wikidata_id: Q62464
     name: Hofors Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -179,7 +179,7 @@ municipalities:
 
   - wikidata_id: Q492575
     name: Huddinge Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -187,7 +187,7 @@ municipalities:
 
   - wikidata_id: Q220881
     name: Hällefors Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -195,7 +195,7 @@ municipalities:
 
   - wikidata_id: Q513421
     name: Härjedalen Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -204,7 +204,7 @@ municipalities:
 
   - wikidata_id: Q511253
     name: Håbo Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -212,7 +212,7 @@ municipalities:
 
   - wikidata_id: Q512048
     name: Jokkmokk Municipality
-    country: SE
+    part_of: SE
     languages: [sv, smj]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -221,7 +221,7 @@ municipalities:
 
   - wikidata_id: Q301259
     name: Järfälla Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -229,7 +229,7 @@ municipalities:
 
   - wikidata_id: Q117091
     name: Kalix Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit]
     note: >-
       The municipality joined the administrative area for Finnish and Meänkieli on
@@ -240,7 +240,7 @@ municipalities:
 
   - wikidata_id: Q509634
     name: Karlskoga Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -248,7 +248,7 @@ municipalities:
 
   - wikidata_id: Q499474
     name: Kiruna Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit, se]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -261,7 +261,7 @@ municipalities:
 
   - wikidata_id: Q514815
     name: Kramfors Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -269,7 +269,7 @@ municipalities:
 
   - wikidata_id: Q514707
     name: Krokom Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       The municipality joined the administrative area for Sámi on application, as listed
@@ -278,7 +278,7 @@ municipalities:
 
   - wikidata_id: Q42009
     name: Köping Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -286,7 +286,7 @@ municipalities:
 
   - wikidata_id: Q515326
     name: Laxå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -294,7 +294,7 @@ municipalities:
 
   - wikidata_id: Q514858
     name: Lindesberg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -302,7 +302,7 @@ municipalities:
 
   - wikidata_id: Q503184
     name: Ludvika Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -310,7 +310,7 @@ municipalities:
 
   - wikidata_id: Q177019
     name: Luleå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit, se]
     note: >-
       The municipality joined the administrative area for Finnish, Meänkieli and Sámi on
@@ -322,7 +322,7 @@ municipalities:
 
   - wikidata_id: Q948462
     name: Lycksele Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sju]
     cldr_disagreements: [sju]
     note: >-
@@ -332,7 +332,7 @@ municipalities:
 
   - wikidata_id: Q503361
     name: Malmö Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -340,7 +340,7 @@ municipalities:
 
   - wikidata_id: Q501540
     name: Malå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sju]
     cldr_disagreements: [sju]
     note: >-
@@ -350,7 +350,7 @@ municipalities:
 
   - wikidata_id: Q427422
     name: Mariestad Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -358,7 +358,7 @@ municipalities:
 
   - wikidata_id: Q508108
     name: Motala Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -366,7 +366,7 @@ municipalities:
 
   - wikidata_id: Q504676
     name: Norrköping Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -374,7 +374,7 @@ municipalities:
 
   - wikidata_id: Q214048
     name: Norrtälje Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -382,7 +382,7 @@ municipalities:
 
   - wikidata_id: Q499460
     name: Nykvarn Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -390,7 +390,7 @@ municipalities:
 
   - wikidata_id: Q505246
     name: Oxelösund Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -398,7 +398,7 @@ municipalities:
 
   - wikidata_id: Q186230
     name: Pajala Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -409,7 +409,7 @@ municipalities:
 
   - wikidata_id: Q507656
     name: Piteå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, se]
     note: >-
       The municipality joined the administrative area for Sámi on application, as listed
@@ -418,7 +418,7 @@ municipalities:
 
   - wikidata_id: Q149539
     name: Sandviken Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -426,7 +426,7 @@ municipalities:
 
   - wikidata_id: Q216915
     name: Sigtuna Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -434,7 +434,7 @@ municipalities:
 
   - wikidata_id: Q430780
     name: Skellefteå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, se]
     note: >-
       The municipality joined the administrative area for Finnish and Sámi on
@@ -446,7 +446,7 @@ municipalities:
 
   - wikidata_id: Q37462
     name: Skinnskatteberg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -454,7 +454,7 @@ municipalities:
 
   - wikidata_id: Q501452
     name: Skövde Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -462,7 +462,7 @@ municipalities:
 
   - wikidata_id: Q505046
     name: Smedjebacken Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -470,7 +470,7 @@ municipalities:
 
   - wikidata_id: Q109010
     name: Solna Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -478,7 +478,7 @@ municipalities:
 
   - wikidata_id: Q501463
     name: Sorsele Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sju]
     cldr_disagreements: [sju]
     note: >-
@@ -488,7 +488,7 @@ municipalities:
 
   - wikidata_id: Q506250
     name: Stockholm Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit, se]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -502,7 +502,7 @@ municipalities:
 
   - wikidata_id: Q499415
     name: Storuman Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sju]
     cldr_disagreements: [sju]
     note: >-
@@ -512,7 +512,7 @@ municipalities:
 
   - wikidata_id: Q514770
     name: Strömsund Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -521,7 +521,7 @@ municipalities:
 
   - wikidata_id: Q972564
     name: Sundbyberg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -529,7 +529,7 @@ municipalities:
 
   - wikidata_id: Q504994
     name: Sundsvall Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, sma]
     note: >-
       The municipality joined the administrative area for Finnish and Sámi on
@@ -541,7 +541,7 @@ municipalities:
 
   - wikidata_id: Q34078
     name: Surahammar Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -549,7 +549,7 @@ municipalities:
 
   - wikidata_id: Q145835
     name: Söderhamn Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -557,7 +557,7 @@ municipalities:
 
   - wikidata_id: Q516336
     name: Södertälje Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -565,7 +565,7 @@ municipalities:
 
   - wikidata_id: Q510198
     name: Tierp Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -573,7 +573,7 @@ municipalities:
 
   - wikidata_id: Q504219
     name: Trelleborg Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -581,7 +581,7 @@ municipalities:
 
   - wikidata_id: Q28532
     name: Trollhättan Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -589,7 +589,7 @@ municipalities:
 
   - wikidata_id: Q505064
     name: Trosa Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -597,7 +597,7 @@ municipalities:
 
   - wikidata_id: Q501442
     name: Uddevalla Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -605,7 +605,7 @@ municipalities:
 
   - wikidata_id: Q507709
     name: Umeå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit, se]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -619,7 +619,7 @@ municipalities:
 
   - wikidata_id: Q499425
     name: Upplands Väsby Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -627,7 +627,7 @@ municipalities:
 
   - wikidata_id: Q113673
     name: Upplands-Bro Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -635,7 +635,7 @@ municipalities:
 
   - wikidata_id: Q59091
     name: Uppsala Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -643,7 +643,7 @@ municipalities:
 
   - wikidata_id: Q515861
     name: Vilhelmina Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -652,7 +652,7 @@ municipalities:
 
   - wikidata_id: Q504505
     name: Vindeln Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sju]
     cldr_disagreements: [sju]
     note: >-
@@ -662,7 +662,7 @@ municipalities:
 
   - wikidata_id: Q34550
     name: Västerås Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -670,7 +670,7 @@ municipalities:
 
   - wikidata_id: Q123855
     name: Älvdalen Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -679,7 +679,7 @@ municipalities:
 
   - wikidata_id: Q59858
     name: Älvkarleby Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -687,7 +687,7 @@ municipalities:
 
   - wikidata_id: Q271153
     name: Åre Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -696,7 +696,7 @@ municipalities:
 
   - wikidata_id: Q271274
     name: Åsele Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       The municipality joined the administrative area for Sámi on application, as listed
@@ -705,7 +705,7 @@ municipalities:
 
   - wikidata_id: Q297718
     name: Örebro Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       The municipality joined the administrative area for Finnish on application, as
@@ -713,7 +713,7 @@ municipalities:
 
   - wikidata_id: Q298003
     name: Örnsköldsvik Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, sma]
     note: >-
       The municipality joined the administrative area for Finnish and Sámi on
@@ -725,7 +725,7 @@ municipalities:
 
   - wikidata_id: Q306789
     name: Östersund Municipality
-    country: SE
+    part_of: SE
     languages: [sv, sma]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -734,7 +734,7 @@ municipalities:
 
   - wikidata_id: Q117728
     name: Österåker Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -742,7 +742,7 @@ municipalities:
 
   - wikidata_id: Q59093
     name: Östhammar Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages
@@ -750,7 +750,7 @@ municipalities:
 
   - wikidata_id: Q307603
     name: Övertorneå Municipality
-    country: SE
+    part_of: SE
     languages: [sv, fi, fit]
     note: >-
       Under section 6 of the Act on National Minorities and Minority Languages

@@ -47,12 +47,11 @@ def data() -> dict[str, Any]:
                 "child_default": ["de"],
             },
         ],
-        "municipalities": [
+        "places": [
             {
                 "wikidata_id": "Q64924",
                 "name": "Breil/Brigels",
-                "country": "CH",
-                "subdivision": "CH-GR",
+                "part_of": "CH-GR",
                 "languages": ["rm-sursilv"],
             },
         ],

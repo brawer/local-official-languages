@@ -396,28 +396,6 @@ countries:
     name: Egypt
     languages: [ar]
 
-  - code: EH
-    wikidata_id: Q6250
-    name: Western Sahara
-    languages: [ar]
-    disputed: true
-    alternatives:
-      - under_law_of: MA
-        languages: [ar, zgh]
-        note: >-
-          Under Article 5 of the Moroccan constitution of 2011, Arabic and Amazigh are
-          the official languages. Morocco considers Western Sahara part of its southern
-          regions, such as MA-11 and MA-12.
-    note: >-
-      The United Nations lists Western Sahara as a non-self-governing territory. Morocco
-      administers most of it and considers it part of Morocco; the Sahrawi Arab
-      Democratic Republic, see Q40362, claims all of it and controls the area east of
-      the Moroccan sand wall. Arabic is official under the law of both sides, so this
-      entry gives Arabic, and an alternative gives Moroccan law, which also makes
-      Amazigh official. Spanish and Hassaniya Arabic are widely used, but official under
-      neither side's law; Morocco's constitution protects Hassaniya as part of Moroccan
-      culture.
-
   - code: ER
     wikidata_id: Q986
     name: Eritrea
@@ -1111,85 +1089,6 @@ countries:
     name: Paraguay
     languages: [es, gn]
 
-  - wikidata_id: Q23427
-    name: South Ossetia
-    languages: [os, ru]
-    disputed: true
-    note: >-
-      The Republic of South Ossetia declared independence from Georgia; it is recognised
-      by Russia and a few other states, while Georgia and most countries consider it
-      part of Georgia, where it falls into several regions such as GE-SK. Under Article
-      4 of its constitution
-      (https://presidentruo.org/konstitucziya-osnovnoj-zakon-respubliki-yuzhnaya-osetiya/),
-      Ossetian and Russian are state languages, and Georgian is also official in places
-      where citizens of Georgian nationality live compactly, mainly the Akhalgori
-      district; the constitution does not name those places, so they are not listed
-      here. Ossetian comes first because most people speak it, but Russian is known
-      almost universally; if you know better data on the order, please file an issue at
-      https://github.com/brawer/local-official-languages/issues.
-
-  - wikidata_id: Q23681
-    name: Northern Cyprus
-    languages: [tr]
-    disputed: true
-    note: >-
-      Northern Cyprus declared independence in 1983 and is recognised only by Turkey;
-      the Republic of Cyprus claims the whole island, see CY. Under Article 2 of its
-      constitution, Turkish is the official language. Northern Cyprus has no ISO code,
-      so the entry is keyed by its Wikidata ID.
-
-  - wikidata_id: Q31354462
-    name: Republic of Abkhazia
-    languages: [ru, ab]
-    disputed: true
-    note: >-
-      The Republic of Abkhazia declared independence from Georgia; it is recognised by
-      Russia and a few other states, while Georgia and most countries consider it part
-      of Georgia, see GE-AB. Under Article 6 of its constitution of 1994, Abkhaz is the
-      state language, and Russian, along with Abkhaz, is recognised as a language of
-      state and other institutions. We found the text only in secondary sources, as the
-      official websites no longer offer it. Russian comes first because it is the most
-      widely used language in Abkhazia.
-
-  - wikidata_id: Q34754
-    name: Somaliland
-    languages: [so, ar]
-    disputed: true
-    note: >-
-      Somaliland declared independence from Somalia in 1991; few states recognise it,
-      and Somalia considers it part of its territory, see SO. Under Article 6 of the
-      constitution of 2001 (http://www.somalilandlaw.com/somaliland_constitution.htm),
-      "the official language of the Republic of Somaliland is Somali and the second
-      language is Arabic"; as for Somalia, this dataset counts the second language as
-      official. English is widely used in government and education, but the constitution
-      only says that other languages shall be used when necessary.
-
-  - wikidata_id: Q40362
-    name: Sahrawi Arab Democratic Republic
-    languages: [ar]
-    disputed: true
-    note: >-
-      The Sahrawi Arab Democratic Republic, proclaimed by the Polisario Front in 1976,
-      claims Western Sahara, see EH, and is recognised by a number of states and the
-      African Union. Under Article 3 of its constitution, adopted in 2015
-      (https://ictpolicyafrica.org/api/files/1569993717834j6tser66c6h.pdf), "the
-      official national language shall be Arabic". Spanish is widely used, but the
-      constitution does not mention it.
-
-  - wikidata_id: Q907112
-    name: Transnistria
-    languages: [ru, ro-Cyrl, uk]
-    disputed: true
-    note: >-
-      The Pridnestrovian Moldavian Republic declared independence from Moldova in 1990
-      and is not recognised by any member state of the United Nations; Moldova considers
-      it part of its territory, see MD-SN. Under Article 12 of its constitution
-      (https://vspmr.org/about/constitution/), Moldovan, Russian and Ukrainian are
-      official languages on an equal footing, and under Article 6 of its law on
-      languages, Moldovan is written in the Cyrillic script. Russian comes first because
-      it is the most widely used; the order of Moldovan and Ukrainian is uncertain, and
-      issues are welcome at https://github.com/brawer/local-official-languages/issues.
-
   - code: QA
     wikidata_id: Q846
     name: Qatar
@@ -1517,21 +1416,6 @@ countries:
     wikidata_id: Q683
     name: Samoa
     languages: [sm, en]
-
-  - code: XK
-    wikidata_id: Q1246
-    name: Kosovo
-    languages: [sq, sr]
-    disputed: true
-    note: >-
-      Kosovo declared independence from Serbia in 2008; it is recognised by many states,
-      while Serbia considers it its Autonomous Province of Kosovo and Metohija, see
-      RS-KM. ISO 3166 has no code for Kosovo. XK is a user-assigned code that the
-      Unicode Consortium uses in CLDR, and with it ICU and the many libraries built on
-      CLDR data, as do the European Commission and others; this dataset follows CLDR.
-      Under Article 5 of the Constitution of Kosovo, Albanian and Serbian are official
-      languages, and Turkish, Bosnian and Romani are official at the municipal level as
-      the law provides; see the municipalities in XK.yaml.
 
   - code: YE
     wikidata_id: Q805

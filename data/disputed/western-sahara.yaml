@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Western Sahara is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+countries:
+  - code: EH
+    wikidata_id: Q6250
+    name: Western Sahara
+    languages: [ar]
+    disputed: true
+    laws:
+      - under_law_of: MA
+        languages: [ar, zgh]
+        note: >-
+          Under Article 5 of the Moroccan constitution of 2011, Arabic and Amazigh are
+          the official languages. Morocco considers Western Sahara part of its southern
+          regions, such as MA-11 and MA-12.
+    note: >-
+      The United Nations lists Western Sahara as a non-self-governing territory. Morocco
+      administers most of it and considers it part of Morocco; the Sahrawi Arab
+      Democratic Republic, see Q40362, claims all of it and controls the area east of
+      the Moroccan sand wall. Arabic is official under the law of both sides, so this
+      entry gives Arabic, and its laws give Moroccan law, which also makes Amazigh
+      official. Spanish and Hassaniya Arabic are widely used, but official under neither
+      side's law; Morocco's constitution protects Hassaniya as part of Moroccan culture.
+
+  - wikidata_id: Q40362
+    name: Sahrawi Arab Democratic Republic
+    languages: [ar]
+    disputed: true
+    note: >-
+      The Sahrawi Arab Democratic Republic, proclaimed by the Polisario Front in 1976,
+      claims Western Sahara, see EH, and is recognised by a number of states and the
+      African Union. Under Article 3 of its constitution, adopted in 2015
+      (https://ictpolicyafrica.org/api/files/1569993717834j6tser66c6h.pdf), "the
+      official national language shall be Arabic". Spanish is widely used, but the
+      constitution does not mention it.

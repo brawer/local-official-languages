@@ -68,7 +68,8 @@ Q3214 DE-BB DE -> de-DE dsb-DE  # Cottbus
 Q1 DE-SN DE -> de-DE  # elsewhere in Saxony
 # Disputed areas: the areas passed around a place decide whose law applies.
 Q7525 Q756294 UA -> uk-UA  # Sevastopol, Ukrainian law
-Q7525 Q15966495 RU -> ru-RU  # Sevastopol, Russian admin.
+Q7525 Q15966495 RU -> ru-RU  # Sevastopol, Russian law
+Q7525 ->  # Sevastopol, no side: its laws share no language
 UA-43 UA -> ru-UA uk-UA
 Q1 Q15966495 RU -> ru-RU uk-RU crh-RU
 Q23681 -> tr  # Northern Cyprus
@@ -88,6 +89,7 @@ Q79863 Q23427 -> os ru  # Tskhinvali, South Ossetian law
 Q1 GE-AJ GE -> ka-GE  # a village in Adjara
 Q2507200 XK -> sq-XK bs-XK tr-XK sr-XK  # Prizren, Kosovo's law
 Q2507200 RS-KM RS -> sq-RS sr-RS  # Prizren, Serbia's law
+Q2507200 -> sq sr  # Prizren, no side: what both laws make official
 Q794116 XK -> tr-XK sq-XK sr-XK  # Mamusha, Kosovo's law
 Q794116 RS-KM RS -> tr-RS sr-RS  # Mamusha, Serbia's law
 Q2048354 XK -> sr-XK sq-XK  # Leposavić, Kosovo's law

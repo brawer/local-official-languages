@@ -47,8 +47,10 @@ Four tools work on this data:
   that is no longer needed. The output leaves this field out.
 - Wikidata IDs are well-formed and unique. Whether an ID refers to the right place
   is not checked.
-- Subdivisions and municipalities refer to countries and subdivisions that are
-  defined in the source data.
+- Subdivisions refer to countries, and places to countries, subdivisions or
+  other places, that are defined in the source data. Following `part_of`
+  upwards reaches a country, and, for a place under several laws, the country
+  of each law.
 - A subdivision with a `parent`, such as a province within its region, has the
   same `languages` and `child_default` as the parent. The copy lets clients look
   up either ISO code, and the check keeps the two from drifting apart.
@@ -131,9 +133,9 @@ municipalities merge.
 ### One source file per country
 
 `data/001.yaml` lists the countries; 001 is the region code for the world.
-`data/XX.yaml` holds the subdivisions and municipalities of country XX, so
-`lol-seed` only ever rewrites the file of the country it seeds, and changes stay
-small to review. `lol-validate` checks that every entry is in the right file, and
+`data/XX.yaml` holds the subdivisions and places of country XX, so `lol-seed`
+only ever rewrites the file of the country it seeds, and changes stay small to
+review. Disputed entries go in `data/disputed/` instead; see below. `lol-validate` checks that every entry is in the right file, and
 reports errors with the file name and line.
 
 ### YAML source, JSON output
@@ -141,8 +143,8 @@ reports errors with the file name and line.
 YAML is easy to read and review, and it allows comments. Compiling it to JSON means
 that consumers don't need a YAML parser.
 
-In the output, countries and subdivisions are keyed by ISO code, and municipalities
-by Wikidata ID, so consumers can look up entries directly. `lol-compile` sorts all
+In the output, countries and subdivisions are keyed by ISO code, and places by
+Wikidata ID, so consumers can look up entries directly. `lol-compile` sorts all
 entries by key, so the same input always produces the same JSON file.
 
 Some places have more than one ISO code. Åland is a country, AX, and also a
@@ -154,53 +156,13 @@ part of SJ. It is not for disputed areas, where different laws apply: those get
 separate entries, marked `disputed`, under the Wikidata item for each claimant's
 entity.
 
-A disputed area is claimed by more than one country, and each may apply its own
-law. This project wants to stay out of geopolitics as much as it can. It records
-what each side's law says, and intentionally leaves the choice of side to the
-clients of the dataset, such as mapping services, which usually have to decide on
-a viewpoint for their maps anyway. Entries for disputed areas are marked
-`disputed`, and the areas that the client passes around a place decide whose law
-applies. There are two cases.
-
-- **Separate Wikidata items.** Wikidata often has one item per regime: Ukraine's
-  Autonomous Republic of Crimea (Q756294) and the Republic of Crimea that Russia
-  set up (Q15966495). Each gets its own entry. The ISO code goes with the entity
-  ISO assigns it to, here UA-43. An entry for an entity without an ISO code has no
-  `code` and no `country`, is keyed by its Wikidata ID, and names the country
-  whose law set it up in `under_law_of`, such as `under_law_of: RU`. A
-  self-declared state, such as Northern Cyprus, has no such field.
-- **One Wikidata item.** Sevastopol is one city, whoever runs it, so Wikidata has
-  one item, Q7525. Its entry gives the languages under the country ISO assigns it
-  to, and `alternatives` the languages under another country's law, such as
-  `{under_law_of: RU, languages: [ru]}`. In the lookup file, such a place maps
-  to an object, `{"*": …, "RU": …}`, and the lookup uses an alternative whose
-  country code appears later in the client's list: `[Q7525, Q15966495, RU]` gives
-  Russian, `[Q7525, Q756294, UA]` Ukrainian. Places in Kosovo work the same way:
-  Prizren has the languages under Kosovo's law, and an alternative under Serbia's,
-  which `[Prizren, RS-KM, RS]` selects.
-
-`under_law_of` names whose law gives the languages. It says nothing about who
-runs the authorities in fact, or who is entitled to the area.
-
-Kosovo has no code in ISO 3166-1. The dataset uses `XK`, a code that ISO leaves
-for user assignment, because the Unicode Consortium uses it in
-[CLDR](https://cldr.unicode.org/), and with it [ICU](https://icu.unicode.org/)
-and the many libraries built on CLDR data; the European Commission and others use
-it too. ISO 3166-2 lists the area under Serbia as `RS-KM`, which gives Serbia's
-law. Serbia's rule for minority languages depends on its latest census, which has
-not covered Kosovo since 2002, so the dataset applies it to Kosovo's census of
-2024, and says so in the notes. The data says nothing about which country a place is in, which also
-keeps the lookup file small: it holds only places whose languages differ from
-their surroundings. Both fields are only allowed on entries marked `disputed`.
-
 `lol-compile` also writes a compact lookup file, `local-official-languages.lookup.json`,
 for clients that only need the answer, such as a web page. It lists each distinct
 list of languages once, most used first. A map from keys to indexes then gives each
 place, under its Wikidata ID and, for countries and subdivisions, also under its ISO
 code. An area whose default differs from its own languages gets a pair of indexes.
-A municipality whose languages are the default of its subdivision is left out, so
-the source may list such municipalities for documentation without bloating the
-file. Clients pass a place with the areas around it, finest first, and
+A place whose languages are the default of the area it is part of is left out, so
+the source may list such places for documentation without bloating the file. Clients pass a place with the areas around it, finest first, and
 [examples/lookup.py](examples/lookup.py) shows the lookup. With about 1,200 keys and
 under 300 distinct lists, the file is a sixth of the size of the full JSON, and
 parses into a flat map instead of a thousand nested objects.
@@ -209,6 +171,73 @@ The source uses short tags, such as `de`. In the output, `lol-compile` adds the
 region of the country, such as `de-CH`, unless the tag already has one. Clients
 need to know the country anyway, so a more specific tag costs them nothing, and it
 helps with choosing spelling and formats: Swiss German, for example, has no ß.
+
+### Places
+
+Below the subdivisions, the dataset has `places`: municipalities, villages and
+other places, keyed by Wikidata ID. Each names the area it is part of in
+`part_of`: a country code, a subdivision code, or the Wikidata ID of another
+place, so a village can be part of its municipality. Countries name their
+levels differently, and the lookup doesn't need to know the level, so the
+dataset has no fixed levels below the subdivisions. `lol-validate` checks that
+`part_of` names an entry of the dataset, and that following it upwards reaches a
+country without going in a loop. The country isn't written in the entry, but
+follows from the chain, and decides the file the place goes in and the region of
+its language tags. Whether `part_of` matches reality isn't checked, since the
+check runs offline.
+
+### Disputed areas
+
+A disputed area is claimed by more than one country, and each may apply its own
+law. This project wants to stay out of geopolitics as much as it can. It records
+what each side's law says, and intentionally leaves the choice of side to the
+clients of the dataset, such as mapping services, which usually have to decide on
+a viewpoint for their maps anyway. Entries for disputed areas are marked
+`disputed`, and the areas that the client passes around a place decide whose law
+applies. So that no country's file holds them, they go in `data/disputed/`, one
+file per dispute, such as `data/disputed/western-sahara.yaml`. There are two
+cases.
+
+- **Separate Wikidata items.** Wikidata often has one item per regime: Western
+  Sahara (Q6250), which the UN lists as a non-self-governing territory, and the
+  Sahrawi Arab Democratic Republic (Q40362), which claims it. Each gets its own
+  entry. The ISO code goes with the entity ISO assigns it to, here EH. An entry
+  for an entity without an ISO code has no `code` and no `country`, and is keyed
+  by its Wikidata ID. If another country's law set it up, `under_law_of` names
+  that country; a self-declared state, such as the Sahrawi Republic, has no such
+  field.
+- **One entry, several laws.** Western Sahara is one territory with one ISO code,
+  whoever runs it. Its entry lists the languages under each country's law in
+  `laws`, such as `{under_law_of: MA, languages: [ar, zgh]}` for Morocco, which
+  administers most of it. No law is the main one: every law has the same fields,
+  and the laws are sorted by country code. A place under several laws has a
+  `part_of` in each law instead of one of its own, since the area it is part of
+  depends on the law: Prizren is part of `XK` under Kosovo's law, and of `RS-KM`
+  under Serbia's. Next to `laws`, the entry may list in `languages` what every
+  law makes official, such as Arabic for Western Sahara, for clients that pick no
+  side.
+
+  In the lookup file, such a place maps to an object, `{"*": …, "MA": …}`, and the
+  lookup uses a law whose country code appears later in the client's list:
+  `[Laayoune, EH, MA]` gives Arabic and Amazigh under Moroccan law. Without such a
+  code, `[Laayoune, EH]` gives `"*"`, the languages every law makes official. If
+  the laws share none, there is no `"*"`, and the lookup goes on to the next area
+  outwards, as for a place the dataset doesn't know.
+
+`under_law_of` names whose law gives the languages. It says nothing about who
+runs the authorities in fact, or who is entitled to the area. The data says
+nothing about which country a place is in, which also keeps the lookup file
+small: it holds only places whose languages differ from their surroundings. Both
+`under_law_of` and `laws` are only allowed on entries marked `disputed`.
+
+Kosovo has no code in ISO 3166-1. The dataset uses `XK`, a code that ISO leaves
+for user assignment, because the Unicode Consortium uses it in
+[CLDR](https://cldr.unicode.org/), and with it [ICU](https://icu.unicode.org/)
+and the many libraries built on CLDR data; the European Commission and others use
+it too. ISO 3166-2 lists the area under Serbia as `RS-KM`, which gives Serbia's
+law. Serbia's rule for minority languages depends on its latest census, which has
+not covered Kosovo since 2002, so the dataset applies it to Kosovo's census of
+2024, and says so in the notes.
 
 ### CLDR for validation only
 

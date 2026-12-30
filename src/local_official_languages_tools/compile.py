@@ -17,7 +17,12 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from local_official_languages_tools.dataset import DATA_DIR, merge_sources, read_sources
+from local_official_languages_tools.dataset import (
+    DATA_DIR,
+    merge_sources,
+    place_country,
+    read_sources,
+)
 from local_official_languages_tools.rustgen import rust_source
 from local_official_languages_tools.validate import localize_tag
 
@@ -70,20 +75,31 @@ def _disputed(entry: dict[str, Any]) -> dict[str, Any]:
     if not entry.get("disputed"):
         return {}
     admin = entry.get("under_law_of")
-    alternatives = [
+    laws = [
         {
-            "under_law_of": alt["under_law_of"],
-            "languages": _localize(alt["languages"], alt["under_law_of"]),
+            "under_law_of": law["under_law_of"],
+            **({"part_of": law["part_of"]} if "part_of" in law else {}),
+            "languages": _localize(law["languages"], law["under_law_of"]),
             "child_default": _localize(
-                alt.get("child_default", []), alt["under_law_of"]
+                law.get("child_default", []), law["under_law_of"]
             ),
         }
-        for alt in entry.get("alternatives", [])
+        for law in entry.get("laws", [])
     ]
     return {
         "disputed": True,
         **({"under_law_of": admin} if admin else {}),
-        **({"alternatives": alternatives} if alternatives else {}),
+        **({"laws": laws} if laws else {}),
+    }
+
+
+def _area(entry: dict[str, Any], region: str | None) -> dict[str, Any]:
+    """The languages of a country or subdivision, and its laws if disputed."""
+    if "languages" not in entry:
+        return {"languages": None, "child_default": []}
+    return {
+        "languages": _localize(entry["languages"], region),
+        "child_default": _localize(entry.get("child_default", []), region),
     }
 
 
@@ -94,7 +110,7 @@ def compile_runtime_dataset(
 ) -> dict[str, Any]:
     countries_list = data.get("countries", [])
     subdivisions_list = data.get("subdivisions", [])
-    municipalities_list = data.get("municipalities", [])
+    places_list = data.get("places", [])
 
     countries_by_code: dict[str, dict[str, Any]] = {}
     for entry in sorted(countries_list, key=_key):
@@ -102,8 +118,7 @@ def compile_runtime_dataset(
         countries_by_code[_key(entry)] = {
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": _localize(entry["languages"], region),
-            "child_default": _localize(entry.get("child_default", []), region),
+            **_area(entry, region),
             **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
             **_disputed(entry),
         }
@@ -115,23 +130,33 @@ def compile_runtime_dataset(
             "country": entry.get("country"),
             "wikidata_id": entry["wikidata_id"],
             "name": entry["name"],
-            "languages": _localize(entry["languages"], region),
-            "child_default": _localize(entry.get("child_default", []), region),
+            **_area(entry, region),
             **({"parent": entry["parent"]} if entry.get("parent") else {}),
             **({"aliases": entry["aliases"]} if entry.get("aliases") else {}),
             **_disputed(entry),
         }
 
-    municipalities_by_qid: dict[str, dict[str, Any]] = {}
-    for entry in sorted(
-        municipalities_list, key=lambda e: str(e.get("wikidata_id", ""))
-    ):
-        qid = entry["wikidata_id"]
-        municipalities_by_qid[qid] = {
+    subdivision_countries = {
+        code: area["country"] for code, area in subdivisions_by_code.items()
+    }
+    places_source = {e["wikidata_id"]: e for e in places_list}
+    places_by_qid: dict[str, dict[str, Any]] = {}
+    for qid in sorted(places_source, key=lambda q: int(q[1:])):
+        entry = places_source[qid]
+        country = None
+        if "part_of" in entry:
+            country = place_country(
+                entry["part_of"], subdivision_countries, places_source
+            )
+        languages = entry.get("languages")
+        places_by_qid[qid] = {
             "name": entry["name"],
-            "country": entry.get("country"),
-            "subdivision": entry.get("subdivision"),
-            "languages": _localize(entry["languages"], entry.get("country")),
+            **(
+                {"part_of": entry["part_of"], "country": country}
+                if "part_of" in entry
+                else {}
+            ),
+            "languages": None if languages is None else _localize(languages, country),
             **_disputed(entry),
         }
 
@@ -141,7 +166,7 @@ def compile_runtime_dataset(
         },
         "countries": countries_by_code,
         "subdivisions": subdivisions_by_code,
-        "municipalities": municipalities_by_qid,
+        "places": places_by_qid,
     }
 
 
@@ -156,45 +181,62 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
     subdivisions, also under its ISO code and any aliases. Its value indexes
     `languages`, a table of distinct language lists, most used first. An area
     whose default for the places within it differs from its own languages has a
-    pair:
-    [languages, default]. A municipality whose languages are the default of
-    its subdivision (or country) is left out, since the lookup finds that
-    default anyway.
+    pair: [languages, default]. A place whose languages are the default of the
+    area it is part of is left out, since the lookup finds that default anyway.
 
-    A disputed place with alternatives, such as Sevastopol, has an object
-    instead: "*" for the languages under the country ISO assigns it to, and
-    one key per administering country, such as "RU". The lookup uses that key
-    if the country code appears later in the client's list of containing areas.
+    A disputed place under the laws of several countries, such as a town in
+    Western Sahara, has an object instead, with one key per country, such as
+    "MA". The lookup uses that key if the country code appears later in the
+    client's list of containing areas. The key "*", if present, gives the
+    languages that every law makes official, for a list that names no side;
+    without it, the lookup goes on to the next area outwards.
     """
     countries = runtime["countries"]
     subdivisions = runtime["subdivisions"]
+    runtime_places = runtime["places"]
     Pair = tuple[list[str], list[str]]
-    places: dict[str, tuple[Pair, dict[str, Pair]]] = {}
+    places: dict[str, tuple[Pair | None, dict[str, Pair]]] = {}
 
-    def alternatives(place: dict[str, Any], own_is_default: bool) -> dict[str, Pair]:
+    def laws(place: dict[str, Any], own_is_default: bool) -> dict[str, Pair]:
         return {
-            alt["under_law_of"]: (
-                alt["languages"],
-                alt["languages"] if own_is_default else _default(alt),
+            law["under_law_of"]: (
+                law["languages"],
+                law["languages"] if own_is_default else _default(law),
             )
-            for alt in place.get("alternatives", [])
+            for law in place.get("laws", [])
         }
 
     for code, area in [*countries.items(), *subdivisions.items()]:
-        value = ((area["languages"], _default(area)), alternatives(area, False))
+        base = (
+            None if area["languages"] is None else (area["languages"], _default(area))
+        )
+        value = (base, laws(area, False))
         places[code] = places[area["wikidata_id"]] = value
         for alias in area.get("aliases", []):
             places[alias] = value
-    for qid, muni in runtime["municipalities"].items():
-        parent = subdivisions.get(muni["subdivision"]) or countries.get(muni["country"])
-        alts = alternatives(muni, True)
-        if parent is None or alts or muni["languages"] != _default(parent):
-            places[qid] = ((muni["languages"], muni["languages"]), alts)
+
+    def inherited(part_of: str | None) -> list[str] | None:
+        """The languages a place gets from the area it is part of, if known."""
+        if part_of in subdivisions:
+            return _default(subdivisions[part_of])
+        if part_of in countries:
+            return _default(countries[part_of])
+        parent = runtime_places.get(part_of or "")
+        if parent is None or "laws" in parent:
+            return None
+        return parent["languages"]
+
+    for qid, place in runtime_places.items():
+        own = place["languages"]
+        place_laws = laws(place, True)
+        base = None if own is None else (own, own)
+        if place_laws or own != inherited(place.get("part_of")):
+            places[qid] = (base, place_laws)
 
     usage = Counter(
         tuple(lang)
         for base, alts in places.values()
-        for pair in (base, *alts.values())
+        for pair in ((base,) if base else ()) + tuple(alts.values())
         for lang in pair
     )
     table = sorted(usage, key=lambda lang: (-usage[lang], lang))
@@ -204,13 +246,14 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
         own, default = (index[tuple(lang)] for lang in pair)
         return own if own == default else [own, default]
 
-    def encode(value: tuple[Pair, dict[str, Pair]]) -> Any:
+    def encode(value: tuple[Pair | None, dict[str, Pair]]) -> Any:
         base, alts = value
         if not alts:
+            assert base is not None
             return encode_pair(base)
         return {
-            "*": encode_pair(base),
-            **{admin: encode_pair(alts[admin]) for admin in sorted(alts)},
+            **({"*": encode_pair(base)} if base else {}),
+            **{country: encode_pair(alts[country]) for country in sorted(alts)},
         }
 
     return {

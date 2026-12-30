@@ -2,10 +2,10 @@
 # SPDX-License-Identifier: CC0-1.0
 ---
 
-municipalities:
+places:
   - wikidata_id: Q571503
     name: Antau
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -15,7 +15,7 @@ municipalities:
 
   - wikidata_id: Q661709
     name: Baumgarten
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -25,7 +25,7 @@ municipalities:
 
   - wikidata_id: Q871356
     name: Bleiburg
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -35,7 +35,7 @@ municipalities:
 
   - wikidata_id: Q533718
     name: Draßburg
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -45,7 +45,7 @@ municipalities:
 
   - wikidata_id: Q284179
     name: Ebenthal in Kärnten
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -55,7 +55,7 @@ municipalities:
 
   - wikidata_id: Q702095
     name: Eisenkappel-Vellach
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -65,7 +65,7 @@ municipalities:
 
   - wikidata_id: Q672557
     name: Feistritz im Rosental
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -75,7 +75,7 @@ municipalities:
 
   - wikidata_id: Q664452
     name: Feistritz ob Bleiburg
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -85,7 +85,7 @@ municipalities:
 
   - wikidata_id: Q610514
     name: Ferlach
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -95,7 +95,7 @@ municipalities:
 
   - wikidata_id: Q277430
     name: Frankenau-Unterpullendorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -105,7 +105,7 @@ municipalities:
 
   - wikidata_id: Q671487
     name: Globasnitz
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -115,7 +115,7 @@ municipalities:
 
   - wikidata_id: Q639494
     name: Großwarasdorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -125,7 +125,7 @@ municipalities:
 
   - wikidata_id: Q661097
     name: Güttenbach
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -135,7 +135,7 @@ municipalities:
 
   - wikidata_id: Q662512
     name: Hornstein
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -145,7 +145,7 @@ municipalities:
 
   - wikidata_id: Q174150
     name: Kaisersdorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -155,7 +155,7 @@ municipalities:
 
   - wikidata_id: Q662564
     name: Klingenbach
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -165,7 +165,7 @@ municipalities:
 
   - wikidata_id: Q662465
     name: Ludmannsdorf
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -175,7 +175,7 @@ municipalities:
 
   - wikidata_id: Q543326
     name: Neuberg im Burgenland
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -185,7 +185,7 @@ municipalities:
 
   - wikidata_id: Q650614
     name: Neudorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -195,7 +195,7 @@ municipalities:
 
   - wikidata_id: Q698544
     name: Neuhaus
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -205,7 +205,7 @@ municipalities:
 
   - wikidata_id: Q871518
     name: Nikitsch
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -215,7 +215,7 @@ municipalities:
 
   - wikidata_id: Q252982
     name: Oberpullendorf
-    country: AT
+    part_of: AT
     languages: [de, hu]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -225,7 +225,7 @@ municipalities:
 
   - wikidata_id: Q671259
     name: Oberwart
-    country: AT
+    part_of: AT
     languages: [de, hu]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -235,7 +235,7 @@ municipalities:
 
   - wikidata_id: Q662682
     name: Oslip
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -245,7 +245,7 @@ municipalities:
 
   - wikidata_id: Q635272
     name: Pama
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -255,7 +255,7 @@ municipalities:
 
   - wikidata_id: Q660886
     name: Parndorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -265,7 +265,7 @@ municipalities:
 
   - wikidata_id: Q664587
     name: Rosegg
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -275,7 +275,7 @@ municipalities:
 
   - wikidata_id: Q663379
     name: Rotenturm an der Pinka
-    country: AT
+    part_of: AT
     languages: [de, hr, hu]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -287,7 +287,7 @@ municipalities:
 
   - wikidata_id: Q662392
     name: Sankt Jakob im Rosental
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -297,7 +297,7 @@ municipalities:
 
   - wikidata_id: Q875824
     name: Sankt Margareten im Rosental
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -307,7 +307,7 @@ municipalities:
 
   - wikidata_id: Q281215
     name: Schachendorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -317,7 +317,7 @@ municipalities:
 
   - wikidata_id: Q370131
     name: Schandorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -327,7 +327,7 @@ municipalities:
 
   - wikidata_id: Q663474
     name: Siegendorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -337,7 +337,7 @@ municipalities:
 
   - wikidata_id: Q664396
     name: Sittersdorf
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -347,7 +347,7 @@ municipalities:
 
   - wikidata_id: Q662618
     name: Steinbrunn
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -357,7 +357,7 @@ municipalities:
 
   - wikidata_id: Q301284
     name: Stinatz
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -367,7 +367,7 @@ municipalities:
 
   - wikidata_id: Q432379
     name: Trausdorf an der Wulka
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -377,7 +377,7 @@ municipalities:
 
   - wikidata_id: Q661308
     name: Unterwart
-    country: AT
+    part_of: AT
     languages: [de, hu]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -387,7 +387,7 @@ municipalities:
 
   - wikidata_id: Q476969
     name: Weiden bei Rechnitz
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -397,7 +397,7 @@ municipalities:
 
   - wikidata_id: Q663414
     name: Weingraben
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -407,7 +407,7 @@ municipalities:
 
   - wikidata_id: Q663259
     name: Wulkaprodersdorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -417,7 +417,7 @@ municipalities:
 
   - wikidata_id: Q662589
     name: Zagersdorf
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -427,7 +427,7 @@ municipalities:
 
   - wikidata_id: Q187493
     name: Zell
-    country: AT
+    part_of: AT
     languages: [de, sl]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a
@@ -437,7 +437,7 @@ municipalities:
 
   - wikidata_id: Q203191
     name: Zillingtal
-    country: AT
+    part_of: AT
     languages: [de, hr]
     note: >-
       Under section 13 and Annex 2 of the Ethnic Groups Act (Volksgruppengesetz), a

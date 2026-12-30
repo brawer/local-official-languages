@@ -47,6 +47,16 @@ which only Turkey recognizes. ISO 3166 lists it in the Kyrenia district
 ('tr',)
 >>> official_languages(["Q206760", "CY-06", "CY"])
 ('el-CY', 'tr-CY')
+
+Some disputed areas are one entry under the law of several countries, such as
+Western Sahara (EH), whose larger part Morocco administers. A country code later
+in the chain picks the law. Without one, the answer is what every law makes
+official, or, if they share nothing, the default of the next area outwards:
+
+>>> official_languages(["Q47837", "EH", "MA"])
+('ar-MA', 'zgh-MA')
+>>> official_languages(["Q47837", "EH"])
+('ar-EH',)
 """
 
 from __future__ import annotations
@@ -63,10 +73,11 @@ Place = str | int
 
 Languages = tuple[str, ...]
 
-# (own languages, default for the places within, alternatives by the code of
-# the administering country, or None)
-_Alternatives = dict[str, tuple[Languages, Languages]]
-_Entry = tuple[Languages, Languages, _Alternatives | None]
+# (own languages, default for the places within, laws by country code, or
+# None). Own and default are None for a disputed place whose laws share no
+# languages.
+_Laws = dict[str, tuple[Languages, Languages]]
+_Entry = tuple[Languages | None, Languages | None, _Laws | None]
 
 _WIKIDATA_ID = re.compile(r"Q[1-9][0-9]*")
 
@@ -83,12 +94,17 @@ def _load() -> tuple[str, dict[int | str, _Entry]]:
 
     places: dict[int | str, _Entry] = {}
     for key, value in lookup["places"].items():
-        alternatives = None
-        if isinstance(value, dict):
-            alternatives = {k: pair(v) for k, v in value.items() if k != "*"}
-            value = value["*"]
         key = int(key[1:]) if _WIKIDATA_ID.fullmatch(key) else key
-        places[key] = (*pair(value), alternatives)
+        if isinstance(value, dict):
+            laws = {k: pair(v) for k, v in value.items() if k != "*"}
+            if "*" in value:
+                own, default = pair(value["*"])
+                places[key] = (own, default, laws)
+            else:
+                places[key] = (None, None, laws)
+        else:
+            own, default = pair(value)
+            places[key] = (own, default, None)
     return lookup["meta"]["version"], places
 
 
@@ -123,20 +139,23 @@ def official_languages(chain: Iterable[Place]) -> tuple[str, ...]:
     languages. Otherwise it is the default of the innermost area around it that
     the dataset knows. If no place in the chain is known, the result is empty.
 
-    For a disputed place with a single Wikidata item, such as Sevastopol, the
-    country codes that come later in the chain decide whose law applies; see
-    the module documentation.
+    For a disputed place under the laws of several countries, such as Western
+    Sahara, the country codes that come later in the chain decide whose law
+    applies; see the module documentation.
     """
     keys: Sequence[int | str] = [_key(place) for place in chain]
     for i, key in enumerate(keys):
         entry = _PLACES.get(key)
         if entry is None:
             continue  # Unknown here, try the next area outwards.
-        own, default, alternatives = entry
-        if alternatives:
+        own, default, laws = entry
+        if laws:
             for outer in keys[i + 1 :]:
-                if isinstance(outer, str) and outer in alternatives:
-                    own, default = alternatives[outer]
+                if isinstance(outer, str) and outer in laws:
+                    own, default = laws[outer]
                     break
-        return own if i == 0 else default
+        result = own if i == 0 else default
+        if result is None:
+            continue  # No side chosen, and no languages common to all.
+        return result
     return ()

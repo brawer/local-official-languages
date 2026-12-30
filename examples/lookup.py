@@ -20,11 +20,11 @@ The file has two parts:
   The canton of Bern, for example, is officially bilingual, but most of its
   municipalities only use German.
 
-  A few disputed places, such as Sevastopol, have a single Wikidata item but
-  different languages depending on who administers them. They map to an
-  object: "*" for the languages under the country ISO assigns them to, and a
-  key per administering country, such as "RU". The containing areas that the
-  client passes decide which applies; the dataset itself takes no side.
+  A few disputed places, such as Western Sahara, are one entry under the law of
+  several countries. They map to an object with a key per country, such as
+  "MA", and "*" for the languages that every law makes official, if they share
+  any. The containing areas that the client passes decide which applies; the
+  dataset itself takes no side.
 """
 
 from __future__ import annotations
@@ -45,17 +45,19 @@ def official_languages(lookup: dict[str, Any], place: list[str]) -> list[str]:
 
     If the dataset knows the place itself, the answer is its own languages.
     Otherwise it is the default of the finest area around it that the dataset
-    knows: a municipality is only listed if its languages differ from that
-    default.
+    knows: a place is only listed if its languages differ from that default.
     """
     for i, key in enumerate(place):
         value = lookup["places"].get(key)
         if value is None:
             continue  # Unknown here, try the next coarser area.
         if isinstance(value, dict):
-            # A disputed place, such as Sevastopol: the areas that the client
-            # passes after it decide whose law applies.
-            value = next((value[k] for k in place[i + 1 :] if k in value), value["*"])
+            # A disputed place, such as Western Sahara: the areas that the
+            # client passes after it decide whose law applies.
+            law = next((value[k] for k in place[i + 1 :] if k in value), None)
+            value = law if law is not None else value.get("*")
+            if value is None:
+                continue  # No side chosen, and no languages common to all.
         own, default = value if isinstance(value, list) else (value, value)
         return lookup["languages"][own if i == 0 else default]
     return []

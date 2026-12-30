@@ -19,7 +19,12 @@ from typing import Any
 
 import yaml
 
-from local_official_languages_tools.dataset import DATA_DIR, SECTIONS
+from local_official_languages_tools.dataset import (
+    DATA_DIR,
+    SECTIONS,
+    source_name,
+    source_paths,
+)
 
 # Longer text gets written in YAML's folded block style, wrapped to this width.
 LINE_WIDTH = 88
@@ -63,7 +68,7 @@ def _format_entry(entry: dict[str, Any], indent: int) -> str:
             and value
             and all(isinstance(v, dict) for v in value)
         ):
-            # A list of mappings, such as alternatives: one block item each.
+            # A list of mappings, such as laws: one block item each.
             items = (_format_entry(v, indent + 4) for v in value)
             text = "".join(f"\n{' ' * (indent + 2)}- {item}" for item in items)
         elif isinstance(value, list):
@@ -109,8 +114,8 @@ def format_source(source: str) -> str:
 def unformatted(data_dir: Path) -> list[str]:
     """Return the names of the files that lol-format would change."""
     return [
-        path.name
-        for path in sorted(data_dir.glob("*.yaml"))
+        source_name(data_dir, path)
+        for path in source_paths(data_dir)
         if format_source(text := path.read_text(encoding="utf-8")) != text
     ]
 

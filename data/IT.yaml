@@ -893,11 +893,10 @@ subdivisions:
     parent: IT-78
     languages: [it]
 
-municipalities:
+places:
   - wikidata_id: Q333816
     name: Badia
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -907,8 +906,7 @@ municipalities:
 
   - wikidata_id: Q380043
     name: Corvara in Badia
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -918,8 +916,7 @@ municipalities:
 
   - wikidata_id: Q427253
     name: Marebbe
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -929,8 +926,7 @@ municipalities:
 
   - wikidata_id: Q494793
     name: San Martino in Badia
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -940,8 +936,7 @@ municipalities:
 
   - wikidata_id: Q504253
     name: Santa Cristina Valgardena
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -951,8 +946,7 @@ municipalities:
 
   - wikidata_id: Q499129
     name: Selva di Val Gardena
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, it, de]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -962,8 +956,7 @@ municipalities:
 
   - wikidata_id: Q419733
     name: La Valle
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, de, it]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -973,8 +966,7 @@ municipalities:
 
   - wikidata_id: Q255568
     name: Ortisei
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [lld, de, it]
     note: >-
       Article 102 of the autonomy statute protects the Ladin population, and Ladin may
@@ -984,8 +976,7 @@ municipalities:
 
   - wikidata_id: Q6526
     name: Bolzano
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -993,8 +984,7 @@ municipalities:
 
   - wikidata_id: Q244607
     name: Laives
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -1002,8 +992,7 @@ municipalities:
 
   - wikidata_id: Q376275
     name: Bronzolo
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -1011,8 +1000,7 @@ municipalities:
 
   - wikidata_id: Q258810
     name: Salorno sulla Strada del Vino
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -1020,8 +1008,7 @@ municipalities:
 
   - wikidata_id: Q499700
     name: Vadena
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -1029,8 +1016,7 @@ municipalities:
 
   - wikidata_id: Q131605
     name: Merano
-    country: IT
-    subdivision: IT-BZ
+    part_of: IT-BZ
     languages: [it, de]
     note: >-
       German and Italian are equal in South Tyrol. Italian comes first: in the language
@@ -1038,8 +1024,7 @@ municipalities:
 
   - wikidata_id: Q257783
     name: Campitello di Fassa
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1048,8 +1033,7 @@ municipalities:
 
   - wikidata_id: Q258031
     name: Canazei
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1058,8 +1042,7 @@ municipalities:
 
   - wikidata_id: Q295297
     name: Mazzin
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1068,8 +1051,7 @@ municipalities:
 
   - wikidata_id: Q60050
     name: Moena
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1078,8 +1060,7 @@ municipalities:
 
   - wikidata_id: Q44834809
     name: San Giovanni di Fassa
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1088,8 +1069,7 @@ municipalities:
 
   - wikidata_id: Q305698
     name: Soraga di Fassa
-    country: IT
-    subdivision: IT-TN
+    part_of: IT-TN
     languages: [lld, it]
     note: >-
       Legislative Decree 592/1993 lets residents of the Ladin municipalities of the
@@ -1098,8 +1078,7 @@ municipalities:
 
   - wikidata_id: Q546
     name: Trieste
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1109,8 +1088,7 @@ municipalities:
 
   - wikidata_id: Q16934
     name: Duino-Aurisina
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1120,8 +1098,7 @@ municipalities:
 
   - wikidata_id: Q16939
     name: Sgonico
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1131,8 +1108,7 @@ municipalities:
 
   - wikidata_id: Q16935
     name: Monrupino
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1142,8 +1118,7 @@ municipalities:
 
   - wikidata_id: Q16938
     name: San Dorligo della Valle
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1153,8 +1128,7 @@ municipalities:
 
   - wikidata_id: Q16937
     name: Muggia
-    country: IT
-    subdivision: IT-TS
+    part_of: IT-TS
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1164,8 +1138,7 @@ municipalities:
 
   - wikidata_id: Q6596
     name: Gorizia
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1175,8 +1148,7 @@ municipalities:
 
   - wikidata_id: Q53124
     name: Cormons
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1186,8 +1158,7 @@ municipalities:
 
   - wikidata_id: Q53125
     name: Doberdò del Lago
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1197,8 +1168,7 @@ municipalities:
 
   - wikidata_id: Q53133
     name: Monfalcone
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1208,8 +1178,7 @@ municipalities:
 
   - wikidata_id: Q53137
     name: Ronchi dei Legionari
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1219,8 +1188,7 @@ municipalities:
 
   - wikidata_id: Q53141
     name: San Floriano del Collio
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1230,8 +1198,7 @@ municipalities:
 
   - wikidata_id: Q53144
     name: Savogna d'Isonzo
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1241,8 +1208,7 @@ municipalities:
 
   - wikidata_id: Q53138
     name: Sagrado
-    country: IT
-    subdivision: IT-GO
+    part_of: IT-GO
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1252,8 +1218,7 @@ municipalities:
 
   - wikidata_id: Q53245
     name: Cividale del Friuli
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1263,8 +1228,7 @@ municipalities:
 
   - wikidata_id: Q53221
     name: Attimis
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1274,8 +1238,7 @@ municipalities:
 
   - wikidata_id: Q53254
     name: Drenchia
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1285,8 +1248,7 @@ municipalities:
 
   - wikidata_id: Q53256
     name: Faedis
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1296,8 +1258,7 @@ municipalities:
 
   - wikidata_id: Q53267
     name: Grimacco
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1307,8 +1268,7 @@ municipalities:
 
   - wikidata_id: Q53275
     name: Lusevera
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1318,8 +1278,7 @@ municipalities:
 
   - wikidata_id: Q53278
     name: Malborghetto Valbruna
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1329,8 +1288,7 @@ municipalities:
 
   - wikidata_id: Q53296
     name: Nimis
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1340,8 +1298,7 @@ municipalities:
 
   - wikidata_id: Q53320
     name: Prepotto
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1351,8 +1308,7 @@ municipalities:
 
   - wikidata_id: Q53321
     name: Pulfero
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1362,8 +1318,7 @@ municipalities:
 
   - wikidata_id: Q53335
     name: Resia
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1373,8 +1328,7 @@ municipalities:
 
   - wikidata_id: Q53357
     name: San Leonardo
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1384,8 +1338,7 @@ municipalities:
 
   - wikidata_id: Q53358
     name: San Pietro al Natisone
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1395,8 +1348,7 @@ municipalities:
 
   - wikidata_id: Q53367
     name: Stregna
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1406,8 +1358,7 @@ municipalities:
 
   - wikidata_id: Q53364
     name: Savogna
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1417,8 +1368,7 @@ municipalities:
 
   - wikidata_id: Q53374
     name: Taipana
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1428,8 +1378,7 @@ municipalities:
 
   - wikidata_id: Q18801
     name: Tarvisio
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32
@@ -1439,8 +1388,7 @@ municipalities:
 
   - wikidata_id: Q53382
     name: Torreano
-    country: IT
-    subdivision: IT-UD
+    part_of: IT-UD
     languages: [it, sl]
     note: >-
       Law 38/2001 lets residents use Slovene with public offices in the 32

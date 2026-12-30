@@ -26,14 +26,9 @@ def test_adds_region_to_tags(data, cldr_ref):
     assert out["countries"]["CH"]["languages"] == ["de-CH", "fr-CH", "it-CH", "rm-CH"]
     assert out["countries"]["CH"]["child_default"] == ["de-CH"]
     assert out["subdivisions"]["CH-GR"]["child_default"] == ["de-CH"]
-    assert out["municipalities"]["Q64924"]["languages"] == ["rm-CH-sursilv"]
-
-
-def test_keeps_tags_without_country(data, cldr_ref):
-    data["municipalities"][0].update(country=None, subdivision=None, disputed=True)
-    out = compile_runtime_dataset(data, cldr_ref, "0.0.0")
-    assert out["municipalities"]["Q64924"]["languages"] == ["rm-sursilv"]
-    assert out["municipalities"]["Q64924"]["disputed"] is True
+    assert out["places"]["Q64924"]["languages"] == ["rm-CH-sursilv"]
+    assert out["places"]["Q64924"]["country"] == "CH"
+    assert out["places"]["Q64924"]["part_of"] == "CH-GR"
 
 
 def _load_example():
@@ -81,19 +76,32 @@ def test_readme_matches_example(lookup):
         assert repr(tuple(got)) == expected
 
 
-def test_lookup_leaves_out_municipalities_with_the_default(data, cldr_ref):
-    data["municipalities"].append(
+def test_lookup_leaves_out_places_with_the_default(data, cldr_ref):
+    data["places"] += [
         {
             "wikidata_id": "Q66",
             "name": "Chur",
-            "country": "CH",
-            "subdivision": "CH-GR",
+            "part_of": "CH-GR",
             "languages": ["de"],
-        }
-    )
+        },
+        {  # A village of Breil/Brigels, with the languages of Breil/Brigels.
+            "wikidata_id": "Q1",
+            "name": "Danis",
+            "part_of": "Q64924",
+            "languages": ["rm-sursilv"],
+        },
+        {  # A village of Breil/Brigels, with languages of its own.
+            "wikidata_id": "Q2",
+            "name": "Dardin",
+            "part_of": "Q64924",
+            "languages": ["rm-sursilv", "de"],
+        },
+    ]
     out = compile_lookup(compile_runtime_dataset(data, cldr_ref, "0.0.0"))
     assert "Q66" not in out["places"]
     assert "Q64924" in out["places"]  # Breil/Brigels: rm-sursilv
+    assert "Q1" not in out["places"]
+    assert "Q2" in out["places"]
     # Areas are there under both their code and their Wikidata ID, and the
     # canton has a pair: its own languages, and its default.
     assert out["places"]["CH-GR"] == out["places"]["Q11925"]
@@ -102,68 +110,84 @@ def test_lookup_leaves_out_municipalities_with_the_default(data, cldr_ref):
     assert out["languages"][default] == ["de-CH"]
 
 
-def sevastopol(**alt):
-    """A disputed city with one Wikidata item and an alternative regime."""
+def western_sahara():
+    """Western Sahara under the law of each side, with two places in it."""
     return {
         "countries": [
             {
-                "code": "RU",
-                "wikidata_id": "Q159",
-                "name": "Russia",
-                "languages": ["ru"],
+                "code": "EH",
+                "wikidata_id": "Q6250",
+                "name": "Western Sahara",
+                "languages": ["ar"],
+                "disputed": True,
+                "laws": [{"under_law_of": "MA", "languages": ["ar", "zgh"]}],
             },
             {
-                "code": "UA",
-                "wikidata_id": "Q212",
-                "name": "Ukraine",
-                "languages": ["uk"],
+                "code": "MA",
+                "wikidata_id": "Q1028",
+                "name": "Morocco",
+                "languages": ["ar", "zgh"],
+            },
+            {
+                "wikidata_id": "Q40362",
+                "name": "Sahrawi Arab Democratic Republic",
+                "languages": ["ar"],
+                "disputed": True,
             },
         ],
         "subdivisions": [
             {
-                "code": "UA-40",
-                "country": "UA",
-                "wikidata_id": "Q7525",
-                "name": "Sevastopol",
-                "languages": ["uk"],
+                "code": "MA-11",
+                "country": "MA",
+                "wikidata_id": "Q1",
+                "name": "Laâyoune-Sakia El Hamra",
+                "languages": ["ar", "zgh"],
+            }
+        ],
+        "places": [
+            {  # Made up: a town whose laws share no language.
+                "wikidata_id": "Q2",
+                "name": "Town",
                 "disputed": True,
-                "alternatives": [{"under_law_of": "RU", "languages": ["ru"], **alt}],
-            },
-            {
-                "wikidata_id": "Q15966495",
-                "name": "Republic of Crimea",
-                "languages": ["ru", "uk", "crh"],
-                "disputed": True,
-                "under_law_of": "RU",
+                "laws": [
+                    {"under_law_of": "EH", "part_of": "EH", "languages": ["es"]},
+                    {"under_law_of": "MA", "part_of": "MA-11", "languages": ["fr"]},
+                ],
             },
         ],
     }
 
 
-def test_disputed_area_without_code(cldr_ref):
-    out = compile_runtime_dataset(sevastopol(), cldr_ref, "0.0.0")
-    crimea = out["subdivisions"]["Q15966495"]
-    assert crimea["languages"] == ["ru-RU", "uk-RU", "crh-RU"]
-    assert crimea["under_law_of"] == "RU"
-    assert out["subdivisions"]["UA-40"]["alternatives"] == [
-        {"under_law_of": "RU", "languages": ["ru-RU"], "child_default": []}
+def test_laws_in_full_file(cldr_ref):
+    out = compile_runtime_dataset(western_sahara(), cldr_ref, "0.0.0")
+    assert out["countries"]["EH"]["laws"] == [
+        {"under_law_of": "MA", "languages": ["ar-MA", "zgh-MA"], "child_default": []}
     ]
+    assert out["countries"]["Q40362"]["languages"] == ["ar"]
+    town = out["places"]["Q2"]
+    assert town["languages"] is None
+    assert [law["part_of"] for law in town["laws"]] == ["EH", "MA-11"]
 
 
 @pytest.mark.parametrize(
     ("place", "expected"),
     [
-        (["Q7525", "Q756294", "UA"], ["uk-UA"]),
-        (["Q7525", "Q15966495", "RU"], ["ru-RU"]),
-        (["Q7525"], ["uk-UA"]),
-        (["UA-40", "UA"], ["uk-UA"]),
-        # A neighbourhood of Sevastopol that the dataset doesn't know.
-        (["Q1", "Q7525", "RU"], ["ru-RU"]),
-        (["Q1", "Q15966495", "RU"], ["ru-RU", "uk-RU", "crh-RU"]),
+        (["Q47837", "EH", "MA"], ["ar-MA", "zgh-MA"]),
+        (["Q47837", "MA-11", "MA"], ["ar-MA", "zgh-MA"]),
+        # No side chosen: what every law makes official.
+        (["Q47837", "EH"], ["ar-EH"]),
+        (["Q47837", "Q40362"], ["ar"]),
+        (["Q2", "EH"], ["es-EH"]),
+        (["Q2", "MA-11", "MA"], ["fr-MA"]),
+        # No side chosen, and the laws share nothing: the next area outwards.
+        (["Q2", "Q40362"], ["ar"]),
+        (["Q2"], []),
     ],
 )
 def test_lookup_of_disputed_place(cldr_ref, place, expected):
-    lookup = compile_lookup(compile_runtime_dataset(sevastopol(), cldr_ref, "0.0.0"))
+    runtime = compile_runtime_dataset(western_sahara(), cldr_ref, "0.0.0")
+    lookup = compile_lookup(runtime)
+    assert lookup["places"]["Q2"].keys() == {"EH", "MA"}  # no "*"
     assert _load_example().official_languages(lookup, place) == expected
 
 
