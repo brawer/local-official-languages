@@ -48,13 +48,17 @@ which only Turkey recognizes. ISO 3166 lists it in the Kyrenia district
 >>> official_languages(["Q206760", "CY-06", "CY"])
 ('el-CY', 'tr-CY')
 
-Some disputed areas are one entry under the law of several countries, such as
-Western Sahara (EH), whose larger part Morocco administers. A country code later
-in the chain picks the law. Without one, the answer is what every law makes
-official, or, if they share nothing, the default of the next area outwards:
+Some disputed areas are one entry under the law of several sides, such as
+Western Sahara (EH), whose larger part Morocco administers, and which the
+Sahrawi Republic (Q40362) claims. The country code or Wikidata ID of a side,
+later in the chain, picks its law. Without one, the answer is what every law
+makes official, or, if they share nothing, the default of the next area
+outwards:
 
 >>> official_languages(["Q47837", "EH", "MA"])
 ('ar-MA', 'zgh-MA')
+>>> official_languages(["Q47837", "EH", "Q40362"])
+('ar',)
 >>> official_languages(["Q47837", "EH"])
 ('ar-EH',)
 """
@@ -76,42 +80,10 @@ Languages = tuple[str, ...]
 # (own languages, default for the places within, laws by country code, or
 # None). Own and default are None for a disputed place whose laws share no
 # languages.
-_Laws = dict[str, tuple[Languages, Languages]]
+_Laws = dict[int | str, tuple[Languages, Languages]]
 _Entry = tuple[Languages | None, Languages | None, _Laws | None]
 
 _WIKIDATA_ID = re.compile(r"Q[1-9][0-9]*")
-
-
-def _load() -> tuple[str, dict[int | str, _Entry]]:
-    lookup = json.loads(
-        files(__package__).joinpath("lookup.json").read_text(encoding="utf-8")
-    )
-    languages = [tuple(langs) for langs in lookup["languages"]]
-
-    def pair(value: int | list[int]) -> tuple[Languages, Languages]:
-        own, default = (value, value) if isinstance(value, int) else value
-        return languages[own], languages[default]
-
-    places: dict[int | str, _Entry] = {}
-    for key, value in lookup["places"].items():
-        key = int(key[1:]) if _WIKIDATA_ID.fullmatch(key) else key
-        if isinstance(value, dict):
-            laws = {k: pair(v) for k, v in value.items() if k != "*"}
-            if "*" in value:
-                own, default = pair(value["*"])
-                places[key] = (own, default, laws)
-            else:
-                places[key] = (None, None, laws)
-        else:
-            own, default = pair(value)
-            places[key] = (own, default, None)
-    return lookup["meta"]["version"], places
-
-
-DATASET_VERSION, _PLACES = _load()
-"""The version of the dataset in this package, such as "0.2.0"."""
-
-__version__ = DATASET_VERSION
 
 
 def _key(place: Place) -> int | str:
@@ -129,6 +101,38 @@ def _key(place: Place) -> int | str:
     if isinstance(place, bool) or not isinstance(place, (int, str)):
         raise TypeError(f"not a Wikidata ID or ISO code: {place!r}")
     return _key(str(place)) if isinstance(place, str) else int(place)
+
+
+def _load() -> tuple[str, dict[int | str, _Entry]]:
+    lookup = json.loads(
+        files(__package__).joinpath("lookup.json").read_text(encoding="utf-8")
+    )
+    languages = [tuple(langs) for langs in lookup["languages"]]
+
+    def pair(value: int | list[int]) -> tuple[Languages, Languages]:
+        own, default = (value, value) if isinstance(value, int) else value
+        return languages[own], languages[default]
+
+    places: dict[int | str, _Entry] = {}
+    for key, value in lookup["places"].items():
+        key = int(key[1:]) if _WIKIDATA_ID.fullmatch(key) else key
+        if isinstance(value, dict):
+            laws = {_key(k): pair(v) for k, v in value.items() if k != "*"}
+            if "*" in value:
+                own, default = pair(value["*"])
+                places[key] = (own, default, laws)
+            else:
+                places[key] = (None, None, laws)
+        else:
+            own, default = pair(value)
+            places[key] = (own, default, None)
+    return lookup["meta"]["version"], places
+
+
+DATASET_VERSION, _PLACES = _load()
+"""The version of the dataset in this package, such as "0.2.0"."""
+
+__version__ = DATASET_VERSION
 
 
 def official_languages(chain: Iterable[Place]) -> tuple[str, ...]:
@@ -151,7 +155,7 @@ def official_languages(chain: Iterable[Place]) -> tuple[str, ...]:
         own, default, laws = entry
         if laws:
             for outer in keys[i + 1 :]:
-                if isinstance(outer, str) and outer in laws:
+                if outer in laws:
                     own, default = laws[outer]
                     break
         result = own if i == 0 else default

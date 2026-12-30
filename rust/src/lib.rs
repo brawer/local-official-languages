@@ -61,9 +61,10 @@
 //! assert_eq!(official_languages(&[KYRENIA, CY_06, CY]), ["el-CY", "tr-CY"]);
 //! ```
 //!
-//! Some disputed areas are one entry under the law of several countries, such
-//! as Western Sahara (EH), whose larger part Morocco administers. A country
-//! code later in the chain picks the law. Without one, the answer is what
+//! Some disputed areas are one entry under the law of several sides, such as
+//! Western Sahara (EH), whose larger part Morocco administers, and which the
+//! Sahrawi Republic (Q40362) claims. The country code or Wikidata ID of a
+//! side, later in the chain, picks its law. Without one, the answer is what
 //! every law makes official, or, if they share nothing, the default of the
 //! next area outwards:
 //!
@@ -73,8 +74,10 @@
 //! const LAAYOUNE: Place = Place::Wikidata(47837);
 //! const EH: Place = Place::Iso(IsoCode::parse("EH").unwrap());
 //! const MA: Place = Place::Iso(IsoCode::parse("MA").unwrap());
+//! const SAHRAWI_REPUBLIC: Place = Place::Wikidata(40362);
 //!
 //! assert_eq!(official_languages(&[LAAYOUNE, EH, MA]), ["ar-MA", "zgh-MA"]);
+//! assert_eq!(official_languages(&[LAAYOUNE, EH, SAHRAWI_REPUBLIC]), ["ar"]);
 //! assert_eq!(official_languages(&[LAAYOUNE, EH]), ["ar-EH"]);
 //! ```
 
@@ -200,6 +203,17 @@ fn find(place: &Place) -> Option<&'static Entry> {
     }
 }
 
+/// The key of a law in `data::LAWS`, the same as `_law_key` in rustgen.py: a
+/// Wikidata ID is its number, and an ISO code its eight padded bytes, read as
+/// a big-endian number. An ISO code starts with a letter, so its key is at
+/// least 2^56, and no Wikidata ID gets that large.
+fn law_key(place: &Place) -> u64 {
+    match place {
+        Place::Wikidata(id) => *id,
+        Place::Iso(code) => u64::from_be_bytes(code.0),
+    }
+}
+
 /// The language index of an entry without languages of its own: a disputed
 /// place whose laws share none. `NONE` in rustgen.py.
 const NONE: u16 = u16::MAX;
@@ -210,10 +224,9 @@ const NONE: u16 = u16::MAX;
 fn resolve(entry: &Entry, outer: &[Place]) -> Option<(u16, u16)> {
     let laws = data::LAWS[usize::from(entry.laws)];
     for place in outer {
-        if let Place::Iso(code) = place {
-            if let Some((_, own, default)) = laws.iter().find(|law| law.0 == code.0) {
-                return Some((*own, *default));
-            }
+        let key = law_key(place);
+        if let Some((_, own, default)) = laws.iter().find(|law| law.0 == key) {
+            return Some((*own, *default));
         }
     }
     (entry.own != NONE).then_some((entry.own, entry.default))

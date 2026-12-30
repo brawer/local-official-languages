@@ -48,19 +48,22 @@ def place_country(
     part_of: Any,
     subdivision_countries: dict[str, str],
     places: dict[str, dict[str, Any]],
+    states: frozenset[str] = frozenset(),
 ) -> str | None:
-    """Follow part_of upwards to a country code, or return None.
+    """Follow part_of upwards to a country, or return None.
 
-    part_of is a country code, a subdivision code, or the Wikidata ID of
-    another place. The result is None for a loop, an unknown parent, or a
-    parent under several laws, where the chain depends on whose law applies.
+    part_of is a country code, a subdivision code, the Wikidata ID of a state
+    without an ISO code, such as the Sahrawi Republic (Q40362), or the
+    Wikidata ID of another place. The result is a country code, or the
+    Wikidata ID of such a state. It is None for a loop, an unknown parent, or
+    a parent under several laws, where the chain depends on whose law applies.
     """
     seen: set[str] = set()
     while isinstance(part_of, str) and part_of not in seen:
         seen.add(part_of)
         if part_of in subdivision_countries:
             return subdivision_countries[part_of]
-        if _COUNTRY_RE.match(part_of):
+        if _COUNTRY_RE.match(part_of) or part_of in states:
             return part_of
         parent = places.get(part_of)
         if parent is None or "laws" in parent:

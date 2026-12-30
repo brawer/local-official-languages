@@ -209,8 +209,11 @@ cases.
 - **One entry, several laws.** Western Sahara is one territory with one ISO code,
   whoever runs it. Its entry lists the languages under each country's law in
   `laws`, such as `{under_law_of: MA, languages: [ar, zgh]}` for Morocco, which
-  administers most of it. No law is the main one: every law has the same fields,
-  and the laws are sorted by country code. A place under several laws has a
+  administers most of it, and `{under_law_of: Q40362, languages: [ar]}` for the
+  Sahrawi Republic. A state without an ISO code is named by the Wikidata ID of
+  its entry, which must be a disputed country entry without a code. No law is
+  the main one: every law has the same fields, and the laws are sorted, by
+  country code and then by Wikidata ID. A place under several laws has a
   `part_of` in each law instead of one of its own, since the area it is part of
   depends on the law: Prizren is part of `XK` under Kosovo's law, and of `RS-KM`
   under Serbia's. Next to `laws`, the entry may list in `languages` what every
@@ -218,8 +221,10 @@ cases.
   side.
 
   In the lookup file, such a place maps to an object, `{"*": …, "MA": …}`, and the
-  lookup uses a law whose country code appears later in the client's list:
-  `[Laayoune, EH, MA]` gives Arabic and Amazigh under Moroccan law. Without such a
+  lookup uses a law whose country code or Wikidata ID appears later in the
+  client's list: `[Laayoune, EH, MA]` gives Arabic and Amazigh under Moroccan
+  law, and `[Laayoune, EH, Q40362]` Arabic under Sahrawi law. Tags under the law
+  of a state without an ISO code have no region. Without such a
   code, `[Laayoune, EH]` gives `"*"`, the languages every law makes official. If
   the laws share none, there is no `"*"`, and the lookup goes on to the next area
   outwards, as for a place the dataset doesn't know.
