@@ -23,6 +23,361 @@ subdivisions:
       languages; see the municipalities below.
 
 places:
+  - wikidata_id: Q779764
+    name: Bački Breg
+    part_of: Q1030629
+    languages: [hr, sr, hu]
+    note: >-
+      Besides the languages of Sombor, Croatian is in official use in Bački Breg,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 53.2%
+      Croats, 24.8% Serbs, 2.4% Hungarians.
+
+  - wikidata_id: Q385144
+    name: Bački Monoštor
+    part_of: Q1030629
+    languages: [hr, sr, hu]
+    note: >-
+      Besides the languages of Sombor, Croatian is in official use in Bački Monoštor,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 52.1%
+      Croats, 9.5% Serbs, 5.4% Hungarians.
+
+  - wikidata_id: Q1051903
+    name: Svetozar Miletić
+    part_of: Q1030629
+    languages: [hu, hr, sr]
+    note: >-
+      Besides the languages of Sombor, Croatian is in official use in Svetozar Miletić,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 45.9%
+      Hungarians, 18.3% Croats, 17.3% Serbs.
+
+  - wikidata_id: Q1190788
+    name: Banatsko Novo Selo
+    part_of: Q1041943
+    languages: [sr, ro]
+    note: >-
+      Besides the languages of Pančevo, Romanian is in official use in Banatsko Novo
+      Selo, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 65.9%
+      Serbs, 27.7% Romanians.
+
+  - wikidata_id: Q1193911
+    name: Ivanovo
+    part_of: Q1041943
+    languages: [hu, bg, sr]
+    cldr_disagreements: [bg]
+    note: >-
+      Besides the languages of Pančevo, Hungarian and Bulgarian are in official use in
+      Ivanovo, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 40.0%
+      Hungarians, 27.1% Bulgarians, 19.7% Serbs.
+
+  - wikidata_id: Q630429
+    name: Jabuka
+    part_of: Q1041943
+    languages: [sr, mk]
+    cldr_disagreements: [mk]
+    note: >-
+      Besides the languages of Pančevo, Macedonian is in official use in Jabuka,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 51.1%
+      Serbs, 32.5% Macedonians.
+
+  - wikidata_id: Q1000481
+    name: Kačarevo
+    part_of: Q1041943
+    languages: [sr, mk]
+    cldr_disagreements: [mk]
+    note: >-
+      Besides the languages of Pančevo, Macedonian is in official use in Kačarevo,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 66.1%
+      Serbs, 19.2% Macedonians.
+
+  - wikidata_id: Q302117
+    name: Vojlovica
+    part_of: Q1041943
+    languages: [sr, hu]
+    note: >-
+      Besides the languages of Pančevo, Hungarian is in official use in Vojlovica,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The census counts Vojlovica as part of the settlement of Pančevo, so it gives no
+      figures for Vojlovica itself, and the languages keep the order of Pančevo.
+
+  - wikidata_id: Q584694
+    name: Stara Pazova
+    part_of: Q1345447
+    languages: [sr, sk]
+    note: >-
+      Besides the languages of Stara Pazova, Slovak is in official use in Stara Pazova,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 56.2%
+      Serbs, 31.4% Slovaks.
+
+  - wikidata_id: Q907258
+    name: Dobrodol
+    part_of: Q2041648
+    languages: [hu, sr]
+    note: >-
+      Besides the languages of Irig, Hungarian is in official use in Dobrodol, according
+      to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 75.6%
+      Hungarians, 2.4% Serbs.
+
+  - wikidata_id: Q926800
+    name: Šatrinci
+    part_of: Q2041648
+    languages: [hu, sr]
+    note: >-
+      Besides the languages of Irig, Hungarian is in official use in Šatrinci, according
+      to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 63.4%
+      Hungarians, 21.3% Serbs.
+
+  - wikidata_id: Q388532
+    name: Stara Bingula
+    part_of: Q647005
+    languages: [sr, hr, sk, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Besides the languages of Sremska Mitrovica, Slovak, Rusyn and Croatian are in
+      official use in Stara Bingula, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 30.5%
+      Serbs, 28.9% Croats, 16.8% Slovaks, 12.1% Rusyns.
+
+  - wikidata_id: Q567853
+    name: Maradik
+    part_of: Q740472
+    languages: [sr, hu]
+    note: >-
+      Besides the languages of Inđija, Hungarian is in official use in Maradik,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 60.7%
+      Serbs, 24.0% Hungarians.
+
+  - wikidata_id: Q1190927
+    name: Slankamenački Vinogradi
+    part_of: Q740472
+    languages: [sk, sr]
+    note: >-
+      Besides the languages of Inđija, Slovak is in official use in Slankamenački
+      Vinogradi, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 74.8%
+      Slovaks, 9.8% Serbs.
+
+  - wikidata_id: Q1027263
+    name: Stari Slankamen
+    part_of: Q740472
+    languages: [sr, hr]
+    note: >-
+      Besides the languages of Inđija, Croatian is in official use in Stari Slankamen,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 72.0%
+      Serbs, 16.0% Croats.
+
+  - wikidata_id: Q852643
+    name: Kupusina
+    part_of: Q773371
+    languages: [hu, sr]
+    note: >-
+      Besides the languages of Apatin, Hungarian is in official use in Kupusina,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 78.8%
+      Hungarians, 11.8% Serbs.
+
+  - wikidata_id: Q784960
+    name: Sonta
+    part_of: Q773371
+    languages: [hr, sr]
+    note: >-
+      Besides the languages of Apatin, Croatian is in official use in Sonta, according
+      to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 59.4%
+      Croats, 19.5% Serbs.
+
+  - wikidata_id: Q1187051
+    name: Svilojevo
+    part_of: Q773371
+    languages: [hu, sr]
+    note: >-
+      Besides the languages of Apatin, Hungarian is in official use in Svilojevo,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 58.1%
+      Hungarians, 29.5% Serbs.
+
+  - wikidata_id: Q898738
+    name: Lug
+    part_of: Q792224
+    languages: [sk, sr]
+    note: >-
+      Besides the languages of Beočin, Slovak is in official use in Lug, according to
+      the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 96.4%
+      Slovaks, 1.9% Serbs.
+
+  - wikidata_id: Q833500
+    name: Bođani
+    part_of: Q852570
+    languages: [sr, hr, hu, sk]
+    note: >-
+      Besides the languages of Bač, Croatian is in official use in Bođani, according to
+      the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 52.7%
+      Serbs, 15.5% Croats, 4.5% Hungarians, 1.5% Slovaks.
+
+  - wikidata_id: Q1071993
+    name: Plavna
+    part_of: Q852570
+    languages: [sr, hr, hu, sk]
+    note: >-
+      Besides the languages of Bač, Croatian is in official use in Plavna, according to
+      the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 43.6%
+      Serbs, 22.4% Croats, 10.4% Hungarians, 1.9% Slovaks.
+
+  - wikidata_id: Q1072014
+    name: Vajska
+    part_of: Q852570
+    languages: [sr, hu, rom, sk]
+    cldr_disagreements: [rom]
+    note: >-
+      Besides the languages of Bač, Romani is in official use in Vajska, according to
+      the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 41.6%
+      Serbs, 10.8% Hungarians, 1.3% Roma, 1.0% Slovaks.
+
+  - wikidata_id: Q1071667
+    name: Banatska Topola
+    part_of: Q914430
+    languages: [sr, hu]
+    note: >-
+      Besides the languages of Kikinda, Hungarian is in official use in Banatska Topola,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 53.5%
+      Serbs, 40.7% Hungarians.
+
+  - wikidata_id: Q309355
+    name: Kikinda
+    part_of: Q914430
+    languages: [sr, hu]
+    note: >-
+      Besides the languages of Kikinda, Hungarian is in official use in Kikinda,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 74.7%
+      Serbs, 12.6% Hungarians.
+
+  - wikidata_id: Q1042546
+    name: Rusko Selo
+    part_of: Q914430
+    languages: [sr, hu]
+    note: >-
+      Besides the languages of Kikinda, Hungarian is in official use in Rusko Selo,
+      according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 56.5%
+      Serbs, 35.5% Hungarians.
+
+  - wikidata_id: Q519373
+    name: Sajan
+    part_of: Q914430
+    languages: [hu, sr]
+    note: >-
+      Besides the languages of Kikinda, Hungarian is in official use in Sajan, according
+      to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 88.6%
+      Hungarians, 9.0% Serbs.
+
+  - wikidata_id: Q791367
+    name: Batrovci
+    part_of: Q919619
+    languages: [sr, hr, rue, sk]
+    cldr_disagreements: [rue]
+    note: >-
+      Besides the languages of Šid, Croatian is in official use in Batrovci, according
+      to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 67.8%
+      Serbs, 28.4% Croats, 1.2% Rusyns, 0.3% Slovaks.
+
+  - wikidata_id: Q961988
+    name: Ljuba
+    part_of: Q919619
+    languages: [sk, hr, sr, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Besides the languages of Šid, Croatian is in official use in Ljuba, according to
+      the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 53.8%
+      Slovaks, 22.7% Croats, 16.5% Serbs, 0.4% Rusyns.
+
+  - wikidata_id: Q1065838
+    name: Sot
+    part_of: Q919619
+    languages: [sr, hr, sk, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Besides the languages of Šid, Croatian is in official use in Sot, according to the
+      provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      The 2022 census gives no nationality by settlement, so the languages are ordered
+      by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 43.0%
+      Serbs, 40.1% Croats, 3.5% Slovaks, 0.9% Rusyns.
+
   - wikidata_id: Q482146
     name: Ada
     part_of: RS-VO
@@ -56,8 +411,7 @@ places:
       Only Serbian is in official use throughout the municipality
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Hungarian in
-      Kupusina and Svilojevo; Croatian in Sonta. This dataset has no level below the
-      municipality, so they are not listed.
+      Kupusina and Svilojevo; Croatian in Sonta. They are listed as places of their own.
 
   - wikidata_id: Q852570
     name: Bač
@@ -71,8 +425,8 @@ places:
       Ordered by the 2022 census, by nationality
       (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 45.6% Serbs, 5.5%
       Hungarians, 19.8% Slovaks. In addition, some languages are in official use only in
-      certain settlements: Croatian in Bođani and Plavna; Romani in Vajska. This dataset
-      has no level below the municipality, so they are not listed.
+      certain settlements: Croatian in Bođani and Plavna; Romani in Vajska. They are
+      listed as places of their own.
 
   - wikidata_id: Q855709
     name: Bačka Palanka
@@ -135,7 +489,7 @@ places:
       Only Serbian is in official use throughout the municipality
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Slovak in Lug.
-      This dataset has no level below the municipality, so they are not listed.
+      They are listed as places of their own.
 
   - wikidata_id: Q855695
     name: Bečej
@@ -149,18 +503,6 @@ places:
       (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 42.4% Serbs, 40.7%
       Hungarians.
 
-  - wikidata_id: Q876197
-    name: Čoka
-    part_of: RS-VO
-    languages: [hu, sr]
-    note: >-
-      Under the statute of the municipality, Hungarian is in official use throughout its
-      territory besides Serbian, according to the provincial report of 2025
-      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
-      Ordered by the 2022 census, by nationality
-      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 40.6% Serbs, 44.8%
-      Hungarians.
-
   - wikidata_id: Q740472
     name: Inđija
     part_of: RS-VO
@@ -169,8 +511,8 @@ places:
       Only Serbian is in official use throughout the municipality
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Hungarian in
-      Maradik; Slovak in Slankamenački Vinogradi; Croatian in Stari Slankamen. This
-      dataset has no level below the municipality, so they are not listed.
+      Maradik; Slovak in Slankamenački Vinogradi; Croatian in Stari Slankamen. They are
+      listed as places of their own.
 
   - wikidata_id: Q2041648
     name: Irig
@@ -180,8 +522,7 @@ places:
       Only Serbian is in official use throughout the municipality
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Hungarian in
-      Dobrodol and Šatrinci. This dataset has no level below the municipality, so they
-      are not listed.
+      Dobrodol and Šatrinci. They are listed as places of their own.
 
   - wikidata_id: Q614614
     name: Kanjiža
@@ -203,8 +544,8 @@ places:
       Only Serbian is in official use throughout the city
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Hungarian in
-      Banatska Topola, Kikinda, Rusko Selo and Sajan. This dataset has no level below
-      the municipality, so they are not listed.
+      Banatska Topola, Kikinda, Rusko Selo and Sajan. They are listed as places of their
+      own.
 
   - wikidata_id: Q613179
     name: Kovačica
@@ -332,8 +673,7 @@ places:
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Hungarian in
       Vojlovica and Ivanovo; Romanian in Banatsko Novo Selo; Macedonian in Jabuka and
-      Kačarevo; Bulgarian in Ivanovo. This dataset has no level below the municipality,
-      so they are not listed.
+      Kačarevo; Bulgarian in Ivanovo. They are listed as places of their own.
 
   - wikidata_id: Q917286
     name: Plandište
@@ -385,8 +725,8 @@ places:
       Ordered by the 2022 census, by nationality
       (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 63.7% Serbs, 9.2%
       Hungarians. In addition, some languages are in official use only in certain
-      settlements: Croatian in Bački Breg, Bački Monoštor and Svetozar Miletić. This
-      dataset has no level below the municipality, so they are not listed.
+      settlements: Croatian in Bački Breg, Bački Monoštor and Svetozar Miletić. They are
+      listed as places of their own.
 
   - wikidata_id: Q432320
     name: Srbobran
@@ -408,8 +748,8 @@ places:
       Only Serbian is in official use throughout the city
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Slovak in Stara
-      Bingula; Rusyn in Stara Bingula; Croatian in Stara Bingula. This dataset has no
-      level below the municipality, so they are not listed.
+      Bingula; Rusyn in Stara Bingula; Croatian in Stara Bingula. They are listed as
+      places of their own.
 
   - wikidata_id: Q1345447
     name: Stara Pazova
@@ -419,7 +759,7 @@ places:
       Only Serbian is in official use throughout the municipality
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx);
       some languages are in official use only in certain settlements: Slovak in Stara
-      Pazova. This dataset has no level below the municipality, so they are not listed.
+      Pazova. They are listed as places of their own.
 
   - wikidata_id: Q1041949
     name: Subotica
@@ -434,22 +774,6 @@ places:
       (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 30.8% Serbs, 30.0%
       Hungarians, 8.4% Croats. Bunjevac is also in official use since 2021, although
       Bunjevci are 7.3% of the population; it has no language code, so it is not listed.
-
-  - wikidata_id: Q919619
-    name: Šid
-    part_of: RS-VO
-    languages: [sr, sk, rue]
-    cldr_disagreements: [rue]
-    note: >-
-      Under the statute of the municipality, Slovak and Rusyn are in official use
-      throughout its territory besides Serbian, according to the provincial report of
-      2025
-      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
-      Ordered by the 2022 census, by nationality
-      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 79.4% Serbs, 5.4%
-      Slovaks, 3.0% Rusyns. In addition, some languages are in official use only in
-      certain settlements: Croatian in Sot, Ljuba and Batrovci. This dataset has no
-      level below the municipality, so they are not listed.
 
   - wikidata_id: Q855670
     name: Temerin
@@ -514,6 +838,34 @@ places:
       Ordered by the 2022 census, by nationality
       (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 76.7% Serbs, 7.7%
       Hungarians, 1.4% Slovaks, 1.6% Romanians.
+
+  - wikidata_id: Q876197
+    name: Čoka
+    part_of: RS-VO
+    languages: [hu, sr]
+    note: >-
+      Under the statute of the municipality, Hungarian is in official use throughout its
+      territory besides Serbian, according to the provincial report of 2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 40.6% Serbs, 44.8%
+      Hungarians.
+
+  - wikidata_id: Q919619
+    name: Šid
+    part_of: RS-VO
+    languages: [sr, sk, rue]
+    cldr_disagreements: [rue]
+    note: >-
+      Under the statute of the municipality, Slovak and Rusyn are in official use
+      throughout its territory besides Serbian, according to the provincial report of
+      2025
+      (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
+      Ordered by the 2022 census, by nationality
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 79.4% Serbs, 5.4%
+      Slovaks, 3.0% Rusyns. In addition, some languages are in official use only in
+      certain settlements: Croatian in Sot, Ljuba and Batrovci. They are listed as
+      places of their own.
 
   - wikidata_id: Q897234
     name: Žabalj
