@@ -243,6 +243,23 @@ def _validate_under_law_of(
     return value
 
 
+def _without_region(tag: Any) -> Any:
+    """A tag without its region, such as "ar" for "ar-EH"; others unchanged."""
+    if not isinstance(tag, str) or not langcodes.tag_is_valid(tag):
+        return tag
+    lang = langcodes.get(tag)
+    return langcodes.Language.make(
+        language=lang.language, script=lang.script, variants=lang.variants
+    ).to_tag()
+
+
+def _law_order(country: str) -> tuple[int, int, str]:
+    """Sort key of a law: country codes first, then Wikidata IDs by number."""
+    if QID_RE.match(country):
+        return (1, int(country[1:]), country)
+    return (0, 0, country)
+
+
 def _validate_laws(
     entry: dict[str, Any],
     disputed: bool,
@@ -253,11 +270,13 @@ def _validate_laws(
     errors: list[str],
     *,
     place: bool,
+    states: frozenset[str],
 ) -> list[dict[str, Any]]:
     """Check the languages of a place under the law of each side of a dispute.
 
     No side is the main one: each law has the same fields, and the laws are
-    sorted by country code. The entry may also list, in `languages`, those
+    sorted: by country code, then states without one, such as the Sahrawi
+    Republic, by Wikidata ID. The entry may also list, in `languages`, those
     languages that every law makes official, for clients that pick no side.
     Returns the laws whose country code is valid.
     """
@@ -278,7 +297,7 @@ def _validate_laws(
     allowed = {"under_law_of", "languages", "cldr_disagreements", "note"}
     allowed.add("part_of" if place else "child_default")
     valid: list[dict[str, Any]] = []
-    previous = ""
+    previous: tuple[int, int, str] | None = None
     for idx, law in enumerate(laws):
         law_path = f"{path}[{idx}]"
         if not isinstance(law, dict):
@@ -286,15 +305,19 @@ def _validate_laws(
             continue
         _check_extra_keys(law, allowed, law_path, errors)
         country = law.get("under_law_of")
-        if not isinstance(country, str) or country not in cldr_subdivisions:
+        if not isinstance(country, str) or not (
+            country in cldr_subdivisions or country in states
+        ):
             errors.append(
-                f"{law_path}.under_law_of: {country!r} must be a country code"
+                f"{law_path}.under_law_of: {country!r} must be a country code, "
+                "or the Wikidata ID of a disputed state without one"
             )
             country = None
-        elif country <= previous:
+        elif previous is not None and _law_order(country) <= previous:
             errors.append(
                 f"{law_path}.under_law_of: {country!r} must come after "
-                f"{previous!r}; laws are sorted by country code"
+                f"{previous[2]!r}; laws are sorted by country code, then by "
+                "Wikidata ID"
             )
         if place and "part_of" not in law:
             errors.append(f"{law_path}.part_of: required")
@@ -312,14 +335,17 @@ def _validate_laws(
         _validate_locales(law, country, law_path, known_locales, errors)
         _validate_note(law, law_path, errors)
         if country:
-            previous = country
+            previous = _law_order(country)
             valid.append(law)
     common = entry.get("languages")
     if isinstance(common, list):
         entry_path = path.removesuffix(".laws")
         for idx, tag in enumerate(common):
             for law in valid:
-                if tag not in (law.get("languages") or []):
+                # Compare without region: Arabic is official under the law of
+                # Morocco and of the Sahrawi Republic, as ar-MA and ar-EH.
+                law_langs = {_without_region(t) for t in law.get("languages") or []}
+                if _without_region(tag) not in law_langs:
                     errors.append(
                         f"{entry_path}.languages[{idx}]: {tag!r} is not official "
                         f"under the law of {law['under_law_of']}; beside laws, "
@@ -364,6 +390,17 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
     allowed_top = {"countries", "subdivisions", "places"}
     _check_extra_keys(data, allowed_top, "root", errors)
 
+    # States without an ISO code, such as the Sahrawi Republic: a law may
+    # name one by its Wikidata ID.
+    states = frozenset(
+        e["wikidata_id"]
+        for e in data.get("countries") or []
+        if isinstance(e, dict)
+        and e.get("disputed") is True
+        and "code" not in e
+        and isinstance(e.get("wikidata_id"), str)
+    )
+
     def _validate_area_laws(entry: dict[str, Any], disputed: bool, path: str) -> None:
         _validate_laws(
             entry,
@@ -374,6 +411,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             scripts,
             errors,
             place=False,
+            states=states,
         )
         if "laws" in entry and "under_law_of" in entry:
             errors.append(f"{path}.under_law_of: not together with laws")
@@ -598,13 +636,14 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
         if not isinstance(part_of, str) or not (
             part_of in defined_countries
             or part_of in defined_subdivisions
+            or part_of in states
             or part_of in places_by_qid
         ):
             errors.append(
                 f"{path}: {part_of!r} must be a defined country, subdivision or place"
             )
             return None
-        country = place_country(part_of, defined_subdivisions, places_by_qid)
+        country = place_country(part_of, defined_subdivisions, places_by_qid, states)
         if country is None:
             errors.append(
                 f"{path}: {part_of!r} leads to no country: there is a loop, or "
@@ -647,6 +686,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             scripts,
             errors,
             place=True,
+            states=states,
         )
         if "laws" in entry:
             if "part_of" in entry:

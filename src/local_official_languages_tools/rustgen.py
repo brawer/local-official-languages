@@ -35,6 +35,23 @@ def _iso_bytes(code: str) -> str:
     return "*b" + json.dumps(code.ljust(8, "\0")).replace("\\u0000", "\\0")
 
 
+def _law_key(key: str) -> int:
+    """The key of a law in the Rust table, the same as `law_key` in lib.rs.
+
+    A Wikidata ID is its number. An ISO code is its eight padded ASCII bytes,
+    read as a big-endian number; its top byte is a letter, so the two kinds of
+    key never collide below 2**56.
+    """
+    if _WIKIDATA_ID.fullmatch(key):
+        number = int(key[1:])
+        if number >= 1 << 56:
+            raise ValueError(f"Wikidata ID too large: {key}")
+        return number
+    if not _ISO_CODE.fullmatch(key):
+        raise ValueError(f"not an ISO code: {key!r}")
+    return int.from_bytes(key.encode().ljust(8, b"\0"), "big")
+
+
 def rust_source(lookup: dict[str, Any]) -> str:
     """Return Rust source code for the lookup made by compile_lookup."""
     laws: list[list[tuple[str, int, int]]] = [[]]
@@ -77,7 +94,7 @@ def rust_source(lookup: dict[str, Any]) -> str:
         """A row of the laws table, laid out as rustfmt does: on one line if
         the contents fit in its array_width of 60 characters, else one item
         per line."""
-        items = [f"({_iso_bytes(a)}, {o}, {d})" for a, o, d in alts]
+        items = [f"({_law_key(a)}, {o}, {d})" for a, o, d in alts]
         if len(", ".join(items)) <= 60:
             return "    &[" + ", ".join(items) + "],"
         return "    &[\n" + "".join(f"        {i},\n" for i in items) + "    ],"
@@ -103,7 +120,7 @@ def rust_source(lookup: dict[str, Any]) -> str:
         *(f"    ({_iso_bytes(code)}, {entry})," for code, entry in iso),
         "];",
         "",
-        f"pub(crate) static LAWS: [&[([u8; 8], u16, u16)]; {len(laws)}] = [",
+        f"pub(crate) static LAWS: [&[(u64, u16, u16)]; {len(laws)}] = [",
         *(laws_row(alts) for alts in laws),
         "];",
     ]

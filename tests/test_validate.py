@@ -348,7 +348,8 @@ def test_accepts_laws(cldr_ref):
         ),
         (
             {"disputed": True, "laws": [{"under_law_of": "XX", "languages": ["ar"]}]},
-            "countries[0].laws[0].under_law_of: 'XX' must be a country code",
+            "countries[0].laws[0].under_law_of: 'XX' must be a country code, "
+            "or the Wikidata ID of a disputed state without one",
         ),
         (
             {
@@ -356,7 +357,7 @@ def test_accepts_laws(cldr_ref):
                 "laws": [MOROCCAN_LAW, {"under_law_of": "EH", "languages": ["ar"]}],
             },
             "countries[0].laws[1].under_law_of: 'EH' must come after 'MA'; laws "
-            "are sorted by country code",
+            "are sorted by country code, then by Wikidata ID",
         ),
         (
             {"disputed": True, "laws": [{"under_law_of": "MA", "languages": ["fr"]}]},
@@ -427,3 +428,68 @@ def test_rejects_part_of_beside_laws(cldr_ref):
     assert validate_dataset(data, cldr_ref) == [
         "places[0].part_of: not together with laws; each law has its own"
     ]
+
+
+SAHRAWI_REPUBLIC = {
+    "wikidata_id": "Q40362",
+    "name": "Sahrawi Arab Democratic Republic",
+    "languages": ["ar"],
+    "disputed": True,
+}
+SAHRAWI_LAW = {"under_law_of": "Q40362", "languages": ["ar"]}
+
+
+def test_accepts_law_of_state_without_code(cldr_ref):
+    data = western_sahara(disputed=True, laws=[MOROCCAN_LAW, SAHRAWI_LAW])
+    data["countries"].append(SAHRAWI_REPUBLIC)
+    assert validate_dataset(data, cldr_ref) == []
+
+
+@pytest.mark.parametrize(
+    ("laws", "state", "error"),
+    [
+        (
+            [MOROCCAN_LAW, SAHRAWI_LAW],
+            {},
+            "countries[0].laws[1].under_law_of: 'Q40362' must be a country code, "
+            "or the Wikidata ID of a disputed state without one",
+        ),
+        (
+            [MOROCCAN_LAW, SAHRAWI_LAW],
+            {"disputed": False},
+            "countries[0].laws[1].under_law_of: 'Q40362' must be a country code, "
+            "or the Wikidata ID of a disputed state without one",
+        ),
+        (
+            [SAHRAWI_LAW, MOROCCAN_LAW],
+            {"disputed": True},
+            "countries[0].laws[1].under_law_of: 'MA' must come after 'Q40362'; "
+            "laws are sorted by country code, then by Wikidata ID",
+        ),
+    ],
+)
+def test_rejects_bad_law_of_state(laws, state, error, cldr_ref):
+    data = western_sahara(disputed=True, laws=laws)
+    if state:
+        data["countries"].append({**SAHRAWI_REPUBLIC, **state})
+    assert error in validate_dataset(data, cldr_ref)
+
+
+def test_accepts_place_under_law_of_state_without_code(cldr_ref):
+    data = town(
+        {"under_law_of": "MA", "part_of": "MA-11", "languages": ["ar", "zgh"]},
+        {"under_law_of": "Q40362", "part_of": "Q40362", "languages": ["ar"]},
+    )
+    data["countries"].append(SAHRAWI_REPUBLIC)
+    assert validate_dataset(data, cldr_ref) == []
+    data["places"][0]["laws"][1]["part_of"] = "MA-11"
+    assert validate_dataset(data, cldr_ref) == [
+        "places[0].laws[1].part_of: 'MA-11' leads to MA, not to Q40362"
+    ]
+
+
+def test_common_languages_ignore_region(cldr_ref):
+    sahrawi_law = {"under_law_of": "Q40362", "languages": ["ar-EH"]}
+    data = western_sahara(disputed=True, laws=[MOROCCAN_LAW, sahrawi_law])
+    data["countries"].append(SAHRAWI_REPUBLIC)
+    assert validate_dataset(data, cldr_ref) == []

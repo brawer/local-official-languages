@@ -24,7 +24,7 @@ from local_official_languages_tools.dataset import (
     read_sources,
 )
 from local_official_languages_tools.rustgen import rust_source
-from local_official_languages_tools.validate import localize_tag
+from local_official_languages_tools.validate import QID_RE, localize_tag
 
 CYCLONEDX_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 
@@ -60,8 +60,12 @@ def _license_entry(spdx_id: str) -> list[dict[str, Any]]:
 
 
 def _localize(tags: list[str], country: str | None) -> list[str]:
-    """Add the region of the place to each tag, such as "de" to "de-CH"."""
-    if not country:
+    """Add the region of the place to each tag, such as "de" to "de-CH".
+
+    A state without an ISO code, such as the Sahrawi Republic (Q40362), has
+    no region to add.
+    """
+    if not country or QID_RE.match(country):
         return list(tags)
     return [localize_tag(tag, country) for tag in tags]
 
@@ -139,6 +143,11 @@ def compile_runtime_dataset(
     subdivision_countries = {
         code: area["country"] for code, area in subdivisions_by_code.items()
     }
+    states = frozenset(
+        e["wikidata_id"]
+        for e in countries_list
+        if e.get("disputed") and "code" not in e
+    )
     places_source = {e["wikidata_id"]: e for e in places_list}
     places_by_qid: dict[str, dict[str, Any]] = {}
     for qid in sorted(places_source, key=lambda q: int(q[1:])):
@@ -146,7 +155,7 @@ def compile_runtime_dataset(
         country = None
         if "part_of" in entry:
             country = place_country(
-                entry["part_of"], subdivision_countries, places_source
+                entry["part_of"], subdivision_countries, places_source, states
             )
         languages = entry.get("languages")
         places_by_qid[qid] = {
@@ -186,8 +195,9 @@ def compile_lookup(runtime: dict[str, Any]) -> dict[str, Any]:
 
     A disputed place under the laws of several countries, such as a town in
     Western Sahara, has an object instead, with one key per country, such as
-    "MA". The lookup uses that key if the country code appears later in the
-    client's list of containing areas. The key "*", if present, gives the
+    "MA", or per state without an ISO code, such as "Q40362" for the Sahrawi
+    Republic. The lookup uses that key if it appears later in the client's
+    list of containing areas. The key "*", if present, gives the
     languages that every law makes official, for a list that names no side;
     without it, the lookup goes on to the next area outwards.
     """
