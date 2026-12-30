@@ -77,7 +77,7 @@
 //! const SAHRAWI_REPUBLIC: Place = Place::Wikidata(40362);
 //!
 //! assert_eq!(official_languages(&[LAAYOUNE, EH, MA]), ["ar-MA", "zgh-MA"]);
-//! assert_eq!(official_languages(&[LAAYOUNE, EH, SAHRAWI_REPUBLIC]), ["ar"]);
+//! assert_eq!(official_languages(&[LAAYOUNE, EH, SAHRAWI_REPUBLIC]), ["ar-EH"]);
 //! assert_eq!(official_languages(&[LAAYOUNE, EH]), ["ar-EH"]);
 //! ```
 

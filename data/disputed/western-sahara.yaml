@@ -19,7 +19,7 @@ countries:
           the official languages. Morocco considers Western Sahara part of its southern
           regions, such as MA-11 and MA-12.
       - under_law_of: Q40362
-        languages: [ar]
+        languages: [ar-EH]
         note: >-
           Under Article 3 of the constitution of the Sahrawi Arab Democratic Republic,
           adopted in 2015, "the official national language shall be Arabic"; see Q40362.
@@ -35,7 +35,7 @@ countries:
 
   - wikidata_id: Q40362
     name: Sahrawi Arab Democratic Republic
-    languages: [ar]
+    languages: [ar-EH]
     disputed: true
     note: >-
       The Sahrawi Arab Democratic Republic, proclaimed by the Polisario Front in 1976,
@@ -43,4 +43,5 @@ countries:
       African Union. Under Article 3 of its constitution, adopted in 2015
       (https://ictpolicyafrica.org/api/files/1569993717834j6tser66c6h.pdf), "the
       official national language shall be Arabic". Spanish is widely used, but the
-      constitution does not mention it.
+      constitution does not mention it. It has no ISO code, so the region of its tags is
+      given explicitly: EH, the territory it claims.

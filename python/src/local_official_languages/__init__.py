@@ -58,7 +58,7 @@ outwards:
 >>> official_languages(["Q47837", "EH", "MA"])
 ('ar-MA', 'zgh-MA')
 >>> official_languages(["Q47837", "EH", "Q40362"])
-('ar',)
+('ar-EH',)
 >>> official_languages(["Q47837", "EH"])
 ('ar-EH',)
 """

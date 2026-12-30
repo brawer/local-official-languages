@@ -243,6 +243,16 @@ def _validate_under_law_of(
     return value
 
 
+def _without_region(tag: Any) -> Any:
+    """A tag without its region, such as "ar" for "ar-EH"; others unchanged."""
+    if not isinstance(tag, str) or not langcodes.tag_is_valid(tag):
+        return tag
+    lang = langcodes.get(tag)
+    return langcodes.Language.make(
+        language=lang.language, script=lang.script, variants=lang.variants
+    ).to_tag()
+
+
 def _law_order(country: str) -> tuple[int, int, str]:
     """Sort key of a law: country codes first, then Wikidata IDs by number."""
     if QID_RE.match(country):
@@ -332,7 +342,10 @@ def _validate_laws(
         entry_path = path.removesuffix(".laws")
         for idx, tag in enumerate(common):
             for law in valid:
-                if tag not in (law.get("languages") or []):
+                # Compare without region: Arabic is official under the law of
+                # Morocco and of the Sahrawi Republic, as ar-MA and ar-EH.
+                law_langs = {_without_region(t) for t in law.get("languages") or []}
+                if _without_region(tag) not in law_langs:
                     errors.append(
                         f"{entry_path}.languages[{idx}]: {tag!r} is not official "
                         f"under the law of {law['under_law_of']}; beside laws, "

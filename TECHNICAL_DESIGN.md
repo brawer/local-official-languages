@@ -223,8 +223,11 @@ cases.
   In the lookup file, such a place maps to an object, `{"*": …, "MA": …}`, and the
   lookup uses a law whose country code or Wikidata ID appears later in the
   client's list: `[Laayoune, EH, MA]` gives Arabic and Amazigh under Moroccan
-  law, and `[Laayoune, EH, Q40362]` Arabic under Sahrawi law. Tags under the law
-  of a state without an ISO code have no region. Without such a
+  law, and `[Laayoune, EH, Q40362]` Arabic under Sahrawi law. A state without an
+  ISO code has no region to add to its tags, so its entry and laws give one where
+  it makes sense, such as `ar-EH` for the Sahrawi Republic, which claims Western
+  Sahara. Northern Cyprus has bare tags, since `CY` would be the region of the
+  other side. Without such a
   code, `[Laayoune, EH]` gives `"*"`, the languages every law makes official. If
   the laws share none, there is no `"*"`, and the lookup goes on to the next area
   outwards, as for a place the dataset doesn't know.

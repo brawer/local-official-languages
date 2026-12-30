@@ -486,3 +486,10 @@ def test_accepts_place_under_law_of_state_without_code(cldr_ref):
     assert validate_dataset(data, cldr_ref) == [
         "places[0].laws[1].part_of: 'MA-11' leads to MA, not to Q40362"
     ]
+
+
+def test_common_languages_ignore_region(cldr_ref):
+    sahrawi_law = {"under_law_of": "Q40362", "languages": ["ar-EH"]}
+    data = western_sahara(disputed=True, laws=[MOROCCAN_LAW, sahrawi_law])
+    data["countries"].append(SAHRAWI_REPUBLIC)
+    assert validate_dataset(data, cldr_ref) == []
