@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.5.0](https://github.com/brawer/local-official-languages/compare/v0.4.0...v0.5.0) (2026-12-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* model places with part_of, and disputed places with a law for each side ([#87](https://github.com/brawer/local-official-languages/issues/87))
+
+### Features
+
+* **data:** add Somaliland ([#84](https://github.com/brawer/local-official-languages/issues/84)) ([314b0b1](https://github.com/brawer/local-official-languages/commit/314b0b19cad78bf6de25f826f59d372cddaf867573150fc6638fa98b5c070bf9))
+* **data:** add Taiwan with Hakka and Indigenous regional languages ([#91](https://github.com/brawer/local-official-languages/issues/91)) ([b81fa5e](https://github.com/brawer/local-official-languages/commit/b81fa5eae64841a6bf675412ddddc375d3eafc90c5ad4799c5b1adb3510f52a6))
+* **data:** add Vojvodina and its municipalities ([#86](https://github.com/brawer/local-official-languages/issues/86)) ([80b674c](https://github.com/brawer/local-official-languages/commit/80b674c2b5263c8882666cbfbecbc77b4fd98b6c04fbaf555c4917f867fb115c))
+* **data:** add Vojvodina's villages with languages of their own ([#89](https://github.com/brawer/local-official-languages/issues/89)) ([350d683](https://github.com/brawer/local-official-languages/commit/350d68309de220fc0f1216ce41a6630911b869edde7bf4ab23a0763d7cd38f11))
+* let a law name a state without an ISO code by its Wikidata ID ([#88](https://github.com/brawer/local-official-languages/issues/88)) ([33bc2ff](https://github.com/brawer/local-official-languages/commit/33bc2ffb7c895499cae51d59dddf4fa62fe8335b2faedfdab76f43c40a971793))
+* model places with part_of, and disputed places with a law for each side ([#87](https://github.com/brawer/local-official-languages/issues/87)) ([82c80d8](https://github.com/brawer/local-official-languages/commit/82c80d8cf9ca3cde8b1d47ff771a1a09f9b311a0bac85d9ca8e93ac81b39724c))
+
 ## [0.4.0](https://github.com/brawer/local-official-languages/compare/v0.3.0...v0.4.0) (2026-12-29)
 
 
