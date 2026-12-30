@@ -289,7 +289,9 @@ places:
       (https://web.archive.org/web/20260206230042/https://www.puma.vojvodina.gov.rs/dokumenti/_obrazovanje/informacije/2025/informacija_sluzbena_upotreba_jezika_2025.docx).
       The 2022 census gives no nationality by settlement, so the languages are ordered
       by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 41.6%
-      Serbs, 10.8% Hungarians, 1.3% Roma, 1.0% Slovaks.
+      Serbs, 10.8% Hungarians, 1.3% Roma, 1.0% Slovaks. The census counts 18.0%
+      Romanians, so the report may mean Romanian rather than Romani; see
+      https://github.com/brawer/local-official-languages/issues/90.
 
   - wikidata_id: Q1071667
     name: Banatska Topola
