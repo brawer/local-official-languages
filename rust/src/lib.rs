@@ -60,6 +60,23 @@
 //! assert_eq!(official_languages(&[KYRENIA, NORTHERN_CYPRUS]), ["tr"]);
 //! assert_eq!(official_languages(&[KYRENIA, CY_06, CY]), ["el-CY", "tr-CY"]);
 //! ```
+//!
+//! Some disputed areas are one entry under the law of several countries, such
+//! as Western Sahara (EH), whose larger part Morocco administers. A country
+//! code later in the chain picks the law. Without one, the answer is what
+//! every law makes official, or, if they share nothing, the default of the
+//! next area outwards:
+//!
+//! ```
+//! use local_official_languages::{official_languages, IsoCode, Place};
+//!
+//! const LAAYOUNE: Place = Place::Wikidata(47837);
+//! const EH: Place = Place::Iso(IsoCode::parse("EH").unwrap());
+//! const MA: Place = Place::Iso(IsoCode::parse("MA").unwrap());
+//!
+//! assert_eq!(official_languages(&[LAAYOUNE, EH, MA]), ["ar-MA", "zgh-MA"]);
+//! assert_eq!(official_languages(&[LAAYOUNE, EH]), ["ar-EH"]);
+//! ```
 
 #![no_std]
 #![forbid(unsafe_code)]
@@ -131,22 +148,18 @@ impl fmt::Display for IsoCode {
 
 /// A place in the generated tables: indexes into `data::LANGUAGES` for its own
 /// languages and for the default of the places within it, and an index into
-/// `data::ALTERNATIVES`, where 0 means none.
+/// `data::LAWS`, where 0 means none.
 #[derive(Clone, Copy)]
 pub(crate) struct Entry {
     pub(crate) own: u16,
     pub(crate) default: u16,
-    pub(crate) alternatives: u16,
+    pub(crate) laws: u16,
 }
 
 impl Entry {
     /// Short enough for rustfmt to keep each table row on one line.
-    pub(crate) const fn new(own: u16, default: u16, alternatives: u16) -> Entry {
-        Entry {
-            own,
-            default,
-            alternatives,
-        }
+    pub(crate) const fn new(own: u16, default: u16, laws: u16) -> Entry {
+        Entry { own, default, laws }
     }
 }
 
@@ -157,15 +170,18 @@ impl Entry {
 /// languages. Otherwise it is the default of the innermost area around it that
 /// the dataset knows. If no place in the chain is known, the result is empty.
 ///
-/// For a disputed place with a single Wikidata item, such as Sevastopol, the
-/// country codes that come later in the chain decide whose law applies; see
+/// For a disputed place under the laws of several countries, such as Western
+/// Sahara, the country codes that come later in the chain decide whose law
+/// applies; see
 /// the [crate documentation](crate#disputed-areas).
 pub fn official_languages(chain: &[Place]) -> &'static [&'static str] {
     for (i, place) in chain.iter().enumerate() {
         let Some(entry) = find(place) else {
             continue; // Unknown here, try the next area outwards.
         };
-        let (own, default) = resolve(entry, &chain[i + 1..]);
+        let Some((own, default)) = resolve(entry, &chain[i + 1..]) else {
+            continue; // No side chosen, and no languages common to all.
+        };
         return data::LANGUAGES[usize::from(if i == 0 { own } else { default })];
     }
     &[]
@@ -184,16 +200,21 @@ fn find(place: &Place) -> Option<&'static Entry> {
     }
 }
 
-/// Returns (own languages, default) for an entry, taking an alternative if
-/// its administering country appears in the rest of the chain.
-fn resolve(entry: &Entry, outer: &[Place]) -> (u16, u16) {
-    let alternatives = data::ALTERNATIVES[usize::from(entry.alternatives)];
+/// The language index of an entry without languages of its own: a disputed
+/// place whose laws share none. `NONE` in rustgen.py.
+const NONE: u16 = u16::MAX;
+
+/// Returns (own languages, default) for an entry, taking the law of a country
+/// that appears in the rest of the chain. Returns `None` for a disputed place
+/// whose laws share no languages, if the chain names none of the countries.
+fn resolve(entry: &Entry, outer: &[Place]) -> Option<(u16, u16)> {
+    let laws = data::LAWS[usize::from(entry.laws)];
     for place in outer {
         if let Place::Iso(code) = place {
-            if let Some((_, own, default)) = alternatives.iter().find(|a| a.0 == code.0) {
-                return (*own, *default);
+            if let Some((_, own, default)) = laws.iter().find(|law| law.0 == code.0) {
+                return Some((*own, *default));
             }
         }
     }
-    (entry.own, entry.default)
+    (entry.own != NONE).then_some((entry.own, entry.default))
 }

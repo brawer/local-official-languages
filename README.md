@@ -74,9 +74,9 @@ official_languages(&[Place::Wikidata(1034), CH_BE, CH]) // Biel/Bienne: ["de-CH"
 These three are neighbours in the canton of Bern. Biel/Bienne is bilingual,
 Pieterlen uses German like most of the canton, and Orvin uses French.
 
-Municipalities are only listed if their languages differ from the default. The
+Places are only listed if their languages differ from the default. The
 default for a subdivision or country is its `child_default` or, if that is empty,
-its own `languages`.
+its own `languages`; for a municipality or other place, its own `languages`.
 
 Biel/Bienne shows why the dataset has several levels:
 
@@ -91,7 +91,8 @@ use German, so its default is `de`. Biel/Bienne is officially bilingual, and
 therefore lists both languages itself.
 
 If a place is not in the dataset, the lookup uses the default of the finest area
-around it that is: a municipality's subdivision, or else its country. IDs the
+around it that is: a village's municipality, a municipality's subdivision, or
+else its country. IDs the
 dataset doesn't know, such as districts or neighbourhoods, are skipped.
 
 The first item is the place you ask about. Passing `["CH-BE", "CH"]` asks about
@@ -104,11 +105,12 @@ regions (`BE-WAL`) and provinces (`BE-WLG` for Liège), and Spain has autonomous
 communities (`ES-CT`) and provinces (`ES-B` for Barcelona). A province has the
 same languages as its region, and names it in `parent`.
 
-A few areas are disputed, such as Crimea. There, the dataset takes no side: the
-areas you pass decide whose law applies. `["Q7525", "Q15966495", "RU"]` asks
-about Sevastopol in the Republic of Crimea that Russia set up, and
-`["Q7525", "Q756294", "UA"]` about Sevastopol in Ukraine's Autonomous Republic
-of Crimea. Entries for disputed areas are marked `disputed` in the full JSON file.
+A few areas are disputed, such as Western Sahara. There, the dataset takes no
+side: the areas you pass decide whose law applies. `["Q47837", "EH", "MA"]` asks
+about Laayoune in Western Sahara under Moroccan law, which gives Arabic and
+Amazigh. `["Q47837", "EH"]` names no side, and gives what every side's law makes
+official, Arabic. Entries for disputed areas are marked `disputed` in the full
+JSON file, and are in `data/disputed/`.
 
 As always when working with language tags, don't compare them as strings. Use a
 matching algorithm such as those in [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647),

@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# South Ossetia is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+countries:
+  - wikidata_id: Q23427
+    name: South Ossetia
+    languages: [os, ru]
+    disputed: true
+    note: >-
+      The Republic of South Ossetia declared independence from Georgia; it is recognised
+      by Russia and a few other states, while Georgia and most countries consider it
+      part of Georgia, where it falls into several regions such as GE-SK. Under Article
+      4 of its constitution
+      (https://presidentruo.org/konstitucziya-osnovnoj-zakon-respubliki-yuzhnaya-osetiya/),
+      Ossetian and Russian are state languages, and Georgian is also official in places
+      where citizens of Georgian nationality live compactly, mainly the Akhalgori
+      district; the constitution does not name those places, so they are not listed
+      here. Ossetian comes first because most people speak it, but Russian is known
+      almost universally; if you know better data on the order, please file an issue at
+      https://github.com/brawer/local-official-languages/issues.

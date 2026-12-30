@@ -9,7 +9,7 @@ from sparql import row
 from local_official_languages_tools.seed import (
     COUNTRIES,
     find_subdivisions,
-    replace_municipalities,
+    replace_places,
     seed,
 )
 
@@ -32,12 +32,12 @@ DATA = {
             "languages": ["it"],
         },
     ],
-    "municipalities": [
-        {
+    "places": [
+        {  # A village within a municipality: the seed keeps it.
             "wikidata_id": "Q1930",
-            "name": "Ottawa",
-            "country": "CA",
-            "languages": ["en", "fr"],
+            "name": "Village",
+            "part_of": "Q2",
+            "languages": ["it", "de"],
         },
     ],
 }
@@ -66,18 +66,17 @@ def test_lists_only_exceptions_from_default(capsys):
         labels=[("Q2", "Bivio", "it")],
         parents=[("Q1", "Q11925"), ("Q2", "Q11925")],
     )
-    swiss = [e for e in entries if e["country"] == "CH"]
-    assert swiss == [
+    seeded = [e for e in entries if e["part_of"] != "Q2"]
+    assert seeded == [
         {
             "wikidata_id": "Q2",
             "name": "Bivio",
-            "country": "CH",
-            "subdivision": "CH-GR",
+            "part_of": "CH-GR",
             "languages": ["it"],
         },
     ]
-    # Entries of other countries are kept.
-    assert [e["wikidata_id"] for e in entries if e["country"] == "CA"] == ["Q1930"]
+    # Places within municipalities are kept.
+    assert [e["wikidata_id"] for e in entries if e["part_of"] == "Q2"] == ["Q1930"]
 
 
 def test_preferred_claims_win():
@@ -89,7 +88,7 @@ def test_preferred_claims_win():
         ],
         parents=[("Q1", "Q11925")],
     )
-    assert [e["languages"] for e in entries if e["country"] == "CH"] == [["rm-sursilv"]]
+    assert [e["languages"] for e in entries if e["part_of"] != "Q2"] == [["rm-sursilv"]]
 
 
 def test_name_falls_back_from_variant_to_base_language():
@@ -99,7 +98,7 @@ def test_name_falls_back_from_variant_to_base_language():
         labels=[("Q1", "Breil/Brigels", "rm"), ("Q1", "Brigels", "de")],
         parents=[("Q1", "Q11925")],
     )
-    assert [e["name"] for e in entries if e["country"] == "CH"] == ["Breil/Brigels"]
+    assert [e["name"] for e in entries if e["part_of"] != "Q2"] == ["Breil/Brigels"]
 
 
 def test_language_without_tag_becomes_placeholder():
@@ -108,7 +107,7 @@ def test_language_without_tag_becomes_placeholder():
         languages=[("Q1", "Q999", None, NORMAL)],
         parents=[("Q1", "Q12724")],
     )
-    assert [e["languages"] for e in entries if e["country"] == "CH"] == [["wd:Q999"]]
+    assert [e["languages"] for e in entries if e["part_of"] != "Q2"] == [["wd:Q999"]]
 
 
 def test_tag_aliases():
@@ -117,7 +116,7 @@ def test_tag_aliases():
         languages=[("Q1", "Q387066", "de-CH", NORMAL)],
         parents=[("Q1", "Q12724")],
     )
-    assert [e["languages"] for e in entries if e["country"] == "CH"] == [["de"]]
+    assert [e["languages"] for e in entries if e["part_of"] != "Q2"] == [["de"]]
 
 
 def test_reports_municipalities_without_language(capsys):
@@ -139,12 +138,12 @@ def test_find_subdivisions_follows_closest_level():
     assert find_subdivisions("Q2", parents, subdivisions) == set()
 
 
-def test_replace_municipalities_keeps_rest_of_file():
-    source = "# header\n---\n\nsubdivisions: []\n\nmunicipalities:\n  - old: 1\n"
+def test_replace_places_keeps_rest_of_file():
+    source = "# header\n---\n\nsubdivisions: []\n\nplaces:\n  - old: 1\n"
     entries = [{"wikidata_id": "Q1", "name": "Sils/Segl", "languages": ["de"]}]
-    out = replace_municipalities(source, entries)
-    assert out.startswith("# header\n---\n\nsubdivisions: []\n\nmunicipalities:\n")
-    assert yaml.safe_load(out)["municipalities"] == entries
+    out = replace_places(source, entries)
+    assert out.startswith("# header\n---\n\nsubdivisions: []\n\nplaces:\n")
+    assert yaml.safe_load(out)["places"] == entries
     assert "old" not in out
 
 

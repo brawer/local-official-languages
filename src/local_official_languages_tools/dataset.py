@@ -4,7 +4,9 @@
 """Read the source dataset, which is split into one YAML file per country.
 
 `data/001.yaml` lists the countries; 001 is the region code for the world.
-Each `data/XX.yaml` holds the subdivisions and municipalities of country XX.
+Each `data/XX.yaml` holds the subdivisions and places of country XX. Disputed
+entries go in `data/disputed/`, one file per dispute, such as
+`data/disputed/western-sahara.yaml`, so that no file of a country holds them.
 """
 
 from __future__ import annotations
@@ -18,15 +20,53 @@ import yaml
 
 DATA_DIR = Path("data")
 WORLD = "001"
-SECTIONS = ("countries", "subdivisions", "municipalities")
+SECTIONS = ("countries", "subdivisions", "places")
+DISPUTED = "disputed"
 
 _COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
+_DISPUTE_RE = re.compile(r"^[a-z]+(?:-[a-z]+)*$")
+
+
+def source_paths(data_dir: Path) -> list[Path]:
+    """Return the YAML files in data_dir and in its disputed/ folder."""
+    return sorted(data_dir.glob("*.yaml")) + sorted(
+        (data_dir / DISPUTED).glob("*.yaml")
+    )
+
+
+def source_name(data_dir: Path, path: Path) -> str:
+    """Name a source file relative to data_dir, such as "disputed/kosovo.yaml"."""
+    return path.relative_to(data_dir).as_posix()
 
 
 def read_sources(data_dir: Path) -> dict[str, bytes]:
-    """Return the bytes of each YAML file in data_dir, keyed by file name."""
-    files = sorted(data_dir.glob("*.yaml"), key=lambda p: p.name)
-    return {path.name: path.read_bytes() for path in files}
+    """Return the bytes of each YAML file, keyed by its name in data_dir."""
+    return {source_name(data_dir, p): p.read_bytes() for p in source_paths(data_dir)}
+
+
+def place_country(
+    part_of: Any,
+    subdivision_countries: dict[str, str],
+    places: dict[str, dict[str, Any]],
+) -> str | None:
+    """Follow part_of upwards to a country code, or return None.
+
+    part_of is a country code, a subdivision code, or the Wikidata ID of
+    another place. The result is None for a loop, an unknown parent, or a
+    parent under several laws, where the chain depends on whose law applies.
+    """
+    seen: set[str] = set()
+    while isinstance(part_of, str) and part_of not in seen:
+        seen.add(part_of)
+        if part_of in subdivision_countries:
+            return subdivision_countries[part_of]
+        if _COUNTRY_RE.match(part_of):
+            return part_of
+        parent = places.get(part_of)
+        if parent is None or "laws" in parent:
+            return None
+        part_of = parent.get("part_of")
+    return None
 
 
 @dataclass(frozen=True)
@@ -41,7 +81,7 @@ class Origin:
 
 Origins = dict[str, list[Origin]]
 
-_PATH_RE = re.compile(r"\b(countries|subdivisions|municipalities)\[(\d+)\](?:\.(\w+))?")
+_PATH_RE = re.compile(r"\b(countries|subdivisions|places)\[(\d+)\](?:\.(\w+))?")
 
 
 def _parse(content: bytes) -> tuple[Any, yaml.Node | None]:
@@ -104,8 +144,8 @@ def _duplicate_keys(name: str, node: yaml.Node | None) -> list[str]:
 def locate(message: str, origins: Origins) -> str:
     """Rewrite positions in the combined dataset into file names and lines.
 
-    For example, "municipalities[357].name: ..." becomes
-    "CH.yaml:1234: municipalities[330].name: ...".
+    For example, "places[357].name: ..." becomes
+    "CH.yaml:1234: places[330].name: ...".
     """
 
     def find(match: re.Match[str]) -> Origin | None:
@@ -146,10 +186,18 @@ def merge_sources(
     errors: list[str] = []
     if f"{WORLD}.yaml" not in sources:
         errors.append(f"{WORLD}.yaml: missing")
+    placed: list[tuple[str, str, int, dict[str, Any]]] = []
     for name, content in sources.items():
         stem = name.removesuffix(".yaml")
-        if stem != WORLD and not _COUNTRY_RE.match(stem):
-            errors.append(f"{name}: name must be {WORLD}.yaml or a country code")
+        folder, _, dispute = stem.rpartition("/")
+        disputed_file = folder == DISPUTED and bool(_DISPUTE_RE.match(dispute))
+        if not disputed_file and (
+            folder or (stem != WORLD and not _COUNTRY_RE.match(stem))
+        ):
+            errors.append(
+                f"{name}: name must be {WORLD}.yaml, a country code, or "
+                f"{DISPUTED}/ and the name of a dispute in lowercase"
+            )
             continue
         try:
             loaded, node = _parse(content)
@@ -169,7 +217,12 @@ def merge_sources(
             if isinstance(node, yaml.MappingNode)
             else {}
         )
-        allowed = ("countries",) if stem == WORLD else SECTIONS[1:]
+        if disputed_file:
+            allowed: tuple[str, ...] = SECTIONS
+        elif stem == WORLD:
+            allowed = ("countries",)
+        else:
+            allowed = SECTIONS[1:]
         for section, entries in loaded.items():
             where = f"{name}:{section_lines.get(section, 1)}"
             if section not in allowed:
@@ -179,23 +232,56 @@ def merge_sources(
                 errors.append(f"{where}: {section} must be a list")
                 continue
             for idx, entry in enumerate(entries):
-                country = entry.get("country") if isinstance(entry, dict) else None
-                # A disputed area without a country, such as the Republic of
-                # Crimea, goes in the file of the country ISO lists it under.
-                stateless = (
-                    country is None
-                    and isinstance(entry, dict)
-                    and entry.get("disputed") is True
-                )
-                if stem != WORLD and country != stem and not stateless:
-                    origin = file_origins[section][idx]
+                if not isinstance(entry, dict):
+                    continue
+                origin = file_origins[section][idx]
+                disputed = entry.get("disputed") is True
+                if disputed != disputed_file:
                     errors.append(
-                        f"{name}:{origin.key_lines.get('country', origin.line)}: "
-                        f"{section}[{idx}]: country {country!r} does not "
-                        f"belong in {name}"
+                        f"{name}:{origin.line}: {section}[{idx}]: "
+                        + (
+                            f"disputed entries go in {DISPUTED}/"
+                            if disputed
+                            else f"entries in {DISPUTED}/ must be disputed"
+                        )
+                    )
+                elif section == "subdivisions" and not disputed_file:
+                    country = entry.get("country")
+                    if country != stem:
+                        errors.append(
+                            f"{name}:{origin.key_lines.get('country', origin.line)}: "
+                            f"{section}[{idx}]: country {country!r} is not {stem}"
+                        )
+                elif section == "places" and not disputed_file:
+                    placed.append(
+                        (
+                            name,
+                            stem,
+                            origin.key_lines.get("part_of", origin.line),
+                            entry,
+                        )
                     )
             data[section].extend(entries)
             origins[section].extend(file_origins[section])
+    # A place goes in the file of the country that its chain of part_of leads
+    # to. The validator reports chains that lead nowhere.
+    subdivision_countries = {
+        e["code"]: e["country"]
+        for e in data["subdivisions"]
+        if isinstance(e, dict) and isinstance(e.get("code"), str)
+    }
+    places = {
+        e["wikidata_id"]: e
+        for e in data["places"]
+        if isinstance(e, dict) and isinstance(e.get("wikidata_id"), str)
+    }
+    for name, stem, line, entry in placed:
+        country = place_country(entry.get("part_of"), subdivision_countries, places)
+        if country is not None and country != stem:
+            errors.append(
+                f"{name}:{line}: place {entry.get('wikidata_id')} is part of "
+                f"{country}, so it goes in {country}.yaml"
+            )
     return data, errors, origins
 
 

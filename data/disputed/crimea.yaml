@@ -1,9 +1,8 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: CC0-1.0
 #
-# Crimea and Sevastopol are disputed. They are in this file because ISO 3166
-# lists them under UA; this implies no position on the dispute. See "disputed
-# areas" in TECHNICAL_DESIGN.md.
+# Crimea and Sevastopol is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
 ---
 
 subdivisions:
@@ -27,9 +26,8 @@ subdivisions:
     country: UA
     wikidata_id: Q7525
     name: Sevastopol
-    languages: [uk]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RU
         languages: [ru]
         note: >-
@@ -38,12 +36,16 @@ subdivisions:
           (https://sevzakon.ru/view/laws/bank/aprel_2014/ustav_goroda_sevastopolya/tekst_zakona/)
           names no language, so Russian, the state language of the Russian Federation
           under Article 68 of its constitution, applies.
+      - under_law_of: UA
+        languages: [uk]
+        note: >-
+          Under Article 10 of the Constitution of Ukraine, Ukrainian is the state
+          language.
     note: >-
       Russia annexed Sevastopol in 2014; UN General Assembly Resolution 68/262 affirms
       the territorial integrity of Ukraine. Sevastopol is one city with one Wikidata
-      item, so this entry gives the languages under Ukrainian law, where Ukrainian is
-      the state language, and under Russian administration in alternatives. Clients
-      choose by the areas they pass around the place.
+      item, so this entry gives the languages under the law of each side; clients choose
+      by the areas they pass around the place.
 
   - wikidata_id: Q15966495
     name: Republic of Crimea

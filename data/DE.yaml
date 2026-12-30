@@ -15,10 +15,10 @@ subdivisions:
       throughout the state. Danish and North Frisian have the same status in some
       districts, which we list.
 
-municipalities:
+places:
   - wikidata_id: Q165131
     name: Bad Muskau
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -28,7 +28,7 @@ municipalities:
 
   - wikidata_id: Q14835
     name: Bautzen
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -38,7 +38,7 @@ municipalities:
 
   - wikidata_id: Q544833
     name: Boxberg/O.L.
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -48,7 +48,7 @@ municipalities:
 
   - wikidata_id: Q506926
     name: Briesen
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -57,7 +57,7 @@ municipalities:
 
   - wikidata_id: Q638537
     name: Burg (Spreewald)
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -66,7 +66,7 @@ municipalities:
 
   - wikidata_id: Q574806
     name: Byhleguhre-Byhlen
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -75,7 +75,7 @@ municipalities:
 
   - wikidata_id: Q532803
     name: Calau
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -84,7 +84,7 @@ municipalities:
 
   - wikidata_id: Q3214
     name: Cottbus
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -93,7 +93,7 @@ municipalities:
 
   - wikidata_id: Q93223
     name: Crostwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -103,7 +103,7 @@ municipalities:
 
   - wikidata_id: Q574757
     name: Dissen-Striesow
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -112,7 +112,7 @@ municipalities:
 
   - wikidata_id: Q574799
     name: Drachhausen
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -121,7 +121,7 @@ municipalities:
 
   - wikidata_id: Q572518
     name: Drebkau
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -130,7 +130,7 @@ municipalities:
 
   - wikidata_id: Q623925
     name: Drehnow
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -139,7 +139,7 @@ municipalities:
 
   - wikidata_id: Q93229
     name: Elsterheide
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -149,8 +149,7 @@ municipalities:
 
   - wikidata_id: Q3798
     name: Flensburg
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, da]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -161,7 +160,7 @@ municipalities:
 
   - wikidata_id: Q572545
     name: Forst (Lausitz)
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -170,7 +169,7 @@ municipalities:
 
   - wikidata_id: Q506150
     name: Gablenz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -180,7 +179,7 @@ municipalities:
 
   - wikidata_id: Q502548
     name: Groß Düben
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -190,7 +189,7 @@ municipalities:
 
   - wikidata_id: Q93233
     name: Großdubrau
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -200,7 +199,7 @@ municipalities:
 
   - wikidata_id: Q640819
     name: Guhrow
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -209,7 +208,7 @@ municipalities:
 
   - wikidata_id: Q93243
     name: Guttau
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -219,7 +218,7 @@ municipalities:
 
   - wikidata_id: Q93232
     name: Göda
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -229,7 +228,7 @@ municipalities:
 
   - wikidata_id: Q574750
     name: Heinersbrück
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -238,8 +237,7 @@ municipalities:
 
   - wikidata_id: Q3038
     name: Helgoland
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, frr]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -250,7 +248,7 @@ municipalities:
 
   - wikidata_id: Q14904
     name: Hoyerswerda
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -260,7 +258,7 @@ municipalities:
 
   - wikidata_id: Q572540
     name: Jänschwalde
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -269,8 +267,7 @@ municipalities:
 
   - wikidata_id: Q1707
     name: Kiel
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, da]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -281,7 +278,7 @@ municipalities:
 
   - wikidata_id: Q474475
     name: Kolkwitz
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -290,7 +287,7 @@ municipalities:
 
   - wikidata_id: Q502675
     name: Krauschwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -300,7 +297,7 @@ municipalities:
 
   - wikidata_id: Q502498
     name: Kreba-Neudorf
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -310,8 +307,7 @@ municipalities:
 
   - wikidata_id: Q2937
     name: Kreis Nordfriesland
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, da, frr]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -323,8 +319,7 @@ municipalities:
 
   - wikidata_id: Q2967
     name: Kreis Rendsburg-Eckernförde
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, da]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -335,8 +330,7 @@ municipalities:
 
   - wikidata_id: Q2941
     name: Kreis Schleswig-Flensburg
-    country: DE
-    subdivision: DE-SH
+    part_of: DE-SH
     languages: [de, nds, da]
     note: >-
       Under section 82b of the State Administration Act (Landesverwaltungsgesetz),
@@ -347,7 +341,7 @@ municipalities:
 
   - wikidata_id: Q93253
     name: Kubschütz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -357,7 +351,7 @@ municipalities:
 
   - wikidata_id: Q93250
     name: Königswartha
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -367,7 +361,7 @@ municipalities:
 
   - wikidata_id: Q93258
     name: Lohsa
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -377,7 +371,7 @@ municipalities:
 
   - wikidata_id: Q584815
     name: Lübben
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -386,7 +380,7 @@ municipalities:
 
   - wikidata_id: Q147895
     name: Lübbenau/Spreewald
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -395,7 +389,7 @@ municipalities:
 
   - wikidata_id: Q93260
     name: Malschwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -405,7 +399,7 @@ municipalities:
 
   - wikidata_id: Q703119
     name: Mücka
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -415,7 +409,7 @@ municipalities:
 
   - wikidata_id: Q93264
     name: Nebelschütz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -425,7 +419,7 @@ municipalities:
 
   - wikidata_id: Q93265
     name: Neschwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -435,7 +429,7 @@ municipalities:
 
   - wikidata_id: Q574761
     name: Neu Zauche
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -444,7 +438,7 @@ municipalities:
 
   - wikidata_id: Q589559
     name: Neu-Seeland
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -453,7 +447,7 @@ municipalities:
 
   - wikidata_id: Q588897
     name: Neupetershain
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -462,7 +456,7 @@ municipalities:
 
   - wikidata_id: Q93271
     name: Obergurig
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -472,7 +466,7 @@ municipalities:
 
   - wikidata_id: Q93279
     name: Panschwitz-Kuckau
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -482,7 +476,7 @@ municipalities:
 
   - wikidata_id: Q574791
     name: Peitz
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -491,7 +485,7 @@ municipalities:
 
   - wikidata_id: Q93283
     name: Puschwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -501,7 +495,7 @@ municipalities:
 
   - wikidata_id: Q93286
     name: Radibor
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -511,7 +505,7 @@ municipalities:
 
   - wikidata_id: Q93287
     name: Ralbitz-Rosenthal
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -521,7 +515,7 @@ municipalities:
 
   - wikidata_id: Q502512
     name: Rietschen
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -531,7 +525,7 @@ municipalities:
 
   - wikidata_id: Q93285
     name: Räckelwitz
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -541,7 +535,7 @@ municipalities:
 
   - wikidata_id: Q572576
     name: Schleife
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -551,7 +545,7 @@ municipalities:
 
   - wikidata_id: Q584477
     name: Schlepzig
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -560,7 +554,7 @@ municipalities:
 
   - wikidata_id: Q623913
     name: Schmogrow-Fehrow
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -569,7 +563,7 @@ municipalities:
 
   - wikidata_id: Q491754
     name: Senftenberg
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -578,7 +572,7 @@ municipalities:
 
   - wikidata_id: Q93300
     name: Spreetal
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -588,7 +582,7 @@ municipalities:
 
   - wikidata_id: Q581489
     name: Spreewaldheide
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -597,7 +591,7 @@ municipalities:
 
   - wikidata_id: Q572559
     name: Spremberg
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -606,7 +600,7 @@ municipalities:
 
   - wikidata_id: Q572581
     name: Straupitz (Spreewald)
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -615,7 +609,7 @@ municipalities:
 
   - wikidata_id: Q574808
     name: Tauer
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -624,7 +618,7 @@ municipalities:
 
   - wikidata_id: Q637894
     name: Teichland
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -633,7 +627,7 @@ municipalities:
 
   - wikidata_id: Q544870
     name: Trebendorf
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -643,7 +637,7 @@ municipalities:
 
   - wikidata_id: Q636105
     name: Turnow-Preilack
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -652,7 +646,7 @@ municipalities:
 
   - wikidata_id: Q147633
     name: Vetschau/Spreewald
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -661,7 +655,7 @@ municipalities:
 
   - wikidata_id: Q81753
     name: Weißenberg
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -671,7 +665,7 @@ municipalities:
 
   - wikidata_id: Q506128
     name: Weißkeißel
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -681,7 +675,7 @@ municipalities:
 
   - wikidata_id: Q44498
     name: Weißwasser/O.L.
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the
@@ -691,7 +685,7 @@ municipalities:
 
   - wikidata_id: Q572607
     name: Welzow
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -700,7 +694,7 @@ municipalities:
 
   - wikidata_id: Q574768
     name: Werben
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -709,7 +703,7 @@ municipalities:
 
   - wikidata_id: Q638613
     name: Wiesengrund
-    country: DE
+    part_of: DE
     languages: [de, dsb]
     note: >-
       Under section 8 of the Sorbs/Wends Act (Sorben/Wenden-Gesetz) of Brandenburg, the
@@ -718,7 +712,7 @@ municipalities:
 
   - wikidata_id: Q81760
     name: Wittichenau
-    country: DE
+    part_of: DE
     languages: [de, hsb]
     note: >-
       Under section 9 of the Saxon Sorbs Act (Sächsisches Sorbengesetz), the

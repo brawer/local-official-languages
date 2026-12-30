@@ -16,7 +16,12 @@ from typing import Any
 
 import langcodes
 
-from local_official_languages_tools.dataset import DATA_DIR, load_dataset, locate
+from local_official_languages_tools.dataset import (
+    DATA_DIR,
+    load_dataset,
+    locate,
+    place_country,
+)
 from local_official_languages_tools.yamlformat import unformatted
 
 QID_RE = re.compile(r"^Q[1-9][0-9]*$")
@@ -238,7 +243,7 @@ def _validate_under_law_of(
     return value
 
 
-def _validate_alternatives(
+def _validate_laws(
     entry: dict[str, Any],
     disputed: bool,
     path: str,
@@ -246,65 +251,81 @@ def _validate_alternatives(
     known_locales: set[str],
     scripts: frozenset[str],
     errors: list[str],
-) -> None:
-    """Check the languages that apply where another country administers a place.
+    *,
+    place: bool,
+) -> list[dict[str, Any]]:
+    """Check the languages of a place under the law of each side of a dispute.
 
-    Some disputed places have a single Wikidata item, such as Sevastopol. The
-    entry gives the languages under the country that ISO assigns it to, and
-    each alternative those under a country that administers it in fact.
+    No side is the main one: each law has the same fields, and the laws are
+    sorted by country code. The entry may also list, in `languages`, those
+    languages that every law makes official, for clients that pick no side.
+    Returns the laws whose country code is valid.
     """
-    if "alternatives" not in entry:
-        return
-    path = f"{path}.alternatives"
-    alternatives = entry["alternatives"]
+    if "laws" not in entry:
+        return []
+    laws = entry["laws"]
+    path = f"{path}.laws"
     if not disputed:
         errors.append(f"{path}: only for entries marked disputed")
-    if not isinstance(alternatives, list) or not alternatives:
+    if not isinstance(laws, list) or not laws:
         errors.append(f"{path}: must be a non-empty list")
-        return
-    seen: set[str] = set()
-    for idx, alt in enumerate(alternatives):
-        alt_path = f"{path}[{idx}]"
-        if not isinstance(alt, dict):
-            errors.append(f"{alt_path}: must be a mapping")
+        return []
+    if len(laws) == 1 and "languages" not in entry:
+        errors.append(
+            f"{path}: a single law needs languages beside it; "
+            "otherwise give languages directly"
+        )
+    allowed = {"under_law_of", "languages", "cldr_disagreements", "note"}
+    allowed.add("part_of" if place else "child_default")
+    valid: list[dict[str, Any]] = []
+    previous = ""
+    for idx, law in enumerate(laws):
+        law_path = f"{path}[{idx}]"
+        if not isinstance(law, dict):
+            errors.append(f"{law_path}: must be a mapping")
             continue
-        _check_extra_keys(
-            alt,
-            {
-                "under_law_of",
-                "languages",
-                "child_default",
-                "cldr_disagreements",
-                "note",
-            },
-            alt_path,
-            errors,
-        )
-        admin = alt.get("under_law_of")
-        if not isinstance(admin, str) or admin not in cldr_subdivisions:
-            errors.append(f"{alt_path}.under_law_of: {admin!r} must be a country code")
-            admin = None
-        elif admin in seen:
-            errors.append(f"{alt_path}.under_law_of: duplicate {admin!r}")
-        elif admin in (entry.get("country"), entry.get("code")):
+        _check_extra_keys(law, allowed, law_path, errors)
+        country = law.get("under_law_of")
+        if not isinstance(country, str) or country not in cldr_subdivisions:
             errors.append(
-                f"{alt_path}.under_law_of: {admin!r} is already the entry's country"
+                f"{law_path}.under_law_of: {country!r} must be a country code"
             )
-        if admin:
-            seen.add(admin)
+            country = None
+        elif country <= previous:
+            errors.append(
+                f"{law_path}.under_law_of: {country!r} must come after "
+                f"{previous!r}; laws are sorted by country code"
+            )
+        if place and "part_of" not in law:
+            errors.append(f"{law_path}.part_of: required")
         _validate_lang_list(
-            alt.get("languages"), f"{alt_path}.languages", errors, scripts=scripts
+            law.get("languages"), f"{law_path}.languages", errors, scripts=scripts
         )
-        if "child_default" in alt:
+        if "child_default" in law:
             _validate_lang_list(
-                alt["child_default"],
-                f"{alt_path}.child_default",
+                law["child_default"],
+                f"{law_path}.child_default",
                 errors,
                 allow_empty=True,
                 scripts=scripts,
             )
-        _validate_locales(alt, admin, alt_path, known_locales, errors)
-        _validate_note(alt, alt_path, errors)
+        _validate_locales(law, country, law_path, known_locales, errors)
+        _validate_note(law, law_path, errors)
+        if country:
+            previous = country
+            valid.append(law)
+    common = entry.get("languages")
+    if isinstance(common, list):
+        entry_path = path.removesuffix(".laws")
+        for idx, tag in enumerate(common):
+            for law in valid:
+                if tag not in (law.get("languages") or []):
+                    errors.append(
+                        f"{entry_path}.languages[{idx}]: {tag!r} is not official "
+                        f"under the law of {law['under_law_of']}; beside laws, "
+                        "languages lists only what every law makes official"
+                    )
+    return valid
 
 
 def _check_extra_keys(
@@ -340,8 +361,24 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             _locale_key(localize_tag(tag, country)) for tag in languages
         )
 
-    allowed_top = {"countries", "subdivisions", "municipalities"}
+    allowed_top = {"countries", "subdivisions", "places"}
     _check_extra_keys(data, allowed_top, "root", errors)
+
+    def _validate_area_laws(entry: dict[str, Any], disputed: bool, path: str) -> None:
+        _validate_laws(
+            entry,
+            disputed,
+            path,
+            cldr_subdivisions,
+            known_locales,
+            scripts,
+            errors,
+            place=False,
+        )
+        if "laws" in entry and "under_law_of" in entry:
+            errors.append(f"{path}.under_law_of: not together with laws")
+        if "laws" in entry and "child_default" in entry and "languages" not in entry:
+            errors.append(f"{path}.child_default: only together with languages")
 
     seen_qids: dict[str, str] = {}
     defined_countries: set[str] = set()
@@ -370,7 +407,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "cldr_disagreements",
                 "aliases",
                 "under_law_of",
-                "alternatives",
+                "laws",
                 "disputed",
                 "note",
             },
@@ -378,16 +415,15 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
-        _validate_alternatives(
-            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
-        )
+        _validate_area_laws(entry, disputed, path)
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
-        _validate_lang_list(
-            entry.get("languages"), f"{path}.languages", errors, scripts=scripts
-        )
+        if "laws" not in entry or "languages" in entry:
+            _validate_lang_list(
+                entry.get("languages"), f"{path}.languages", errors, scripts=scripts
+            )
         if "child_default" in entry:
             _validate_lang_list(
                 entry["child_default"],
@@ -436,7 +472,7 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                 "parent",
                 "aliases",
                 "under_law_of",
-                "alternatives",
+                "laws",
                 "disputed",
                 "note",
             },
@@ -444,16 +480,15 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
-        _validate_alternatives(
-            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
-        )
+        _validate_area_laws(entry, disputed, path)
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
-        _validate_lang_list(
-            entry.get("languages"), f"{path}.languages", errors, scripts=scripts
-        )
+        if "laws" not in entry or "languages" in entry:
+            _validate_lang_list(
+                entry.get("languages"), f"{path}.languages", errors, scripts=scripts
+            )
         if "child_default" in entry:
             _validate_lang_list(
                 entry["child_default"],
@@ -547,14 +582,38 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
                     )
                 alias_owner[alias] = str(entry.get("code"))
 
-    # 3. Municipalities
-    municipalities = data.get("municipalities", [])
-    if not isinstance(municipalities, list):
-        errors.append("municipalities: must be a list")
-        municipalities = []
+    # 3. Places, such as municipalities and villages, keyed by Wikidata ID
+    places = data.get("places", [])
+    if not isinstance(places, list):
+        errors.append("places: must be a list")
+        places = []
+    places_by_qid = {
+        e["wikidata_id"]: e
+        for e in places
+        if isinstance(e, dict) and isinstance(e.get("wikidata_id"), str)
+    }
 
-    for idx, entry in enumerate(municipalities):
-        path = f"municipalities[{idx}]"
+    def check_part_of(part_of: Any, path: str) -> str | None:
+        """Return the country that part_of leads to, or report an error."""
+        if not isinstance(part_of, str) or not (
+            part_of in defined_countries
+            or part_of in defined_subdivisions
+            or part_of in places_by_qid
+        ):
+            errors.append(
+                f"{path}: {part_of!r} must be a defined country, subdivision or place"
+            )
+            return None
+        country = place_country(part_of, defined_subdivisions, places_by_qid)
+        if country is None:
+            errors.append(
+                f"{path}: {part_of!r} leads to no country: there is a loop, or "
+                "a place under several laws, which needs laws here too"
+            )
+        return country
+
+    for idx, entry in enumerate(places):
+        path = f"places[{idx}]"
         if not isinstance(entry, dict):
             errors.append(f"{path}: must be a mapping")
             continue
@@ -564,11 +623,10 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             {
                 "wikidata_id",
                 "name",
-                "country",
-                "subdivision",
+                "part_of",
                 "languages",
                 "cldr_disagreements",
-                "alternatives",
+                "laws",
                 "disputed",
                 "note",
             },
@@ -576,46 +634,50 @@ def validate_dataset(data: Any, cldr_ref: dict[str, Any]) -> list[str]:
             errors,
         )
         disputed = _validate_disputed(entry, path, errors)
-        _validate_alternatives(
-            entry, disputed, path, cldr_subdivisions, known_locales, scripts, errors
-        )
         _validate_qid(
             entry.get("wikidata_id"), f"{path}.wikidata_id", seen_qids, errors
         )
         _validate_non_empty_str(entry.get("name"), f"{path}.name", errors)
+        laws = _validate_laws(
+            entry,
+            disputed,
+            path,
+            cldr_subdivisions,
+            known_locales,
+            scripts,
+            errors,
+            place=True,
+        )
+        if "laws" in entry:
+            if "part_of" in entry:
+                errors.append(
+                    f"{path}.part_of: not together with laws; each law has its own"
+                )
+            for law_idx, law in enumerate(laws):
+                if "part_of" not in law:
+                    continue
+                law_path = f"{path}.laws[{law_idx}].part_of"
+                country = check_part_of(law["part_of"], law_path)
+                if country and country != law["under_law_of"]:
+                    errors.append(
+                        f"{law_path}: {law['part_of']!r} leads to {country}, "
+                        f"not to {law['under_law_of']}"
+                    )
+            if "languages" in entry:
+                _validate_lang_list(
+                    entry["languages"], f"{path}.languages", errors, scripts=scripts
+                )
+                _validate_locales(entry, None, path, known_locales, errors)
+            continue
+
         _validate_lang_list(
             entry.get("languages"), f"{path}.languages", errors, scripts=scripts
         )
-
-        country = entry.get("country")
-        subdivision = entry.get("subdivision")
+        if "part_of" not in entry:
+            errors.append(f"{path}.part_of: required")
+            continue
+        country = check_part_of(entry["part_of"], f"{path}.part_of")
         _validate_locales(entry, country, path, known_locales, errors)
-
-        if country is None:
-            if not disputed:
-                errors.append(f"{path}.country: required unless disputed: true is set")
-        elif not isinstance(country, str) or country not in defined_countries:
-            errors.append(
-                f"{path}.country: {country!r} must reference a defined country"
-            )
-
-        if subdivision is not None:
-            if (
-                not isinstance(subdivision, str)
-                or subdivision not in defined_subdivisions
-            ):
-                errors.append(
-                    f"{path}.subdivision: {subdivision!r} must reference a "
-                    "defined subdivision"
-                )
-            elif (
-                isinstance(country, str)
-                and defined_subdivisions[subdivision] != country
-            ):
-                errors.append(
-                    f"{path}.subdivision: {subdivision!r} belongs to "
-                    f"{defined_subdivisions[subdivision]!r}, not {country!r}"
-                )
 
     return errors
 
@@ -652,7 +714,7 @@ def main() -> None:
     print(
         f"OK: validated {len(data.get('countries', []))} countries, "
         f"{len(data.get('subdivisions', []))} subdivisions, "
-        f"{len(data.get('municipalities', []))} municipalities."
+        f"{len(data.get('places', []))} places."
     )
 
 

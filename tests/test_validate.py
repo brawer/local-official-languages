@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -62,9 +63,9 @@ def test_real_data_is_valid(cldr_ref):
 
 
 def test_rejects_non_minimal_tag(data, cldr_ref):
-    data["municipalities"][0]["languages"] = ["de-DE"]
+    data["places"][0]["languages"] = ["de-DE"]
     (error,) = validate_dataset(data, cldr_ref)
-    assert error.startswith("municipalities[0].languages[0]:")
+    assert error.startswith("places[0].languages[0]:")
 
 
 @pytest.mark.parametrize(
@@ -94,7 +95,7 @@ def test_keeps_scripts_that_cldr_distinguishes(country, qid, tag, error, cldr_re
 
 
 def test_rejects_language_unknown_in_country(data, cldr_ref):
-    data["municipalities"][0]["languages"] = ["ja"]
+    data["places"][0]["languages"] = ["ja"]
     errors = validate_dataset(data, cldr_ref)
     assert any("'ja-CH' is not a locale known to CLDR" in e for e in errors)
 
@@ -115,15 +116,40 @@ def test_accepts_language_listed_for_country_without_locale(cldr_ref):
 
 
 def test_rejects_duplicate_wikidata_id(data, cldr_ref):
-    data["municipalities"].append(dict(data["municipalities"][0]))
+    data["places"].append(dict(data["places"][0]))
     errors = validate_dataset(data, cldr_ref)
     assert any("duplicate wikidata_id Q64924" in e for e in errors)
 
 
-def test_rejects_subdivision_of_other_country(data, cldr_ref):
-    data["municipalities"][0]["country"] = "FR"
+def test_rejects_unknown_part_of(data, cldr_ref):
+    data["places"][0]["part_of"] = "FR-75C"
+    assert validate_dataset(data, cldr_ref) == [
+        "places[0].part_of: 'FR-75C' must be a defined country, subdivision or place"
+    ]
+
+
+def test_accepts_place_within_place(data, cldr_ref):
+    data["places"].append(
+        {
+            "wikidata_id": "Q1",
+            "name": "A village",
+            "part_of": "Q64924",
+            "languages": ["rm-sursilv", "de"],
+        }
+    )
+    assert validate_dataset(data, cldr_ref) == []
+
+
+def test_rejects_loop_of_places(data, cldr_ref):
+    data["places"][0]["part_of"] = "Q1"
+    data["places"].append(
+        {"wikidata_id": "Q1", "name": "X", "part_of": "Q64924", "languages": ["de"]}
+    )
     errors = validate_dataset(data, cldr_ref)
-    assert errors
+    assert (
+        "places[0].part_of: 'Q1' leads to no country: there is a loop, "
+        in (errors[0][:66])
+    )
 
 
 def test_requires_locales_in_cldr_reference(data, cldr_ref):
@@ -175,7 +201,7 @@ def test_reports_cldr_disagreement_no_longer_needed(cldr_ref):
 
 def test_note(data, cldr_ref):
     data["countries"][0]["note"] = "Why we chose these languages."
-    data["municipalities"][0]["note"] = "Also allowed here."
+    data["places"][0]["note"] = "Also allowed here."
     assert validate_dataset(data, cldr_ref) == []
     data["countries"][0]["note"] = " "
     assert validate_dataset(data, cldr_ref) == [
@@ -276,39 +302,40 @@ def test_rejects_bad_alias(aliases, more, error, cldr_ref):
     assert error in validate_dataset(aland(aliases, **more), cldr_ref)
 
 
-def disputed_city(**extra):
+def western_sahara(**extra: Any) -> dict[str, Any]:
     return {
         "countries": [
             {
-                "code": "RU",
-                "wikidata_id": "Q159",
-                "name": "Russia",
-                "languages": ["ru"],
+                "code": "EH",
+                "wikidata_id": "Q6250",
+                "name": "Western Sahara",
+                "languages": ["ar"],
+                **extra,
             },
             {
-                "code": "UA",
-                "wikidata_id": "Q212",
-                "name": "Ukraine",
-                "languages": ["uk"],
+                "code": "MA",
+                "wikidata_id": "Q1028",
+                "name": "Morocco",
+                "languages": ["ar", "zgh"],
             },
         ],
         "subdivisions": [
             {
-                "code": "UA-40",
-                "country": "UA",
-                "wikidata_id": "Q7525",
-                "name": "Sevastopol",
-                "languages": ["uk"],
-                **extra,
+                "code": "MA-11",
+                "country": "MA",
+                "wikidata_id": "Q1",
+                "name": "Laâyoune-Sakia El Hamra",
+                "languages": ["ar", "zgh"],
             }
         ],
     }
 
 
-def test_accepts_alternatives(cldr_ref):
-    data = disputed_city(
-        disputed=True, alternatives=[{"under_law_of": "RU", "languages": ["ru"]}]
-    )
+MOROCCAN_LAW = {"under_law_of": "MA", "languages": ["ar", "zgh"]}
+
+
+def test_accepts_laws(cldr_ref):
+    data = western_sahara(disputed=True, laws=[MOROCCAN_LAW])
     assert validate_dataset(data, cldr_ref) == []
 
 
@@ -316,29 +343,87 @@ def test_accepts_alternatives(cldr_ref):
     ("extra", "error"),
     [
         (
-            {"alternatives": [{"under_law_of": "RU", "languages": ["ru"]}]},
-            "subdivisions[0].alternatives: only for entries marked disputed",
+            {"laws": [MOROCCAN_LAW]},
+            "countries[0].laws: only for entries marked disputed",
+        ),
+        (
+            {"disputed": True, "laws": [{"under_law_of": "XX", "languages": ["ar"]}]},
+            "countries[0].laws[0].under_law_of: 'XX' must be a country code",
         ),
         (
             {
                 "disputed": True,
-                "alternatives": [{"under_law_of": "UA", "languages": ["uk"]}],
+                "laws": [MOROCCAN_LAW, {"under_law_of": "EH", "languages": ["ar"]}],
             },
-            "subdivisions[0].alternatives[0].under_law_of: 'UA' is already the "
-            "entry's country",
+            "countries[0].laws[1].under_law_of: 'EH' must come after 'MA'; laws "
+            "are sorted by country code",
         ),
         (
-            {
-                "disputed": True,
-                "alternatives": [{"under_law_of": "XX", "languages": ["ru"]}],
-            },
-            "subdivisions[0].alternatives[0].under_law_of: 'XX' must be a country code",
+            {"disputed": True, "laws": [{"under_law_of": "MA", "languages": ["fr"]}]},
+            "countries[0].languages[0]: 'ar' is not official under the law of MA; "
+            "beside laws, languages lists only what every law makes official",
         ),
         (
-            {"under_law_of": "RU"},
-            "subdivisions[0].under_law_of: only for entries marked disputed",
+            {"under_law_of": "MA"},
+            "countries[0].under_law_of: only for entries marked disputed",
+        ),
+        (
+            {"disputed": True, "laws": [MOROCCAN_LAW], "under_law_of": "MA"},
+            "countries[0].under_law_of: not together with laws",
         ),
     ],
 )
-def test_rejects_bad_alternatives(extra, error, cldr_ref):
-    assert error in validate_dataset(disputed_city(**extra), cldr_ref)
+def test_rejects_bad_laws(extra, error, cldr_ref):
+    assert error in validate_dataset(western_sahara(**extra), cldr_ref)
+
+
+def test_rejects_single_law_without_common_languages(cldr_ref):
+    data = western_sahara(disputed=True, laws=[MOROCCAN_LAW])
+    del data["countries"][0]["languages"]
+    assert validate_dataset(data, cldr_ref) == [
+        "countries[0].laws: a single law needs languages beside it; otherwise "
+        "give languages directly"
+    ]
+
+
+def town(*laws: dict[str, Any], **extra: Any) -> dict[str, Any]:
+    data = western_sahara()
+    data["places"] = [
+        {
+            "wikidata_id": "Q47837",
+            "name": "Laayoune",
+            "disputed": True,
+            "laws": list(laws),
+            **extra,
+        }
+    ]
+    return data
+
+
+def test_accepts_place_under_several_laws(cldr_ref):
+    data = town(
+        {"under_law_of": "EH", "part_of": "EH", "languages": ["ar"]},
+        {"under_law_of": "MA", "part_of": "MA-11", "languages": ["ar", "zgh"]},
+    )
+    assert validate_dataset(data, cldr_ref) == []
+
+
+def test_rejects_law_whose_part_of_leads_elsewhere(cldr_ref):
+    data = town(
+        {"under_law_of": "EH", "part_of": "EH", "languages": ["ar"]},
+        {"under_law_of": "MA", "part_of": "EH", "languages": ["ar", "zgh"]},
+    )
+    assert validate_dataset(data, cldr_ref) == [
+        "places[0].laws[1].part_of: 'EH' leads to EH, not to MA"
+    ]
+
+
+def test_rejects_part_of_beside_laws(cldr_ref):
+    data = town(
+        {"under_law_of": "EH", "part_of": "EH", "languages": ["ar"]},
+        {"under_law_of": "MA", "part_of": "MA-11", "languages": ["ar", "zgh"]},
+        part_of="EH",
+    )
+    assert validate_dataset(data, cldr_ref) == [
+        "places[0].part_of: not together with laws; each law has its own"
+    ]

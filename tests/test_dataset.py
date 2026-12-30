@@ -13,15 +13,15 @@ WORLD = b"""countries:
 """
 
 CH = b"""---
-municipalities:
+places:
   - wikidata_id: Q1
     name: One
-    country: CH
+    part_of: CH
     languages: [de]
 
   - wikidata_id: Q2
     name: Two
-    country: CH
+    part_of: CH
     languages: [fr]
 """
 
@@ -30,8 +30,8 @@ def test_merges_files():
     data, errors, origins = merge_sources({"001.yaml": WORLD, "CH.yaml": CH})
     assert errors == []
     assert [c["code"] for c in data["countries"]] == ["CH"]
-    assert [m["wikidata_id"] for m in data["municipalities"]] == ["Q1", "Q2"]
-    assert origins["municipalities"][1].line == 8
+    assert [m["wikidata_id"] for m in data["places"]] == ["Q1", "Q2"]
+    assert origins["places"][1].line == 8
 
 
 def test_requires_world_file():
@@ -41,7 +41,12 @@ def test_requires_world_file():
 
 def test_rejects_bad_file_name():
     _, errors, _ = merge_sources({"001.yaml": WORLD, "swiss.yaml": CH})
-    assert errors == ["swiss.yaml: name must be 001.yaml or a country code"]
+    assert errors == [
+        "swiss.yaml: name must be 001.yaml, a country code, or disputed/ and "
+        "the name of a dispute in lowercase"
+    ]
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "disputed/Crimea.yaml": CH})
+    assert len(errors) == 1 and errors[0].startswith("disputed/Crimea.yaml: name")
 
 
 def test_rejects_countries_outside_world_file():
@@ -52,26 +57,45 @@ def test_rejects_countries_outside_world_file():
 def test_rejects_entry_in_wrong_file():
     _, errors, _ = merge_sources({"001.yaml": WORLD, "FR.yaml": CH})
     assert errors == [
-        "FR.yaml:5: municipalities[0]: country 'CH' does not belong in FR.yaml",
-        "FR.yaml:10: municipalities[1]: country 'CH' does not belong in FR.yaml",
+        "FR.yaml:5: place Q1 is part of CH, so it goes in CH.yaml",
+        "FR.yaml:10: place Q2 is part of CH, so it goes in CH.yaml",
     ]
 
 
-def test_accepts_disputed_area_without_country():
-    ua = b"""subdivisions:
+def test_finds_country_through_other_places():
+    ch = (
+        CH
+        + b"""
+  - wikidata_id: Q3
+    name: Three
+    part_of: Q2
+    languages: [it]
+"""
+    )
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "CH.yaml": ch})
+    assert errors == []
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "FR.yaml": ch})
+    assert errors[-1] == "FR.yaml:15: place Q3 is part of CH, so it goes in CH.yaml"
+
+
+def test_disputed_entries_go_in_their_own_folder():
+    crimea = b"""subdivisions:
   - wikidata_id: Q15966495
     name: Republic of Crimea
     languages: [ru]
     disputed: true
     under_law_of: RU
 """
-    _, errors, _ = merge_sources({"001.yaml": WORLD, "UA.yaml": ua})
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "disputed/crimea.yaml": crimea})
     assert errors == []
+    _, errors, _ = merge_sources({"001.yaml": WORLD, "UA.yaml": crimea})
+    assert errors == ["UA.yaml:2: subdivisions[0]: disputed entries go in disputed/"]
+    undisputed = crimea.replace(b"disputed: true", b"note: x")
     _, errors, _ = merge_sources(
-        {"001.yaml": WORLD, "UA.yaml": ua.replace(b"disputed: true", b"note: x")}
+        {"001.yaml": WORLD, "disputed/crimea.yaml": undisputed}
     )
     assert errors == [
-        "UA.yaml:2: subdivisions[0]: country None does not belong in UA.yaml"
+        "disputed/crimea.yaml:2: subdivisions[0]: entries in disputed/ must be disputed"
     ]
 
 
@@ -91,11 +115,11 @@ def test_locate():
     files = {"001.yaml": WORLD, "CA.yaml": CH.replace(b"CH", b"CA"), "CH.yaml": CH}
     _, errors, origins = merge_sources(files)
     assert errors == []
-    message = "municipalities[3].name: duplicate (already used at municipalities[0])"
+    message = "places[3].name: duplicate (already used at places[0])"
     assert locate(message, origins) == (
-        "CH.yaml:9: municipalities[1].name: duplicate (already used at CA.yaml:3)"
+        "CH.yaml:9: places[1].name: duplicate (already used at CA.yaml:3)"
     )
 
 
 def test_locate_leaves_unknown_positions():
-    assert locate("municipalities[9]: oops", {}) == "municipalities[9]: oops"
+    assert locate("places[9]: oops", {}) == "places[9]: oops"

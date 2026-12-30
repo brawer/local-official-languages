@@ -163,2139 +163,1783 @@ subdivisions:
     name: Zürich
     languages: [de]
 
-municipalities:
+places:
   - wikidata_id: Q67296
     name: Belprahon
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q1034
     name: Biel/Bienne
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [de, fr]
 
   - wikidata_id: Q69940
     name: Bévilard
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66938
     name: Champoz
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q68612
     name: Châtelat
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q140389453
     name: Clairval
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67862
     name: Corcelles
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66917
     name: Corgémont
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66425
     name: Cormoret
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69974
     name: Cortébert
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69897
     name: Court
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q65649
     name: Courtelary
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q68599
     name: Crémines
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66837
     name: Diesse
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67574
     name: Eschert
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67029
     name: Grandval
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69879
     name: La Ferrière
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66489
     name: La Heutte
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69476
     name: La Neuveville
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67369
     name: La Scheulte
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66844
     name: Lamboing
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q70093
     name: Leubringen
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [de, fr]
 
   - wikidata_id: Q67591
     name: Loveresse
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67544
     name: Malleray
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67571
     name: Monible
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66431
     name: Mont-Tramelan
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67468
     name: Nods
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67016
     name: Orvin
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66455
     name: Perrefitte
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q17325677
     name: Petit-Val
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66427
     name: Plagne
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q15124921
     name: Plateau de Diesse
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67782
     name: Pontenet
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69863
     name: Prêles
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69948
     name: Péry
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q16269754
     name: Péry-La Heutte
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q68570
     name: Rebévelier
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67249
     name: Reconvilier
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q517870
     name: Renan
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q68011
     name: Roches
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q70281
     name: Romont
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67384
     name: Saicourt
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66390
     name: Saint-Imier
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q15059724
     name: Sauge
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69931
     name: Saules
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67236
     name: Seehof
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67292
     name: Sonceboz-Sombeval
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66471
     name: Sonvilier
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67389
     name: Sornetan
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67458
     name: Sorvilier
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69868
     name: Souboz
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q67203
     name: Tavannes
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66384
     name: Tramelan
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q17326749
     name: Valbirse
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q66396
     name: Vauffelin
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q69979
     name: Villeret
-    country: CH
-    subdivision: CH-BE
+    part_of: CH-BE
     languages: [fr]
 
   - wikidata_id: Q388657
     name: Agriswil
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q4736197
     name: Altavilla FR
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66949
     name: Alterswil
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66952
     name: Brünisried
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1011671
     name: Burg FR
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67379
     name: Bösingen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69850
     name: Büchslen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66167
     name: Clavaleyres
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1132118
     name: Cordast
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67456
     name: Courgevaux
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [fr, de]
 
   - wikidata_id: Q67070
     name: Courlevon
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q70042
     name: Courtepin
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [fr, de]
 
   - wikidata_id: Q994106
     name: Coussiberlé
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q70108
     name: Düdingen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68562
     name: Fräschels
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67437
     name: Galmiz
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69911
     name: Gempenach
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66476
     name: Giffers
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69885
     name: Greng
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q15812890
     name: Grossgurmels
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q15812891
     name: Grossguschelmuth
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66941
     name: Gurmels
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1555347
     name: Guschelmuth
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68031
     name: Heitenried
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66911
     name: Jaun
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68549
     name: Jeuss
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69871
     name: Kerzers
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69905
     name: Kleinbösingen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1746820
     name: Kleingurmels
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q15823831
     name: Kleinguschelmuth
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1823977
     name: Liebistorf
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69895
     name: Lurtigen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68662
     name: Merlach
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q1659777
     name: Monterschu
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68665
     name: Muntelier
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68283
     name: Murten
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q15836629
     name: Neuhaus FR
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66760
     name: Oberschrot
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67798
     name: Plaffeien
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67374
     name: Plasselb
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66763
     name: Rechthalten
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69938
     name: Ried bei Kerzers
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q69902
     name: Salvenach
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67705
     name: Schmitten
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66071
     name: St. Antoni
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q68042
     name: St. Silvester FR
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66453
     name: St. Ursen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q66865
     name: Tafers
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67313
     name: Tentlingen
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67689
     name: Ueberstorf
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67430
     name: Ulmiz
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q2542677
     name: Wallenbuch
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q67718
     name: Wünnewil-Flamatt
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q65900
     name: Zumholz
-    country: CH
-    subdivision: CH-FR
+    part_of: CH-FR
     languages: [de]
 
   - wikidata_id: Q15890943
     name: Albula/Alvra
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-surmiran]
 
   - wikidata_id: Q64319
     name: Alvaschagn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65167
     name: Andiast
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64338
     name: Ardez
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q66036
     name: Arvigo
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q3629532
     name: Augio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q22465879
     name: Bergün Filisur
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q68319
     name: Bergün/Bravuogn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q69121
     name: Bever
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q68332
     name: Bivio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, it]
 
   - wikidata_id: Q660482
     name: Bondo
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q67286
     name: Braggio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q70677
     name: Bregaglia
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q64920
     name: Breil
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65073
     name: Brinzauls
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q64580
     name: Brusio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65369
     name: Buseno
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q18229597
     name: Calanca
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q66024
     name: Cama
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q1031764
     name: Camuns
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q1046681
     name: Casaccia
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q659408
     name: Castaneda
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q661499
     name: Castasegna
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q64328
     name: Casti
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65665
     name: Casti-Vargistagn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sutsilv]
 
   - wikidata_id: Q65656
     name: Castrisch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65708
     name: Cauco
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q64964
     name: Celerina/Schlarigna
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q66026
     name: Cumbel
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q22549332
     name: Cunter
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q64933
     name: Degen
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65102
     name: Donat
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sutsilv]
 
   - wikidata_id: Q65669
     name: Duin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65086
     name: Falera
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q662307
     name: Flond
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65375
     name: Ftan
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q588882
     name: Fuldera
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q66181
     name: Grono
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65110
     name: Guarda
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q15056824
     name: Ilanz/Glion
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sursilv]
 
   - wikidata_id: Q65637
     name: La Punt Chamues-ch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q69606
     name: Laax
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64743
     name: Ladir
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q689526
     name: Landarenca
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65104
     name: Lantsch/Lenz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-surmiran]
 
   - wikidata_id: Q65557
     name: Lavin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q64937
     name: Leggia
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q66694
     name: Lon
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sutsilv]
 
   - wikidata_id: Q65115
     name: Lostallo
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65718
     name: Lumbrein
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q1877273
     name: Lumnezia
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q66881
     name: Luven
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q669205
     name: Lü
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q66638
     name: Madulain
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q64954
     name: Maton
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sutsilv]
 
   - wikidata_id: Q64925
     name: Medel/Lucmagn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64617
     name: Mesocco
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65361
     name: Mon
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65706
     name: Mulegns
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q99519699
     name: Muntogna da Schons
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sutsilv]
 
   - wikidata_id: Q65377
     name: Murissen
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65112
     name: Murmarera
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q68347
     name: Mustér
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q1959393
     name: Müstair
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q21051027
     name: Obersaxen Mundaun
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sursilv]
 
   - wikidata_id: Q15839579
     name: Parsonz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q15839672
     name: Patzen-Fardün
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sutsilv]
 
   - wikidata_id: Q1617260
     name: Peiden
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q69795
     name: Pigniu
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65076
     name: Pitasch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q69259
     name: Pontresina
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q69503
     name: Poschiavo
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65089
     name: Ramosch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q65652
     name: Riein
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q15842521
     name: Riom
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65233
     name: Riom-Parsonz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q15842993
     name: Rona
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q66809
     name: Rossa
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q64912
     name: Roveredo
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q66003
     name: Rueun
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q66006
     name: Ruschein
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65552
     name: S-chanf
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-puter]
 
   - wikidata_id: Q65684
     name: Sagogn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q67032
     name: Salouf
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q69085
     name: Samedan
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q65687
     name: San Vittore
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q3949000
     name: Santa Domenica
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q659972
     name: Santa Maria Val Müstair
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q65569
     name: Santa Maria in Calanca
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65096
     name: Savognin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q660047
     name: Schlans
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65093
     name: Schluein
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65694
     name: Schnaus
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sursilv]
 
   - wikidata_id: Q69079
     name: Scuol
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q66342
     name: Selma
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q69709
     name: Sent
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q65703
     name: Sevgein
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65716
     name: Siat
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64200
     name: Sils im Engadin/Segl
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q65254
     name: Silvaplana
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q65711
     name: Soazza
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q688511
     name: Soglio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q29840
     name: Sour
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q688507
     name: Stampa
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65107
     name: Stierva
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q64942
     name: Sumvitg
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64898
     name: Suraua
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q692791
     name: Surcasti
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q662456
     name: Surcuolm
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q19944645
     name: Surses
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q66164
     name: Susch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q68372
     name: Tarasp
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q1651737
     name: Tersnaus
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q15851001
     name: Tinizong
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65640
     name: Tinizong-Rona
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-surmiran]
 
   - wikidata_id: Q65564
     name: Trin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-sursilv]
 
   - wikidata_id: Q64951
     name: Trun
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q669454
     name: Tschierv
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q65083
     name: Tschlin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q64280
     name: Tujetsch
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q2499571
     name: Uors (Lumnezia)
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q772510
     name: Uors-Peiden
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q70513
     name: Val Müstair
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q662439
     name: Valchava
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q7912633
     name: Valsot
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q64647
     name: Vaz/Obervaz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-surmiran]
 
   - wikidata_id: Q65395
     name: Vella
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q65469
     name: Verdabbio
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q660433
     name: Vicosoprano
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [it]
 
   - wikidata_id: Q65567
     name: Vignogn
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q659856
     name: Vrin
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64559
     name: Vuorz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-sursilv]
 
   - wikidata_id: Q64609
     name: Zernez
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [rm-vallader]
 
   - wikidata_id: Q66184
     name: Zuoz
-    country: CH
-    subdivision: CH-GR
+    part_of: CH-GR
     languages: [de, rm-puter]
 
   - wikidata_id: Q69924
     name: Ederswiler
-    country: CH
-    subdivision: CH-JU
+    part_of: CH-JU
     languages: [de]
 
   - wikidata_id: Q66913
     name: Agarn
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69889
     name: Albinen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68022
     name: Ausserberg
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q677394
     name: Ausserbinn
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70154
     name: Baltschieder
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68466
     name: Bellwald
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68474
     name: Betten
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q15107547
     name: Bettmeralp
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q667757
     name: Biel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68471
     name: Binn
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67999
     name: Birgisch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70351
     name: Bister VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68046
     name: Bitsch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67496
     name: Blatten
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70341
     name: Blitzingen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q281137
     name: Bratsch VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q15582
     name: Brig
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q15583
     name: Brig-Glis
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q374887
     name: Brigerbad
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70712
     name: Bürchen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67486
     name: Eggerberg
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70391
     name: Eischoll
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67088
     name: Eisten
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68026
     name: Embd
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68609
     name: Ergisch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70347
     name: Ernen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68667
     name: Erschmatt
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q15110578
     name: Eyholz
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68033
     name: Ferden
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2547840
     name: Feschel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68051
     name: Fiesch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70716
     name: Fieschertal
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1412668
     name: Filet VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q99408799
     name: Finnen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q689575
     name: Gampel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70639
     name: Gampel-Bratsch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q99408802
     name: Ganter
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1495092
     name: Gasenried
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q99454679
     name: Geren
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1517798
     name: Geschinen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1531492
     name: Glis
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1532367
     name: Gluringen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q26836831
     name: Goms
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q13646103
     name: Goppisberg
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68477
     name: Grafschaft
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1958369
     name: Greich
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67332
     name: Grengiols
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70097
     name: Grächen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q15818527
     name: Gründen VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2610573
     name: Guttet
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69988
     name: Guttet-Feschel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q689623
     name: Hohtenn
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67789
     name: Inden
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67691
     name: Kippel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70169
     name: Lalden
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70363
     name: Lax
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69590
     name: Leuk
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69436
     name: Leukerbad
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70345
     name: Martisberg
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68024
     name: Mund
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q869574
     name: Mörel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70643
     name: Mörel-Filet
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1958399
     name: Mühlebach
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q668125
     name: Münster
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69632
     name: Münster-Geschinen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67040
     name: Naters
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1987774
     name: Niederernen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70161
     name: Niedergesteln
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70357
     name: Niederwald
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67254
     name: Oberems
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q662541
     name: Obergesteln
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70614
     name: Obergoms
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q666959
     name: Oberwald
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67720
     name: Randa
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69786
     name: Raron
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q1647831
     name: Reckingen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68035
     name: Reckingen-Gluringen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67474
     name: Ried-Brig
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q14276596
     name: Ried-Mörel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70321
     name: Riederalp
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q915427
     name: Ritzingen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68037
     name: Saas-Almagell
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70304
     name: Saas-Balen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69693
     name: Saas-Fee
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70032
     name: Saas-Grund
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70317
     name: Salgesch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2158929
     name: Selkingen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69194
     name: Simplon
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68464
     name: St. Niklaus
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68460
     name: Stalden
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70349
     name: Staldenried
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q689538
     name: Steg
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70624
     name: Steg-Hohtenn
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2034908
     name: Steinhaus
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67151
     name: Termen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70054
     name: Turtmann
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2363869
     name: Turtmann-Unterems
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q69305
     name: Täsch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68469
     name: Törbel
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q662247
     name: Ulrichen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q140596843
     name: Unnergoms
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68215
     name: Unterbäch
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67491
     name: Unterems
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q2499229
     name: Unterwassern VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67482
     name: Varen VS
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q64147
     name: Visp
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70387
     name: Visperterminen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q67489
     name: Wiler
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q70359
     name: Zeneggen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q27494
     name: Zermatt
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]
 
   - wikidata_id: Q68087
     name: Zwischbergen
-    country: CH
-    subdivision: CH-VS
+    part_of: CH-VS
     languages: [de]

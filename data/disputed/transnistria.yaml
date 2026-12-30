@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Transnistria is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+countries:
+  - wikidata_id: Q907112
+    name: Transnistria
+    languages: [ru, ro-Cyrl, uk]
+    disputed: true
+    note: >-
+      The Pridnestrovian Moldavian Republic declared independence from Moldova in 1990
+      and is not recognised by any member state of the United Nations; Moldova considers
+      it part of its territory, see MD-SN. Under Article 12 of its constitution
+      (https://vspmr.org/about/constitution/), Moldovan, Russian and Ukrainian are
+      official languages on an equal footing, and under Article 6 of its law on
+      languages, Moldovan is written in the Cyrillic script. Russian comes first because
+      it is the most widely used; the order of Moldovan and Ukrainian is uncertain, and
+      issues are welcome at https://github.com/brawer/local-official-languages/issues.
+
+subdivisions:
+  - code: MD-SN
+    country: MD
+    wikidata_id: Q648767
+    name: Administrative-Territorial Units of the Left Bank of the Dniester
+    languages: [ru, ro, uk]
+    disputed: true
+    note: >-
+      This entry gives Moldovan law. Under Article 6 of Law No. 173/2005 on the special
+      legal status of the localities on the left bank of the Dniester
+      (https://www.legis.md/cautare/getResults?doc_id=142463&lang=ro), the official
+      languages are Romanian in the Latin script, Ukrainian and Russian. Russian comes
+      first because it is the most widely used; the order of Romanian and Ukrainian is
+      uncertain, and issues are welcome at
+      https://github.com/brawer/local-official-languages/issues. The area is controlled
+      by the self-declared Pridnestrovian Moldavian Republic, whose law differs in the
+      script of Moldovan; see Q907112.

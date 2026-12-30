@@ -118,17 +118,15 @@ subdivisions:
       The Languages Act makes English and French the languages of the legislature, the
       laws and the courts.
 
-municipalities:
+places:
   - wikidata_id: Q1930
     name: Ottawa
-    country: CA
-    subdivision: CA-ON
+    part_of: CA-ON
     languages: [en, fr]
 
   - wikidata_id: Q719611
     name: Cambridge Bay
-    country: CA
-    subdivision: CA-NU
+    part_of: CA-NU
     languages: [en, ikt, fr]
     cldr_disagreements: [ikt]
     note: >-
@@ -139,8 +137,7 @@ municipalities:
 
   - wikidata_id: Q719707
     name: Kugluktuk
-    country: CA
-    subdivision: CA-NU
+    part_of: CA-NU
     languages: [en, ikt, fr]
     cldr_disagreements: [ikt]
     note: >-
@@ -151,8 +148,7 @@ municipalities:
 
   - wikidata_id: Q2837959
     name: Alleyn-et-Cawood
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -162,8 +158,7 @@ municipalities:
 
   - wikidata_id: Q974582
     name: Arundel
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -173,8 +168,7 @@ municipalities:
 
   - wikidata_id: Q2874879
     name: Ayer's Cliff
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -184,8 +178,7 @@ municipalities:
 
   - wikidata_id: Q139503
     name: Baie-D'Urfé
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -195,8 +188,7 @@ municipalities:
 
   - wikidata_id: Q142225
     name: Barkmere
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -206,8 +198,7 @@ municipalities:
 
   - wikidata_id: Q142035
     name: Beaconsfield
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -217,8 +208,7 @@ municipalities:
 
   - wikidata_id: Q2905888
     name: Blanc-Sablon
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 17 August 1990, the Office
@@ -228,8 +218,7 @@ municipalities:
 
   - wikidata_id: Q2909522
     name: Bolton-Est
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -239,8 +228,7 @@ municipalities:
 
   - wikidata_id: Q2909520
     name: Bolton-Ouest
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -250,8 +238,7 @@ municipalities:
 
   - wikidata_id: Q2910208
     name: Bonne-Espérance
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 17 August 1990, the Office
@@ -261,8 +248,7 @@ municipalities:
 
   - wikidata_id: Q2925666
     name: Bristol
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -272,8 +258,7 @@ municipalities:
 
   - wikidata_id: Q2925998
     name: Brome
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -283,8 +268,7 @@ municipalities:
 
   - wikidata_id: Q2927227
     name: Bryson
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -294,8 +278,7 @@ municipalities:
 
   - wikidata_id: Q2928656
     name: Bury
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -305,8 +288,7 @@ municipalities:
 
   - wikidata_id: Q2935477
     name: Campbell's Bay
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -316,8 +298,7 @@ municipalities:
 
   - wikidata_id: Q2940884
     name: Cascapédia-Saint-Jules
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 15 June 2001, the Office
@@ -327,8 +308,7 @@ municipalities:
 
   - wikidata_id: Q2962228
     name: Chelsea
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -338,8 +318,7 @@ municipalities:
 
   - wikidata_id: Q2963362
     name: Chichester
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -349,8 +328,7 @@ municipalities:
 
   - wikidata_id: Q2362623
     name: Clarenceville
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -360,8 +338,7 @@ municipalities:
 
   - wikidata_id: Q2975590
     name: Clarendon
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -371,8 +348,7 @@ municipalities:
 
   - wikidata_id: Q1150911
     name: Côte-Nord-du-Golfe-du-Saint-Laurent
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -382,8 +358,7 @@ municipalities:
 
   - wikidata_id: Q139588
     name: Côte-Saint-Luc
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -393,8 +368,7 @@ municipalities:
 
   - wikidata_id: Q141998
     name: Dollard-des-Ormeaux
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -404,8 +378,7 @@ municipalities:
 
   - wikidata_id: Q141963
     name: Dorval
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -415,8 +388,7 @@ municipalities:
 
   - wikidata_id: Q3041280
     name: Dundee
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -426,8 +398,7 @@ municipalities:
 
   - wikidata_id: Q3050854
     name: Elgin
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -437,8 +408,7 @@ municipalities:
 
   - wikidata_id: Q927076
     name: Escuminac
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -448,8 +418,7 @@ municipalities:
 
   - wikidata_id: Q3110947
     name: Gore
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -459,8 +428,7 @@ municipalities:
 
   - wikidata_id: Q959858
     name: Greenfield Park
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 1 January 2002, the Office
@@ -470,8 +438,7 @@ municipalities:
 
   - wikidata_id: Q5607499
     name: Grenville
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 24 April 2002, the Office
@@ -481,8 +448,7 @@ municipalities:
 
   - wikidata_id: Q3116963
     name: Gros-Mécatina
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 9 September 1994, the Office
@@ -492,8 +458,7 @@ municipalities:
 
   - wikidata_id: Q3117046
     name: Grosse-Île
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 1 January 2006, the Office
@@ -503,8 +468,7 @@ municipalities:
 
   - wikidata_id: Q139101
     name: Hampstead
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -514,8 +478,7 @@ municipalities:
 
   - wikidata_id: Q941330
     name: Harrington
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -525,8 +488,7 @@ municipalities:
 
   - wikidata_id: Q3128317
     name: Hatley
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -536,8 +498,7 @@ municipalities:
 
   - wikidata_id: Q3128316
     name: Hatley
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 27 March 1998, the Office
@@ -547,8 +508,7 @@ municipalities:
 
   - wikidata_id: Q3128698
     name: Havelock
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -558,8 +518,7 @@ municipalities:
 
   - wikidata_id: Q3130215
     name: Hemmingford
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -569,8 +528,7 @@ municipalities:
 
   - wikidata_id: Q3135748
     name: Hinchinbrooke
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -580,8 +538,7 @@ municipalities:
 
   - wikidata_id: Q3140365
     name: Hope Town
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 15 May 1998, the Office québécois
@@ -591,8 +548,7 @@ municipalities:
 
   - wikidata_id: Q141445
     name: Hudson
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -602,8 +558,7 @@ municipalities:
 
   - wikidata_id: Q3194427
     name: Kazabazua
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -613,8 +568,7 @@ municipalities:
 
   - wikidata_id: Q142117
     name: Kirkland
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -624,8 +578,7 @@ municipalities:
 
   - wikidata_id: Q1550291
     name: L'Isle-aux-Allumettes
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 14 May 1999, the Office québécois
@@ -635,8 +588,7 @@ municipalities:
 
   - wikidata_id: Q141399
     name: L'Île-Cadieux
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -646,8 +598,7 @@ municipalities:
 
   - wikidata_id: Q141957
     name: L'Île-Dorval
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -657,8 +608,7 @@ municipalities:
 
   - wikidata_id: Q142246
     name: Lac-Brome
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -668,8 +618,7 @@ municipalities:
 
   - wikidata_id: Q3214664
     name: Lac-Tremblant-Nord
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 1 January 2006, the Office
@@ -679,8 +628,7 @@ municipalities:
 
   - wikidata_id: Q672089
     name: Lennoxville
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 1 January 2002, the Office
@@ -690,8 +638,7 @@ municipalities:
 
   - wikidata_id: Q3256534
     name: Litchfield
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -701,8 +648,7 @@ municipalities:
 
   - wikidata_id: Q3264358
     name: Low
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -712,8 +658,7 @@ municipalities:
 
   - wikidata_id: Q17634553
     name: MacNider
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 4 July 2002, the Office québécois
@@ -723,8 +668,7 @@ municipalities:
 
   - wikidata_id: Q3302996
     name: Mayo
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -734,8 +678,7 @@ municipalities:
 
   - wikidata_id: Q3314262
     name: Mille-Isles
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -745,8 +688,7 @@ municipalities:
 
   - wikidata_id: Q139088
     name: Mont-Royal
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -756,8 +698,7 @@ municipalities:
 
   - wikidata_id: Q138997
     name: Montréal-Ouest
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -767,8 +708,7 @@ municipalities:
 
   - wikidata_id: Q2082493
     name: Morin-Heights
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -778,8 +718,7 @@ municipalities:
 
   - wikidata_id: Q3327597
     name: Mulgrave-et-Derry
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -789,8 +728,7 @@ municipalities:
 
   - wikidata_id: Q985588
     name: New Carlisle
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -800,8 +738,7 @@ municipalities:
 
   - wikidata_id: Q3339136
     name: Newport
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 24 July 2002, the Office
@@ -811,8 +748,7 @@ municipalities:
 
   - wikidata_id: Q3344131
     name: North Hatley
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -822,8 +758,7 @@ municipalities:
 
   - wikidata_id: Q3345650
     name: Noyan
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -833,8 +768,7 @@ municipalities:
 
   - wikidata_id: Q541950
     name: Ogden
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -844,8 +778,7 @@ municipalities:
 
   - wikidata_id: Q749824
     name: Otter Lake
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -855,8 +788,7 @@ municipalities:
 
   - wikidata_id: Q141623
     name: Otterburn Park
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -866,8 +798,7 @@ municipalities:
 
   - wikidata_id: Q1896248
     name: Pierrefonds-Roxboro
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 7 December 2005, the Office
@@ -877,8 +808,7 @@ municipalities:
 
   - wikidata_id: Q141551
     name: Pincourt
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -888,8 +818,7 @@ municipalities:
 
   - wikidata_id: Q142271
     name: Pointe-Claire
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -899,8 +828,7 @@ municipalities:
 
   - wikidata_id: Q3397733
     name: Pontiac
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -910,8 +838,7 @@ municipalities:
 
   - wikidata_id: Q3398738
     name: Portage-du-Fort
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -921,8 +848,7 @@ municipalities:
 
   - wikidata_id: Q509519
     name: Potton
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -932,8 +858,7 @@ municipalities:
 
   - wikidata_id: Q3419594
     name: Rapides-des-Joachims
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -943,8 +868,7 @@ municipalities:
 
   - wikidata_id: Q967488
     name: Ristigouche-Partie-Sud-Est
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 5 December 1983, the Office
@@ -954,8 +878,7 @@ municipalities:
 
   - wikidata_id: Q142196
     name: Rosemère
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 April 1982, the Office
@@ -965,8 +888,7 @@ municipalities:
 
   - wikidata_id: Q2212297
     name: Saint-Augustin
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 9 September 1994, the Office
@@ -976,8 +898,7 @@ municipalities:
 
   - wikidata_id: Q1001672
     name: Senneville
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -987,8 +908,7 @@ municipalities:
 
   - wikidata_id: Q3481643
     name: Shawville
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -998,8 +918,7 @@ municipalities:
 
   - wikidata_id: Q3481704
     name: Sheenboro
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -1009,8 +928,7 @@ municipalities:
 
   - wikidata_id: Q3482044
     name: Shigawake
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 9 December 1985, the Office
@@ -1020,8 +938,7 @@ municipalities:
 
   - wikidata_id: Q3496528
     name: Stanbridge East
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1031,8 +948,7 @@ municipalities:
 
   - wikidata_id: Q3496892
     name: Stanstead
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1042,8 +958,7 @@ municipalities:
 
   - wikidata_id: Q142375
     name: Stanstead
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 11 June 1999, the Office
@@ -1053,8 +968,7 @@ municipalities:
 
   - wikidata_id: Q142521
     name: Sutton
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 4 July 2002, the Office québécois
@@ -1064,8 +978,7 @@ municipalities:
 
   - wikidata_id: Q3525842
     name: Thorne
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1075,8 +988,7 @@ municipalities:
 
   - wikidata_id: Q3541256
     name: Très-Saint-Sacrement
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1086,8 +998,7 @@ municipalities:
 
   - wikidata_id: Q3548117
     name: Ulverton
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1097,8 +1008,7 @@ municipalities:
 
   - wikidata_id: Q580949
     name: Waltham
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 29 March 1978, the Office
@@ -1108,8 +1018,7 @@ municipalities:
 
   - wikidata_id: Q3567288
     name: Wentworth
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 22 April 1978, the Office
@@ -1119,8 +1028,7 @@ municipalities:
 
   - wikidata_id: Q139497
     name: Westmount
-    country: CA
-    subdivision: CA-QC
+    part_of: CA-QC
     languages: [fr, en]
     note: >-
       French is the official language of Quebec. Since 2 November 2005, the Office
@@ -1130,8 +1038,7 @@ municipalities:
 
   - wikidata_id: Q116245115
     name: Arcadia
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1143,8 +1050,7 @@ municipalities:
 
   - wikidata_id: Q810807
     name: Bathurst
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1156,8 +1062,7 @@ municipalities:
 
   - wikidata_id: Q116371333
     name: Beaurivage
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1169,8 +1074,7 @@ municipalities:
 
   - wikidata_id: Q115802704
     name: Belle-Baie
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1180,8 +1084,7 @@ municipalities:
 
   - wikidata_id: Q2894839
     name: Belledune
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1193,8 +1096,7 @@ municipalities:
 
   - wikidata_id: Q1030568
     name: Campbellton
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1206,8 +1108,7 @@ municipalities:
 
   - wikidata_id: Q116245105
     name: Cap-Acadie
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1219,8 +1120,7 @@ municipalities:
 
   - wikidata_id: Q1035422
     name: Caraquet
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1232,8 +1132,7 @@ municipalities:
 
   - wikidata_id: Q116243403
     name: Carleton North
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1245,8 +1144,7 @@ municipalities:
 
   - wikidata_id: Q264075
     name: Dieppe
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1258,8 +1156,7 @@ municipalities:
 
   - wikidata_id: Q3033253
     name: Doaktown
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1271,8 +1168,7 @@ municipalities:
 
   - wikidata_id: Q991257
     name: Edmundston
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1284,8 +1180,7 @@ municipalities:
 
   - wikidata_id: Q116312070
     name: Five Rivers
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1297,8 +1192,7 @@ municipalities:
 
   - wikidata_id: Q2138
     name: Fredericton
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1310,8 +1204,7 @@ municipalities:
 
   - wikidata_id: Q3087207
     name: Fredericton Junction
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1323,8 +1216,7 @@ municipalities:
 
   - wikidata_id: Q116245125
     name: Fundy Albert
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1336,8 +1228,7 @@ municipalities:
 
   - wikidata_id: Q116233023
     name: Fundy-St. Martins
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1349,8 +1240,7 @@ municipalities:
 
   - wikidata_id: Q2002394
     name: Grand Bay-Westfield
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1362,8 +1252,7 @@ municipalities:
 
   - wikidata_id: Q644273
     name: Grand Falls
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1375,8 +1264,7 @@ municipalities:
 
   - wikidata_id: Q116245130
     name: Grand Lake
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1388,8 +1276,7 @@ municipalities:
 
   - wikidata_id: Q54801369
     name: Grand Manan
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1401,8 +1288,7 @@ municipalities:
 
   - wikidata_id: Q928252
     name: Hampton
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1414,8 +1300,7 @@ municipalities:
 
   - wikidata_id: Q1019096
     name: Hartland
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1427,8 +1312,7 @@ municipalities:
 
   - wikidata_id: Q29960485
     name: Haut-Madawaska
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1440,8 +1324,7 @@ municipalities:
 
   - wikidata_id: Q116286581
     name: Hautes-Terres
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1453,8 +1336,7 @@ municipalities:
 
   - wikidata_id: Q116245128
     name: Heron Bay
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1466,8 +1348,7 @@ municipalities:
 
   - wikidata_id: Q116245137
     name: Lakeland Ridges
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1479,8 +1360,7 @@ municipalities:
 
   - wikidata_id: Q2912591
     name: McAdam
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1492,8 +1372,7 @@ municipalities:
 
   - wikidata_id: Q1956633
     name: Memramcook
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1505,8 +1384,7 @@ municipalities:
 
   - wikidata_id: Q1348913
     name: Miramichi
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1518,8 +1396,7 @@ municipalities:
 
   - wikidata_id: Q457334
     name: Moncton
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1531,8 +1408,7 @@ municipalities:
 
   - wikidata_id: Q3347001
     name: Neguac
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1544,8 +1420,7 @@ municipalities:
 
   - wikidata_id: Q1383701
     name: New Maryland
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1557,8 +1432,7 @@ municipalities:
 
   - wikidata_id: Q1966925
     name: Oromocto
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1570,8 +1444,7 @@ municipalities:
 
   - wikidata_id: Q964313
     name: Quispamsis
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1583,8 +1456,7 @@ municipalities:
 
   - wikidata_id: Q2532991
     name: Riverview
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1596,8 +1468,7 @@ municipalities:
 
   - wikidata_id: Q116245143
     name: Rivière-du-Nord
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1609,8 +1480,7 @@ municipalities:
 
   - wikidata_id: Q240864
     name: Rothesay
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1622,8 +1492,7 @@ municipalities:
 
   - wikidata_id: Q957700
     name: Saint Andrews
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1635,8 +1504,7 @@ municipalities:
 
   - wikidata_id: Q203403
     name: Saint John
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en, fr]
     note: >-
       The Official Languages Act requires every city to adopt its by-laws and offer
@@ -1648,8 +1516,7 @@ municipalities:
 
   - wikidata_id: Q2385189
     name: Saint-Quentin
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1661,8 +1528,7 @@ municipalities:
 
   - wikidata_id: Q1009713
     name: Shediac
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr, en]
     note: >-
       The Official Languages Act requires a municipality whose official language
@@ -1674,8 +1540,7 @@ municipalities:
 
   - wikidata_id: Q1006756
     name: Shippagan
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1687,8 +1552,7 @@ municipalities:
 
   - wikidata_id: Q116371350
     name: Southern Victoria
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1700,8 +1564,7 @@ municipalities:
 
   - wikidata_id: Q2358467
     name: St. Stephen
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1713,8 +1576,7 @@ municipalities:
 
   - wikidata_id: Q984084
     name: Sussex
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1726,8 +1588,7 @@ municipalities:
 
   - wikidata_id: Q116245121
     name: Tantramar
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1739,8 +1600,7 @@ municipalities:
 
   - wikidata_id: Q116233016
     name: Three Rivers
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1752,8 +1612,7 @@ municipalities:
 
   - wikidata_id: Q116207949
     name: Tobique Valley
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1765,8 +1624,7 @@ municipalities:
 
   - wikidata_id: Q16639950
     name: Tracadie
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1778,8 +1636,7 @@ municipalities:
 
   - wikidata_id: Q3536341
     name: Tracy
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1791,8 +1648,7 @@ municipalities:
 
   - wikidata_id: Q116233014
     name: Valley Waters
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1804,8 +1660,7 @@ municipalities:
 
   - wikidata_id: Q115801316
     name: Vallée-des-Rivières
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1817,8 +1672,7 @@ municipalities:
 
   - wikidata_id: Q2559651
     name: Woodstock
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [en]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official
@@ -1830,8 +1684,7 @@ municipalities:
 
   - wikidata_id: Q116269596
     name: Île-de-Lamèque
-    country: CA
-    subdivision: CA-NB
+    part_of: CA-NB
     languages: [fr]
     note: >-
       Under the Official Languages Act, only cities and municipalities whose official

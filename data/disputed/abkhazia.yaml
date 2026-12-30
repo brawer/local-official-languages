@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+#
+# Abkhazia is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
+---
+
+countries:
+  - wikidata_id: Q31354462
+    name: Republic of Abkhazia
+    languages: [ru, ab]
+    disputed: true
+    note: >-
+      The Republic of Abkhazia declared independence from Georgia; it is recognised by
+      Russia and a few other states, while Georgia and most countries consider it part
+      of Georgia, see GE-AB. Under Article 6 of its constitution of 1994, Abkhaz is the
+      state language, and Russian, along with Abkhaz, is recognised as a language of
+      state and other institutions. We found the text only in secondary sources, as the
+      official websites no longer offer it. Russian comes first because it is the most
+      widely used language in Abkhazia.
+
+subdivisions:
+  - code: GE-AB
+    country: GE
+    wikidata_id: Q2914461
+    name: Autonomous Republic of Abkhazia
+    languages: [ab, ka]
+    disputed: true
+    note: >-
+      This entry gives Georgian law. Under Article 2 of the Constitution of Georgia
+      (https://matsne.gov.ge/en/document/view/30346), the official language is Georgian,
+      and in the Autonomous Republic of Abkhazia also Abkhaz; Article 1 of the
+      Constitution of the Autonomous Republic of Abkhazia
+      (https://matsne.gov.ge/en/document/view/4716521) says the same. Abkhaz comes first
+      because it has more speakers in Abkhazia. The area is controlled by the
+      self-declared Republic of Abkhazia; see Q31354462.

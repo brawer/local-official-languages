@@ -1,21 +1,57 @@
 # SPDX-FileCopyrightText: 2026 Sascha Brawer <sascha@brawer.ch>
 # SPDX-License-Identifier: CC0-1.0
 #
-# Kosovo is disputed. These municipalities give the law of Kosovo, and their
-# alternatives the law of Serbia; see XK in 001.yaml, RS-KM in RS.yaml, and
-# "disputed areas" in TECHNICAL_DESIGN.md. Municipalities whose languages are
-# Albanian and Serbian, the default of Kosovo, are not listed.
+# Kosovo is disputed. Each entry gives the languages under the law of one
+# side, or of every side in its laws; see "disputed areas" in TECHNICAL_DESIGN.md.
 ---
 
-municipalities:
+countries:
+  - code: XK
+    wikidata_id: Q1246
+    name: Kosovo
+    languages: [sq, sr]
+    disputed: true
+    note: >-
+      Kosovo declared independence from Serbia in 2008; it is recognised by many states,
+      while Serbia considers it its Autonomous Province of Kosovo and Metohija, see
+      RS-KM. ISO 3166 has no code for Kosovo. XK is a user-assigned code that the
+      Unicode Consortium uses in CLDR, and with it ICU and the many libraries built on
+      CLDR data, as do the European Commission and others; this dataset follows CLDR.
+      Under Article 5 of the Constitution of Kosovo, Albanian and Serbian are official
+      languages, and Turkish, Bosnian and Romani are official at the municipal level as
+      the law provides; see the municipalities below.
+
+subdivisions:
+  - code: RS-KM
+    country: RS
+    wikidata_id: Q1255
+    name: Kosovo and Metohija
+    languages: [sq, sr]
+    disputed: true
+    note: >-
+      This entry gives Serbian law. Under Article 10 of the Constitution of Serbia
+      (https://www.paragraf.rs/propisi/ustav_republike_srbije.html), Serbian in the
+      Cyrillic script is in official use, and under Article 11 of the Law on the
+      Official Use of Languages and Scripts
+      (https://www.paragraf.rs/propisi/zakon_o_sluzbenoj_upotrebi_jezika_i_pisama.html),
+      a municipality must make a minority language official if the minority reaches 15%
+      of the population in the latest census. Serbian censuses have not covered Kosovo
+      since 2002, so this dataset applies the rule to the 2024 census of Kosovo
+      (https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__1_Demographic_Characteristics/census2024_63.px).
+      By that census, Albanians are 90.8% of the population and above 15% in most
+      municipalities, so Albanian comes first; the exceptions are listed below, each
+      with a law for RS. This is our reading of the rule, not a decision of Serbian
+      authorities; issues are welcome at
+      https://github.com/brawer/local-official-languages/issues.
+
+places:
   - wikidata_id: Q3191420
     name: Dragash
-    country: XK
-    languages: [sq, bs, sr]
-    cldr_disagreements: [bs]
+    languages: [sq, sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sq, sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -25,19 +61,23 @@ municipalities:
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 60.7% of the population. Gorani, at 27.1%, have no language of
           their own in Serbian law.
-    note: >-
-      Under the Law on the Use of Languages, Bosnian is an official language in Dragash
-      (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024 census, 60.7%
-      of the population is Albanian, 27.1% Gorani and 10.0% Bosniak; many Gorani use
-      Bosnian.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sq, bs, sr]
+        cldr_disagreements: [bs]
+        note: >-
+          Under the Law on the Use of Languages, Bosnian is an official language in
+          Dragash (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024
+          census, 60.7% of the population is Albanian, 27.1% Gorani and 10.0% Bosniak;
+          many Gorani use Bosnian.
 
   - wikidata_id: Q2048354
     name: Leposavić
-    country: XK
-    languages: [sr, sq]
+    languages: [sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -46,19 +86,21 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 1.9% of the population.
-    note: >-
-      Serbian comes first because most of the population is Serb: 91.2% in the 2024
-      census, and 1.9% Albanian. For the four northern municipalities, the census counts
-      only people who registered.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 91.2% in the 2024
+          census, and 1.9% Albanian. For the four northern municipalities, the census
+          counts only people who registered.
 
   - wikidata_id: Q794116
     name: Mamusha
-    country: XK
-    languages: [tr, sq, sr]
-    cldr_disagreements: [tr]
+    languages: [tr, sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [tr, sr]
         cldr_disagreements: [tr]
         note: >-
@@ -68,18 +110,22 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Turks are 93.1% and Albanians 5.7% of the population.
-    note: >-
-      Under the Law on the Use of Languages, Turkish is an official language in Mamusha
-      (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024 census, 93.1%
-      of the population is Turkish.
+      - under_law_of: XK
+        part_of: XK
+        languages: [tr, sq, sr]
+        cldr_disagreements: [tr]
+        note: >-
+          Under the Law on the Use of Languages, Turkish is an official language in
+          Mamusha (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024
+          census, 93.1% of the population is Turkish.
 
   - wikidata_id: Q12756670
     name: North Mitrovica
-    country: XK
     languages: [sr, sq]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr, sq]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -88,18 +134,21 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 18.8% of the population, so Albanian is official as well.
-    note: >-
-      Serbian comes first because most of the population is Serb: 70.6% in the 2024
-      census, and 18.8% Albanian. For the four northern municipalities, the census
-      counts only people who registered.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 70.6% in the 2024
+          census, and 18.8% Albanian. For the four northern municipalities, the census
+          counts only people who registered.
 
   - wikidata_id: Q2605602
     name: Parteš
-    country: XK
-    languages: [sr, sq]
+    languages: [sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -108,18 +157,20 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 0.4% of the population.
-    note: >-
-      Serbian comes first because most of the population is Serb: 99.4% in the 2024
-      census, and 0.4% Albanian.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 99.4% in the 2024
+          census, and 0.4% Albanian.
 
   - wikidata_id: Q2507287
     name: Peja
-    country: XK
-    languages: [sq, bs, sr]
-    cldr_disagreements: [bs]
+    languages: [sq, sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sq, sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -127,20 +178,23 @@ municipalities:
           15% in the latest census. Serbian censuses have not covered Kosovo since 2002,
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
-          only Albanians do.
-    note: >-
-      Under the Law on the Use of Languages, Bosnian is an official language in Peja
-      (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024 census, 91.2%
-      of the population is Albanian and 3.6% Bosniak.
+          only Albanians reach 15%.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sq, bs, sr]
+        cldr_disagreements: [bs]
+        note: >-
+          Under the Law on the Use of Languages, Bosnian is an official language in Peja
+          (https://www.osce.org/files/f/documents/5/9/120010.pdf). In the 2024 census,
+          91.2% of the population is Albanian and 3.6% Bosniak.
 
   - wikidata_id: Q2507200
     name: Prizren
-    country: XK
-    languages: [sq, bs, tr, sr]
-    cldr_disagreements: [bs, tr]
+    languages: [sq, sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sq, sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -148,20 +202,24 @@ municipalities:
           15% in the latest census. Serbian censuses have not covered Kosovo since 2002,
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
-          only Albanians do.
-    note: >-
-      Under Article 2.3 of the Law on the Use of Languages, Turkish is an official
-      language in Prizren, and Bosnian is official because Bosniaks are more than 5% of
-      the population (https://www.osce.org/files/f/documents/5/9/120010.pdf). Ordered by
-      the 2024 census: 77.8% Albanian, 12.5% Bosniak, 6.7% Turkish.
+          only Albanians reach 15%.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sq, bs, tr, sr]
+        cldr_disagreements: [bs, tr]
+        note: >-
+          Under Article 2.3 of the Law on the Use of Languages, Turkish is an official
+          language in Prizren, and Bosnian is official because Bosniaks are more than 5%
+          of the population (https://www.osce.org/files/f/documents/5/9/120010.pdf).
+          Ordered by the 2024 census: 77.8% Albanian, 12.5% Bosniak, 6.7% Turkish.
 
   - wikidata_id: Q15529552
     name: Ranilug
-    country: XK
-    languages: [sr, sq]
+    languages: [sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -170,17 +228,20 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 5.2% of the population.
-    note: >-
-      Serbian comes first because most of the population is Serb: 94.7% in the 2024
-      census, and 5.2% Albanian.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 94.7% in the 2024
+          census, and 5.2% Albanian.
 
   - wikidata_id: Q2500688
     name: Zubin Potok
-    country: XK
     languages: [sr, sq]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr, sq]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -189,18 +250,21 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 20.1% of the population, so Albanian is official as well.
-    note: >-
-      Serbian comes first because most of the population is Serb: 79.8% in the 2024
-      census, and 20.1% Albanian. For the four northern municipalities, the census
-      counts only people who registered.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 79.8% in the 2024
+          census, and 20.1% Albanian. For the four northern municipalities, the census
+          counts only people who registered.
 
   - wikidata_id: Q2048373
     name: Zvečan
-    country: XK
-    languages: [sr, sq]
+    languages: [sr]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -209,18 +273,21 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 12.6% of the population.
-    note: >-
-      Serbian comes first because most of the population is Serb: 87.4% in the 2024
-      census, and 12.6% Albanian. For the four northern municipalities, the census
-      counts only people who registered.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 87.4% in the 2024
+          census, and 12.6% Albanian. For the four northern municipalities, the census
+          counts only people who registered.
 
   - wikidata_id: Q2043155
     name: Štrpce
-    country: XK
     languages: [sr, sq]
     disputed: true
-    alternatives:
+    laws:
       - under_law_of: RS
+        part_of: RS-KM
         languages: [sr, sq]
         note: >-
           Under Article 11 of Serbia's Law on the Official Use of Languages and Scripts,
@@ -229,6 +296,9 @@ municipalities:
           so we apply the rule to the 2024 census of Kosovo, as explained under RS-KM;
           this is our reading, not a decision of Serbian authorities. In that census,
           Albanians are 24.4% of the population, so Albanian is official as well.
-    note: >-
-      Serbian comes first because most of the population is Serb: 75.0% in the 2024
-      census, and 24.4% Albanian.
+      - under_law_of: XK
+        part_of: XK
+        languages: [sr, sq]
+        note: >-
+          Serbian comes first because most of the population is Serb: 75.0% in the 2024
+          census, and 24.4% Albanian.
