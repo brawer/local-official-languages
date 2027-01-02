@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.6.0](https://github.com/brawer/local-official-languages/compare/v0.5.0...v0.6.0) (2027-01-02)
+
+
+### Features
+
+* **data:** add central Serbia's municipalities with minority languages ([#95](https://github.com/brawer/local-official-languages/issues/95)) ([0d339f5](https://github.com/brawer/local-official-languages/commit/0d339f55cde7360be8548e0f87ee33a21a4a51dc76c782912fae819e473a00dc))
+
+
+### Documentation
+
+* mention Serbia and Taiwan in the README's status ([#97](https://github.com/brawer/local-official-languages/issues/97)) ([cc87bdb](https://github.com/brawer/local-official-languages/commit/cc87bdb5acc12466fafc0dca7eeec8f48fd02771ed4cf5c4228ba1587b82ee33))
+
 ## [0.5.0](https://github.com/brawer/local-official-languages/compare/v0.4.0...v0.5.0) (2026-12-30)
 
 
