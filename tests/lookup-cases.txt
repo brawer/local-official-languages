@@ -127,3 +127,6 @@ TW-HSQ TW -> hak-Hant-TW zh-Hant-TW  # Hsinchu County: Hakka throughout
 Q1 TW-HSQ TW -> hak-Hant-TW zh-Hant-TW  # a township of Hsinchu County
 Q713047 TW-HSQ TW -> hak-Hant-TW zh-Hant-TW tay-TW  # Jianshi: Hakka and Atayal
 Q713047 TW-HSQ CN-71 CN -> zh-Hans-CN  # Jianshi, under PRC law
+Q2500635 RS -> bs-RS sr-RS  # Novi Pazar
+Q3448696 RS -> sr-RS sq-RS  # Medveđa: Albanian below 15%, kept by the statute
+Q464053 RS -> sr-RS  # Priboj: Bosnian not yet official

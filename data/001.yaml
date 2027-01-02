@@ -1109,6 +1109,22 @@ countries:
     wikidata_id: Q403
     name: Serbia
     languages: [sr]
+    note: >-
+      Under Article 10 of the Constitution of Serbia
+      (https://www.paragraf.rs/propisi/ustav_republike_srbije.html), Serbian in the
+      Cyrillic script is in official use. Under Article 11 of the Law on the Official
+      Use of Languages and Scripts
+      (https://mduls.gov.rs/wp-content/uploads/ZAKON-O-SLUZBENOJ-UPOTREBI-JEZIKA-I-PISAMA040718.pdf),
+      a municipality must also make a minority language official if the minority reaches
+      15% in the latest census, and may do so below that share; see the municipalities
+      in RS.yaml and Vojvodina (RS-VO). Outside Vojvodina, Vlach reaches 15% in
+      Žagubica, Kučevo and Boljevac, but is in official use nowhere, as it is not
+      standardised
+      (https://minljmpdd.gov.rs/wp-content/uploads/2024/04/Cetvrti-periodicni-izvestaj-o-primeni-Evropske-povelje-o-regionalnim-ili-manjinskim-jezicima-engl.doc);
+      Romani reaches 15% in Kostolac and Bojnik but is not in official use there either
+      (https://rm.coe.int/serbiairia5-en/1680b59152). In Priboj, Bosniaks are 17.6% in
+      the 2022 census, but as of April 2026 its statute did not yet make Bosnian
+      official; see https://github.com/brawer/local-official-languages/issues/94.
 
   - code: RU
     wikidata_id: Q159
