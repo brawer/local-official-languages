@@ -1,0 +1,421 @@
+# SPDX-FileCopyrightText: 2027 Sascha Brawer <sascha@brawer.ch>
+# SPDX-License-Identifier: CC0-1.0
+---
+
+places:
+  - wikidata_id: Q1968616
+    name: Dobrava
+    part_of: Q12042076
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Izola, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q15877
+    name: Izola
+    part_of: Q12042076
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Izola, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q6122752
+    name: Jagodje
+    part_of: Q12042076
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Izola, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q60463999
+    name: Livade
+    part_of: Q12042076
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Izola, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q60463997
+    name: Polje
+    part_of: Q12042076
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Izola, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q907388
+    name: Dobrovnik
+    part_of: Q13365892
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Dobrovnik, where Hungarian is official besides
+      Slovene; see the municipality. Slovene comes first: Slovenia's censuses have not
+      asked for ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q656865
+    name: Žitkovci
+    part_of: Q13365892
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Dobrovnik, where Hungarian is official besides
+      Slovene; see the municipality. Slovene comes first: Slovenia's censuses have not
+      asked for ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q836871
+    name: Domanjševci
+    part_of: Q13378373
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Šalovci, where Hungarian is official besides
+      Slovene; see the municipality. Slovene comes first: Slovenia's censuses have not
+      asked for ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q260159
+    name: Motvarjevci
+    part_of: Q3494723
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Moravske Toplice, where Hungarian is official
+      besides Slovene; see the municipality. Slovene comes first: Slovenia's censuses
+      have not asked for ethnicity since 2002, and Slovene is the official language
+      throughout.
+
+  - wikidata_id: Q931512
+    name: Pordašinci
+    part_of: Q3494723
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Moravske Toplice, where Hungarian is official
+      besides Slovene; see the municipality. Slovene comes first: Slovenia's censuses
+      have not asked for ethnicity since 2002, and Slovene is the official language
+      throughout.
+
+  - wikidata_id: Q931520
+    name: Prosenjakovci
+    part_of: Q3494723
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Moravske Toplice, where Hungarian is official
+      besides Slovene; see the municipality. Slovene comes first: Slovenia's censuses
+      have not asked for ethnicity since 2002, and Slovene is the official language
+      throughout.
+
+  - wikidata_id: Q930916
+    name: Središče
+    part_of: Q3494723
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Moravske Toplice, where Hungarian is official
+      besides Slovene; see the municipality. Slovene comes first: Slovenia's censuses
+      have not asked for ethnicity since 2002, and Slovene is the official language
+      throughout.
+
+  - wikidata_id: Q733614
+    name: Čikečka vas
+    part_of: Q3494723
+    languages: [sl, hu]
+    note: >-
+      In the ethnically mixed area of Moravske Toplice, where Hungarian is official
+      besides Slovene; see the municipality. Slovene comes first: Slovenia's censuses
+      have not asked for ethnicity since 2002, and Slovene is the official language
+      throughout.
+
+  - wikidata_id: Q2262133
+    name: Barizoni
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q1618427
+    name: Bertoki
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q1618462
+    name: Bošamarin
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2567956
+    name: Cerej
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2296057
+    name: Hrvatini
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q980421
+    name: Kampel
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2130387
+    name: Kolomban
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q1015
+    name: Koper
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2018453
+    name: Prade
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2491783
+    name: Premančan
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2317723
+    name: Šalara
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q2679343
+    name: Škocjan
+    part_of: Q556203
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Koper, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565596
+    name: Dragonja
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565175
+    name: Lucija
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565210
+    name: Parecag
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q1382
+    name: Piran
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q564988
+    name: Portorož
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565204
+    name: Seča
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565188
+    name: Sečovlje
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q565179
+    name: Strunjan
+    part_of: Q565170
+    languages: [sl, it]
+    note: >-
+      In the ethnically mixed area of Piran, where Italian is official besides Slovene;
+      see the municipality. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q792897
+    name: Benica
+    part_of: Q587328
+    languages: [sl]
+    note: >-
+      Outside the ethnically mixed area of Lendava, so only Slovene is official; see the
+      municipality.
+
+  - wikidata_id: Q908128
+    name: Hotiza
+    part_of: Q587328
+    languages: [sl]
+    note: >-
+      Outside the ethnically mixed area of Lendava, so only Slovene is official; see the
+      municipality.
+
+  - wikidata_id: Q12042075
+    name: Ankaran
+    part_of: SI
+    languages: [sl, it]
+    note: >-
+      The settlement of Ankaran is in the ethnically mixed area under Article 7 of the
+      statute of the City Municipality of Koper, as quoted in Slovenia's fourth report
+      under the Charter (https://rm.coe.int/16806d817b); it has formed the Municipality
+      of Ankaran since 2011. Slovene comes first: Slovenia's censuses have not asked for
+      ethnicity since 2002, and Slovene is the official language throughout.
+
+  - wikidata_id: Q13365892
+    name: Dobrovnik
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 2 of the statute of the Municipality of Dobrovnik, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b), the
+      ethnically mixed area comprises the settlements of Dobrovnik and Žitkovci.
+
+  - wikidata_id: Q13365904
+    name: Hodoš
+    part_of: SI
+    languages: [sl, hu]
+    note: >-
+      Under Article 1 of the statute of the Municipality of Hodoš, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b), the
+      municipality consists of the ethnically mixed settlements of Hodoš and Krplivnik,
+      where Hungarian is official besides Slovene under Article 11 of the Constitution.
+      Slovene comes first: Slovenia's censuses have not asked for ethnicity since 2002,
+      and Slovene is the official language throughout.
+
+  - wikidata_id: Q12042076
+    name: Izola
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 4 of the statute of the Municipality of Izola, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b),
+      Slovene and Italian are equal in the ethnically mixed area, which comprises the
+      town of Izola, Dobrava pri Izoli (now the settlement of Dobrava), Jagodje, Livada
+      and Polje pri Izoli. Livada (Livade) and Polje pri Izoli are former settlements,
+      but are listed too, as Wikidata has items for them.
+
+  - wikidata_id: Q556203
+    name: Koper
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 7 of the statute of the City Municipality of Koper, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b),
+      Italian is an official language besides Slovene in the ethnically mixed area,
+      which comprises the settlements listed as places of their own, and the part of
+      Spodnje Škofije called Valmarin. The statute the report quotes also lists Ankaran,
+      which became a municipality of its own in 2011, see Ankaran.
+
+  - wikidata_id: Q587328
+    name: Lendava
+    part_of: SI
+    languages: [sl, hu]
+    note: >-
+      Under Article 1 of the statute of the Municipality of Lendava, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b), the
+      ethnically mixed area comprises all its settlements except Benica, Hotiza and part
+      of Brezovec, so Hungarian is official besides Slovene in the municipality except
+      in those; the part of Brezovec is not listed. Slovene comes first: Slovenia's
+      censuses have not asked for ethnicity since 2002, and Slovene is the official
+      language throughout.
+
+  - wikidata_id: Q3494723
+    name: Moravske Toplice
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 1 of the statute of the Municipality of Moravske Toplice, as quoted
+      in Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b),
+      members of the Hungarian community live in Čikečka vas, Motvarjevci, Pordašinci,
+      Prosenjakovci and Središče; the report counts these five as ethnically mixed
+      settlements.
+
+  - wikidata_id: Q565170
+    name: Piran
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 3 of the statute of the Municipality of Piran, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b),
+      Italian is equal to Slovene in the ethnically mixed area, which comprises the
+      settlements listed as places of their own.
+
+  - wikidata_id: Q13378373
+    name: Šalovci
+    part_of: SI
+    languages: [sl]
+    note: >-
+      Under Article 2 of the statute of the Municipality of Šalovci, as quoted in
+      Slovenia's fourth report under the Charter (https://rm.coe.int/16806d817b), the
+      ethnically mixed area comprises the settlement of Domanjševci.

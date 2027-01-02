@@ -1180,6 +1180,12 @@ countries:
     wikidata_id: Q215
     name: Slovenia
     languages: [sl]
+    note: >-
+      Under Article 11 of the Constitution
+      (http://pisrs.si/Pis.web/pregledPredpisa?id=USTA1), Slovene is the official
+      language, and in the municipalities where the Italian or Hungarian community
+      lives, Italian or Hungarian is also official; the municipal statutes define these
+      ethnically mixed areas. See the municipalities and settlements in SI.yaml.
 
   - code: SJ
     wikidata_id: Q842829

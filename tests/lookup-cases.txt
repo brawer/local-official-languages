@@ -130,3 +130,8 @@ Q713047 TW-HSQ CN-71 CN -> zh-Hans-CN  # Jianshi, under PRC law
 Q2500635 RS -> bs-RS sr-RS  # Novi Pazar
 Q3448696 RS -> sr-RS sq-RS  # Medveđa: Albanian below 15%, kept by the statute
 Q464053 RS -> sr-RS  # Priboj: Bosnian not yet official
+Q1015 Q556203 SI -> sl-SI it-SI  # Koper, the town
+Q1 Q556203 SI -> sl-SI  # a village of Koper outside the mixed area
+Q1 Q587328 SI -> sl-SI hu-SI  # a village of Lendava
+Q908128 Q587328 SI -> sl-SI  # Hotiza, outside Lendava's mixed area
+Q60463997 Q12042076 SI -> sl-SI it-SI  # Polje, a former settlement of Izola
