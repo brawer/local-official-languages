@@ -380,6 +380,126 @@ places:
       by that of 2002 (https://publikacije.stat.gov.rs/G2002/Pdf/G20024001.pdf): 43.0%
       Serbs, 40.1% Croats, 3.5% Slovaks, 0.9% Rusyns.
 
+  - wikidata_id: Q2986161
+    name: Bosilegrad
+    part_of: RS
+    languages: [bg, sr]
+    cldr_disagreements: [bg]
+    note: >-
+      Bulgarian is in official use in Bosilegrad besides Serbian, according to Serbia's
+      information document of 2025 to the Council of Europe, which says so for
+      Bosilegrad and Dimitrovgrad (https://rm.coe.int/serbiairia5-en/1680b59152).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 67.2% Bulgarians,
+      13.0% Serbs.
+
+  - wikidata_id: Q2500642
+    name: Bujanovac
+    part_of: RS
+    languages: [sq, sr]
+    note: >-
+      Albanian is in official use in Bujanovac besides Serbian, according to Serbia's
+      information document of 2025 to the Council of Europe, which says so for
+      Bujanovac, Preševo and Medveđa (https://rm.coe.int/serbiairia5-en/1680b59152).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 62.0% Albanians, 25.5%
+      Serbs.
+
+  - wikidata_id: Q4161724
+    name: Dimitrovgrad
+    part_of: RS
+    languages: [bg, sr]
+    cldr_disagreements: [bg]
+    note: >-
+      Bulgarian is in official use in Dimitrovgrad besides Serbian, according to
+      Serbia's information document of 2025 to the Council of Europe, which says so for
+      Bosilegrad and Dimitrovgrad (https://rm.coe.int/serbiairia5-en/1680b59152).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 45.6% Bulgarians,
+      25.1% Serbs.
+
+  - wikidata_id: Q3448696
+    name: Medveđa
+    part_of: RS
+    languages: [sr, sq]
+    note: >-
+      Albanian is in official use in Medveđa besides Serbian, according to Serbia's
+      information document of 2025 to the Council of Europe, which says so for
+      Bujanovac, Preševo and Medveđa (https://rm.coe.int/serbiairia5-en/1680b59152).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 77.5% Serbs, 14.2%
+      Albanians. Albanians are below the 15% at which Article 11 of the Law on the
+      Official Use of Languages and Scripts makes a language mandatory; a statute may
+      keep a language in official use below that share.
+
+  - wikidata_id: Q2500635
+    name: Novi Pazar
+    part_of: RS
+    languages: [bs, sr]
+    cldr_disagreements: [bs]
+    note: >-
+      Bosnian is in official use in Novi Pazar besides Serbian, according to the
+      decision of 2010 on traditional place names in Bosnian, which names it the
+      language of the Bosniak national minority in official use in Novi Pazar, Tutin,
+      Sjenica and Prijepolje
+      (http://demo.paragraf.rs/demo/combined/Old/t/t2010_02/t02_0185.htm). Ordered by
+      the 2022 census (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 79.8%
+      Bosniaks, 13.3% Serbs.
+
+  - wikidata_id: Q157363
+    name: Preševo
+    part_of: RS
+    languages: [sq, sr]
+    note: >-
+      Albanian is in official use in Preševo besides Serbian, according to Serbia's
+      information document of 2025 to the Council of Europe, which says so for
+      Bujanovac, Preševo and Medveđa (https://rm.coe.int/serbiairia5-en/1680b59152).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 93.7% Albanians, 4.8%
+      Serbs.
+
+  - wikidata_id: Q2500681
+    name: Prijepolje
+    part_of: RS
+    languages: [sr, bs]
+    cldr_disagreements: [bs]
+    note: >-
+      Bosnian is in official use in Prijepolje besides Serbian, according to the
+      decision of 2010 on traditional place names in Bosnian, which names it the
+      language of the Bosniak national minority in official use in Novi Pazar, Tutin,
+      Sjenica and Prijepolje
+      (http://demo.paragraf.rs/demo/combined/Old/t/t2010_02/t02_0185.htm). Ordered by
+      the 2022 census (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 46.4%
+      Serbs, 39.9% Bosniaks.
+
+  - wikidata_id: Q2500661
+    name: Sjenica
+    part_of: RS
+    languages: [bs, sr]
+    cldr_disagreements: [bs]
+    note: >-
+      Bosnian is in official use in Sjenica besides Serbian, according to the decision
+      of 2010 on traditional place names in Bosnian, which names it the language of the
+      Bosniak national minority in official use in Novi Pazar, Tutin, Sjenica and
+      Prijepolje (http://demo.paragraf.rs/demo/combined/Old/t/t2010_02/t02_0185.htm).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 73.4% Bosniaks, 16.0%
+      Serbs.
+
+  - wikidata_id: Q2043118
+    name: Tutin
+    part_of: RS
+    languages: [bs, sr]
+    cldr_disagreements: [bs]
+    note: >-
+      Bosnian is in official use in Tutin besides Serbian, according to the decision of
+      2010 on traditional place names in Bosnian, which names it the language of the
+      Bosniak national minority in official use in Novi Pazar, Tutin, Sjenica and
+      Prijepolje (http://demo.paragraf.rs/demo/combined/Old/t/t2010_02/t02_0185.htm).
+      Ordered by the 2022 census
+      (https://publikacije.stat.gov.rs/G2023/PdfE/G20234001.pdf): 92.0% Bosniaks, 2.1%
+      Serbs.
+
   - wikidata_id: Q482146
     name: Ada
     part_of: RS-VO
